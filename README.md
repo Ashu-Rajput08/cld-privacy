@@ -1,5 +1,11 @@
 # CLD Privacy
 
+[![PyPI version](https://img.shields.io/pypi/v/cld-privacy)](https://pypi.org/project/cld-privacy/)
+[![Python versions](https://img.shields.io/pypi/pyversions/cld-privacy)](https://pypi.org/project/cld-privacy/)
+[![Tests](https://github.com/Ashu-Rajput08/cld-privacy/actions/workflows/tests.yml/badge.svg)](https://github.com/Ashu-Rajput08/cld-privacy/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model-yellow)](https://huggingface.co/ashuraj08/cld-privacy)
+
 Detect and redact sensitive information locally in English, Hindi, Hinglish and mixed-script text. CLD uses a fine-tuned multilingual MiniLM model with 40 categories. You can also run format and context rules on their own or combine them with the model.
 
 [Model on Hugging Face](https://huggingface.co/ashuraj08/cld-privacy) · [Model card](MODEL_CARD.md) · [Test results](benchmarks/README.md) · [Examples](examples/README.md) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
