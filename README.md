@@ -1,7 +1,7 @@
 # CLD Privacy
 
 [![PyPI version](https://img.shields.io/pypi/v/cld-privacy)](https://pypi.org/project/cld-privacy/)
-[![Python versions](https://img.shields.io/pypi/pyversions/cld-privacy)](https://pypi.org/project/cld-privacy/)
+
 [![Tests](https://github.com/Ashu-Rajput08/cld-privacy/actions/workflows/tests.yml/badge.svg)](https://github.com/Ashu-Rajput08/cld-privacy/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model-yellow)](https://huggingface.co/ashuraj08/cld-privacy)
