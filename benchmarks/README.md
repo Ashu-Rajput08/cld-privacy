@@ -97,15 +97,3 @@ A follow-up inspection of the 260 negative rows found all 209 hybrid false alarm
 
 Group scores pool the spans in that group. The zxx group contains language-neutral text. Language and source are correlated. Hindi and mixed-script examples are synthetic. A small or repetitive benchmark may overstate generalization.
 
-## Reproduction
-
-With CLD installed and local data in place, run from the repository root using the original Phase 7.1 ZIP.
-
-```powershell
-python benchmarks/evaluate.py "$HOME/Downloads/cld_epoch_3.zip"
-python benchmarks/report.py
-```
-
-The evaluator checks the Phase 7.1 ZIP against the Phase 8 comparison and the test bytes against the earlier audits. It runs the model once, supplies empty model predictions to the same rule engine for rules alone, and applies the engine to the original predictions for the hybrid. No model or rule parameters are fitted.
-
-See [aggregate metrics, versions and checksums](results.json). Future changes based on these results require a fresh holdout for independent evaluation.
