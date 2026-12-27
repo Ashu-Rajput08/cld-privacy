@@ -23,7 +23,25 @@ Requires Python 3.11 or later.
 pip install cld-privacy
 ```
 
+## Quick start
 
+```python
+from cld import load_filter
+
+detector = load_filter()
+
+result = detector.protect("My OTP is 123456.")
+print(result.text)
+```
+
+Output:
+
+```text
+My OTP is [OTP_1].
+```
+
+The model automatically downloads from Hugging Face on first use.
+Subsequent calls reuse the locally cached model.
 
 ## How redaction works
 
