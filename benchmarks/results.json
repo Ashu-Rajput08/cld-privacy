@@ -1,0 +1,1655 @@
+{
+  "checkpoint_sha256": "29fe764ba4bac0018e87ef80bfc9cb6c829e8776d6e2425a2d5ee86148ff4873",
+  "test_sha256": "808dd7d9866f9c069676f9116fbd1c9c1a6df0f698664f20fbf0ce59b8b05110",
+  "code_sha256": {
+    "hybrid.py": "3784506bae0f27e26e94209f13b0cb50b9a51caa6843c91dee2efcb1e1dcd5d2",
+    "checksums.py": "0f13d564da00e207eb1cb0ecc959e4d0520feca69550e381d1a5a29b77136210",
+    "minilm.py": "857ba94e7785796070a16e6e3ddbb8c67df119916c9d6f8c79f9ebae325035f8",
+    "privacy.py": "643801ac952718e571a03ba78ec1f0fae8753ba3f555686c1edec1b1f3399cbd",
+    "compare_phase8.py": "dab489e8e9bcf674230d6bb379af58a2a0c7c6178d749f769ee3ba5a0543230e",
+    "evaluate_phase9.py": "bbdc2bb1e2279bc6d35f0e843b968517adcd47f5a94d9f44f9b14ea407d871bc"
+  },
+  "torch": "2.9.0+cpu",
+  "transformers": "4.57.1",
+  "device": "cpu",
+  "systems": {
+    "model": {
+      "micro": {
+        "precision": 0.9040528547480524,
+        "recall": 0.9556968622954237,
+        "f1": 0.9291577987230161,
+        "tp": 9168,
+        "fp": 973,
+        "fn": 425,
+        "support": 9593
+      },
+      "macro_f1": 0.9396462837997811,
+      "negatives": 260,
+      "flagged": 209,
+      "exposed": 231,
+      "per_label": {
+        "AADHAAR": {
+          "precision": 0.9281437125748503,
+          "recall": 1.0,
+          "f1": 0.9627329192546584,
+          "tp": 155,
+          "fp": 12,
+          "fn": 0,
+          "support": 155
+        },
+        "ABHA": {
+          "precision": 0.9911504424778761,
+          "recall": 1.0,
+          "f1": 0.9955555555555555,
+          "tp": 112,
+          "fp": 1,
+          "fn": 0,
+          "support": 112
+        },
+        "ACCESS_TOKEN": {
+          "precision": 0.9824561403508771,
+          "recall": 1.0,
+          "f1": 0.9911504424778761,
+          "tp": 112,
+          "fp": 2,
+          "fn": 0,
+          "support": 112
+        },
+        "ADDRESS": {
+          "precision": 0.7910447761194029,
+          "recall": 0.8535871156661786,
+          "f1": 0.8211267605633803,
+          "tp": 583,
+          "fp": 154,
+          "fn": 100,
+          "support": 683
+        },
+        "API_KEY": {
+          "precision": 0.9448818897637795,
+          "recall": 0.96,
+          "f1": 0.9523809523809523,
+          "tp": 120,
+          "fp": 7,
+          "fn": 5,
+          "support": 125
+        },
+        "BANK_ACCOUNT": {
+          "precision": 0.7966101694915254,
+          "recall": 0.9690721649484536,
+          "f1": 0.8744186046511628,
+          "tp": 188,
+          "fp": 48,
+          "fn": 6,
+          "support": 194
+        },
+        "CARD_EXPIRY": {
+          "precision": 0.900990099009901,
+          "recall": 0.8125,
+          "f1": 0.8544600938967136,
+          "tp": 91,
+          "fp": 10,
+          "fn": 21,
+          "support": 112
+        },
+        "CVV": {
+          "precision": 0.900709219858156,
+          "recall": 0.9921875,
+          "f1": 0.9442379182156134,
+          "tp": 127,
+          "fp": 14,
+          "fn": 1,
+          "support": 128
+        },
+        "DOB": {
+          "precision": 0.9864864864864865,
+          "recall": 1.0,
+          "f1": 0.9931972789115646,
+          "tp": 219,
+          "fp": 3,
+          "fn": 0,
+          "support": 219
+        },
+        "DRIVING_LICENSE": {
+          "precision": 0.7162790697674418,
+          "recall": 0.8850574712643678,
+          "f1": 0.7917737789203085,
+          "tp": 154,
+          "fp": 61,
+          "fn": 20,
+          "support": 174
+        },
+        "EMAIL": {
+          "precision": 0.9965928449744463,
+          "recall": 0.9965928449744463,
+          "f1": 0.9965928449744463,
+          "tp": 585,
+          "fp": 2,
+          "fn": 2,
+          "support": 587
+        },
+        "EMPLOYEE_ID": {
+          "precision": 0.8271028037383178,
+          "recall": 0.9672131147540983,
+          "f1": 0.8916876574307305,
+          "tp": 177,
+          "fp": 37,
+          "fn": 6,
+          "support": 183
+        },
+        "GSTIN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "IBAN": {
+          "precision": 0.9763779527559056,
+          "recall": 0.992,
+          "f1": 0.9841269841269841,
+          "tp": 124,
+          "fp": 3,
+          "fn": 1,
+          "support": 125
+        },
+        "IFSC": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "IP_ADDRESS": {
+          "precision": 0.9319148936170213,
+          "recall": 0.9776785714285714,
+          "f1": 0.954248366013072,
+          "tp": 219,
+          "fp": 16,
+          "fn": 5,
+          "support": 224
+        },
+        "JWT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "MAC_ADDRESS": {
+          "precision": 0.9647887323943662,
+          "recall": 0.9927536231884058,
+          "f1": 0.9785714285714285,
+          "tp": 137,
+          "fp": 5,
+          "fn": 1,
+          "support": 138
+        },
+        "MEDICAL_RECORD_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 146,
+          "fp": 0,
+          "fn": 0,
+          "support": 146
+        },
+        "NATIONAL_ID": {
+          "precision": 0.8369565217391305,
+          "recall": 0.9058823529411765,
+          "f1": 0.8700564971751412,
+          "tp": 231,
+          "fp": 45,
+          "fn": 24,
+          "support": 255
+        },
+        "OTP": {
+          "precision": 0.3108974358974359,
+          "recall": 0.8660714285714286,
+          "f1": 0.45754716981132076,
+          "tp": 97,
+          "fp": 215,
+          "fn": 15,
+          "support": 112
+        },
+        "PAN": {
+          "precision": 0.9451219512195121,
+          "recall": 1.0,
+          "f1": 0.9717868338557993,
+          "tp": 155,
+          "fp": 9,
+          "fn": 0,
+          "support": 155
+        },
+        "PASSPORT": {
+          "precision": 0.9682539682539683,
+          "recall": 0.9556135770234987,
+          "f1": 0.961892247043364,
+          "tp": 366,
+          "fp": 12,
+          "fn": 17,
+          "support": 383
+        },
+        "PASSWORD": {
+          "precision": 0.9246575342465754,
+          "recall": 0.9642857142857143,
+          "f1": 0.9440559440559441,
+          "tp": 135,
+          "fp": 11,
+          "fn": 5,
+          "support": 140
+        },
+        "PAYMENT_CARD": {
+          "precision": 0.9246861924686193,
+          "recall": 0.9650655021834061,
+          "f1": 0.9444444444444444,
+          "tp": 221,
+          "fp": 18,
+          "fn": 8,
+          "support": 229
+        },
+        "PERSON": {
+          "precision": 0.9354838709677419,
+          "recall": 0.9434229137199435,
+          "f1": 0.9394366197183098,
+          "tp": 1334,
+          "fp": 92,
+          "fn": 80,
+          "support": 1414
+        },
+        "PHONE": {
+          "precision": 0.9766899766899767,
+          "recall": 0.96878612716763,
+          "f1": 0.9727219965177016,
+          "tp": 838,
+          "fp": 20,
+          "fn": 27,
+          "support": 865
+        },
+        "PIN": {
+          "precision": 0.8579881656804734,
+          "recall": 0.9666666666666667,
+          "f1": 0.9090909090909091,
+          "tp": 145,
+          "fp": 24,
+          "fn": 5,
+          "support": 150
+        },
+        "POSTAL_CODE": {
+          "precision": 0.8461538461538461,
+          "recall": 0.9887640449438202,
+          "f1": 0.9119170984455959,
+          "tp": 264,
+          "fp": 48,
+          "fn": 3,
+          "support": 267
+        },
+        "PRAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "PRIVATE_KEY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "RATION_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "STUDENT_ID": {
+          "precision": 0.9572649572649573,
+          "recall": 1.0,
+          "f1": 0.9781659388646288,
+          "tp": 112,
+          "fp": 5,
+          "fn": 0,
+          "support": 112
+        },
+        "SWIFT_BIC": {
+          "precision": 0.9312169312169312,
+          "recall": 0.9832402234636871,
+          "f1": 0.9565217391304348,
+          "tp": 176,
+          "fp": 13,
+          "fn": 3,
+          "support": 179
+        },
+        "TAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "UAN": {
+          "precision": 0.9911504424778761,
+          "recall": 1.0,
+          "f1": 0.9955555555555555,
+          "tp": 112,
+          "fp": 1,
+          "fn": 0,
+          "support": 112
+        },
+        "UPI_ID": {
+          "precision": 0.9941690962099126,
+          "recall": 1.0,
+          "f1": 0.9970760233918129,
+          "tp": 341,
+          "fp": 2,
+          "fn": 0,
+          "support": 341
+        },
+        "USERNAME": {
+          "precision": 0.9482758620689655,
+          "recall": 0.9821428571428571,
+          "f1": 0.9649122807017544,
+          "tp": 165,
+          "fp": 9,
+          "fn": 3,
+          "support": 168
+        },
+        "VEHICLE_REG": {
+          "precision": 0.817283950617284,
+          "recall": 0.8316582914572864,
+          "f1": 0.8244084682440846,
+          "tp": 331,
+          "fp": 74,
+          "fn": 67,
+          "support": 398
+        },
+        "VOTER_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        }
+      },
+      "rows": 5000,
+      "partial": 151,
+      "fully_missed": 80,
+      "language": {
+        "en": {
+          "micro": {
+            "precision": 0.8797274275979557,
+            "recall": 0.934491494752081,
+            "f1": 0.9062829062829063,
+            "tp": 5164,
+            "fp": 706,
+            "fn": 362,
+            "support": 5526
+          },
+          "macro_f1": 0.9077684583226111,
+          "negatives": 65,
+          "flagged": 48,
+          "exposed": 220,
+          "rows": 2800
+        },
+        "hi": {
+          "micro": {
+            "precision": 0.9260504201680673,
+            "recall": 0.9839285714285714,
+            "f1": 0.9541125541125541,
+            "tp": 1102,
+            "fp": 88,
+            "fn": 18,
+            "support": 1120
+          },
+          "macro_f1": 0.9721409722173598,
+          "negatives": 65,
+          "flagged": 65,
+          "exposed": 3,
+          "rows": 625
+        },
+        "hinglish": {
+          "micro": {
+            "precision": 0.9334763948497854,
+            "recall": 0.981941309255079,
+            "f1": 0.9570957095709571,
+            "tp": 1740,
+            "fp": 124,
+            "fn": 32,
+            "support": 1772
+          },
+          "macro_f1": 0.9631130924986552,
+          "negatives": 65,
+          "flagged": 64,
+          "exposed": 8,
+          "rows": 895
+        },
+        "mixed": {
+          "micro": {
+            "precision": 0.971379011274935,
+            "recall": 1.0,
+            "f1": 0.9854817421909371,
+            "tp": 1120,
+            "fp": 33,
+            "fn": 0,
+            "support": 1120
+          },
+          "macro_f1": 0.990470494417863,
+          "negatives": 65,
+          "flagged": 32,
+          "exposed": 0,
+          "rows": 625
+        },
+        "zxx": {
+          "micro": {
+            "precision": 0.65625,
+            "recall": 0.7636363636363637,
+            "f1": 0.7058823529411765,
+            "tp": 42,
+            "fp": 22,
+            "fn": 13,
+            "support": 55
+          },
+          "macro_f1": 0.7924528301886793,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 0,
+          "rows": 55
+        }
+      },
+      "source": {
+        "cld_synthetic": {
+          "micro": {
+            "precision": 0.9462686567164179,
+            "recall": 0.990625,
+            "f1": 0.9679389312977099,
+            "tp": 4438,
+            "fp": 252,
+            "fn": 42,
+            "support": 4480
+          },
+          "macro_f1": 0.9790155477665354,
+          "negatives": 260,
+          "flagged": 209,
+          "exposed": 21,
+          "rows": 2500
+        },
+        "gretel": {
+          "micro": {
+            "precision": 0.6966747769667477,
+            "recall": 0.8235858101629914,
+            "f1": 0.7548330404217927,
+            "tp": 859,
+            "fp": 374,
+            "fn": 184,
+            "support": 1043
+          },
+          "macro_f1": 0.6709388798109931,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 137,
+          "rows": 500
+        },
+        "maskara": {
+          "micro": {
+            "precision": 0.9106687085247576,
+            "recall": 0.9504528502930207,
+            "f1": 0.9301355578727841,
+            "tp": 1784,
+            "fp": 175,
+            "fn": 93,
+            "support": 1877
+          },
+          "macro_f1": 0.9382854410736047,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 24,
+          "rows": 1000
+        },
+        "nemotron": {
+          "micro": {
+            "precision": 0.9633802816901409,
+            "recall": 0.9736654804270463,
+            "f1": 0.968495575221239,
+            "tp": 1368,
+            "fp": 52,
+            "fn": 37,
+            "support": 1405
+          },
+          "macro_f1": 0.9600887324403621,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 24,
+          "rows": 700
+        },
+        "openpii": {
+          "micro": {
+            "precision": 0.8569725864123957,
+            "recall": 0.9124365482233503,
+            "f1": 0.8838352796558082,
+            "tp": 719,
+            "fp": 120,
+            "fn": 69,
+            "support": 788
+          },
+          "macro_f1": 0.8889632409300532,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 25,
+          "rows": 300
+        }
+      }
+    },
+    "rules": {
+      "micro": {
+        "precision": 0.9801238188334963,
+        "recall": 0.31356197227144794,
+        "f1": 0.47512241352077084,
+        "tp": 3008,
+        "fp": 61,
+        "fn": 6585,
+        "support": 9593
+      },
+      "macro_f1": 0.4592584051908026,
+      "negatives": 260,
+      "flagged": 0,
+      "exposed": 6580,
+      "per_label": {
+        "AADHAAR": {
+          "precision": 0.7696629213483146,
+          "recall": 0.8838709677419355,
+          "f1": 0.8228228228228228,
+          "tp": 137,
+          "fp": 41,
+          "fn": 18,
+          "support": 155
+        },
+        "ABHA": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "tp": 84,
+          "fp": 0,
+          "fn": 28,
+          "support": 112
+        },
+        "ACCESS_TOKEN": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "tp": 84,
+          "fp": 0,
+          "fn": 28,
+          "support": 112
+        },
+        "ADDRESS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 683,
+          "support": 683
+        },
+        "API_KEY": {
+          "precision": 0.855072463768116,
+          "recall": 0.472,
+          "f1": 0.6082474226804123,
+          "tp": 59,
+          "fp": 10,
+          "fn": 66,
+          "support": 125
+        },
+        "BANK_ACCOUNT": {
+          "precision": 1.0,
+          "recall": 0.07216494845360824,
+          "f1": 0.1346153846153846,
+          "tp": 14,
+          "fp": 0,
+          "fn": 180,
+          "support": 194
+        },
+        "CARD_EXPIRY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 112,
+          "support": 112
+        },
+        "CVV": {
+          "precision": 1.0,
+          "recall": 0.515625,
+          "f1": 0.6804123711340206,
+          "tp": 66,
+          "fp": 0,
+          "fn": 62,
+          "support": 128
+        },
+        "DOB": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 219,
+          "support": 219
+        },
+        "DRIVING_LICENSE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 174,
+          "support": 174
+        },
+        "EMAIL": {
+          "precision": 1.0,
+          "recall": 0.989778534923339,
+          "f1": 0.9948630136986302,
+          "tp": 581,
+          "fp": 0,
+          "fn": 6,
+          "support": 587
+        },
+        "EMPLOYEE_ID": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 183,
+          "support": 183
+        },
+        "GSTIN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "IBAN": {
+          "precision": 1.0,
+          "recall": 0.112,
+          "f1": 0.2014388489208633,
+          "tp": 14,
+          "fp": 0,
+          "fn": 111,
+          "support": 125
+        },
+        "IFSC": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "IP_ADDRESS": {
+          "precision": 0.9947368421052631,
+          "recall": 0.84375,
+          "f1": 0.9130434782608695,
+          "tp": 189,
+          "fp": 1,
+          "fn": 35,
+          "support": 224
+        },
+        "JWT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "MAC_ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 138,
+          "fp": 0,
+          "fn": 0,
+          "support": 138
+        },
+        "MEDICAL_RECORD_ID": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 146,
+          "support": 146
+        },
+        "NATIONAL_ID": {
+          "precision": 1.0,
+          "recall": 0.11764705882352941,
+          "f1": 0.21052631578947367,
+          "tp": 30,
+          "fp": 0,
+          "fn": 225,
+          "support": 255
+        },
+        "OTP": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "tp": 84,
+          "fp": 0,
+          "fn": 28,
+          "support": 112
+        },
+        "PAN": {
+          "precision": 1.0,
+          "recall": 0.8193548387096774,
+          "f1": 0.900709219858156,
+          "tp": 127,
+          "fp": 0,
+          "fn": 28,
+          "support": 155
+        },
+        "PASSPORT": {
+          "precision": 1.0,
+          "recall": 0.7571801566579635,
+          "f1": 0.861812778603269,
+          "tp": 290,
+          "fp": 0,
+          "fn": 93,
+          "support": 383
+        },
+        "PASSWORD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 140,
+          "support": 140
+        },
+        "PAYMENT_CARD": {
+          "precision": 0.9148936170212766,
+          "recall": 0.18777292576419213,
+          "f1": 0.3115942028985507,
+          "tp": 43,
+          "fp": 4,
+          "fn": 186,
+          "support": 229
+        },
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1414,
+          "support": 1414
+        },
+        "PHONE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 865,
+          "support": 865
+        },
+        "PIN": {
+          "precision": 1.0,
+          "recall": 0.37333333333333335,
+          "f1": 0.5436893203883495,
+          "tp": 56,
+          "fp": 0,
+          "fn": 94,
+          "support": 150
+        },
+        "POSTAL_CODE": {
+          "precision": 0.9032258064516129,
+          "recall": 0.10486891385767791,
+          "f1": 0.18791946308724833,
+          "tp": 28,
+          "fp": 3,
+          "fn": 239,
+          "support": 267
+        },
+        "PRAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "PRIVATE_KEY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "RATION_CARD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 112,
+          "support": 112
+        },
+        "STUDENT_ID": {
+          "precision": 0.9824561403508771,
+          "recall": 0.5,
+          "f1": 0.6627218934911243,
+          "tp": 56,
+          "fp": 1,
+          "fn": 56,
+          "support": 112
+        },
+        "SWIFT_BIC": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 179,
+          "support": 179
+        },
+        "TAN": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 112,
+          "support": 112
+        },
+        "UAN": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "tp": 84,
+          "fp": 0,
+          "fn": 28,
+          "support": 112
+        },
+        "UPI_ID": {
+          "precision": 0.9964912280701754,
+          "recall": 0.8328445747800587,
+          "f1": 0.9073482428115016,
+          "tp": 284,
+          "fp": 1,
+          "fn": 57,
+          "support": 341
+        },
+        "USERNAME": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 168,
+          "support": 168
+        },
+        "VEHICLE_REG": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 398,
+          "support": 398
+        },
+        "VOTER_ID": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 112,
+          "support": 112
+        }
+      },
+      "rows": 5000,
+      "partial": 38,
+      "fully_missed": 6542,
+      "language": {
+        "en": {
+          "micro": {
+            "precision": 0.976158940397351,
+            "recall": 0.2667390517553384,
+            "f1": 0.4189880613985219,
+            "tp": 1474,
+            "fp": 36,
+            "fn": 4052,
+            "support": 5526
+          },
+          "macro_f1": 0.4863103571583912,
+          "negatives": 65,
+          "flagged": 0,
+          "exposed": 4050,
+          "rows": 2800
+        },
+        "hi": {
+          "micro": {
+            "precision": 0.9903536977491961,
+            "recall": 0.275,
+            "f1": 0.4304682040531097,
+            "tp": 308,
+            "fp": 3,
+            "fn": 812,
+            "support": 1120
+          },
+          "macro_f1": 0.273728813559322,
+          "negatives": 65,
+          "flagged": 0,
+          "exposed": 810,
+          "rows": 625
+        },
+        "hinglish": {
+          "micro": {
+            "precision": 0.9773869346733668,
+            "recall": 0.43905191873589167,
+            "f1": 0.6059190031152648,
+            "tp": 778,
+            "fp": 18,
+            "fn": 994,
+            "support": 1772
+          },
+          "macro_f1": 0.5190639269406392,
+          "negatives": 65,
+          "flagged": 0,
+          "exposed": 994,
+          "rows": 895
+        },
+        "mixed": {
+          "micro": {
+            "precision": 0.9911504424778761,
+            "recall": 0.4,
+            "f1": 0.5699745547073791,
+            "tp": 448,
+            "fp": 4,
+            "fn": 672,
+            "support": 1120
+          },
+          "macro_f1": 0.398728813559322,
+          "negatives": 65,
+          "flagged": 0,
+          "exposed": 671,
+          "rows": 625
+        },
+        "zxx": {
+          "micro": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 55,
+            "support": 55
+          },
+          "macro_f1": 0.0,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 55,
+          "rows": 55
+        }
+      },
+      "source": {
+        "cld_synthetic": {
+          "micro": {
+            "precision": 0.9931180518793012,
+            "recall": 0.41875,
+            "f1": 0.5891034699324855,
+            "tp": 1876,
+            "fp": 13,
+            "fn": 2604,
+            "support": 4480
+          },
+          "macro_f1": 0.45302226511014876,
+          "negatives": 260,
+          "flagged": 0,
+          "exposed": 2599,
+          "rows": 2500
+        },
+        "gretel": {
+          "micro": {
+            "precision": 0.9550561797752809,
+            "recall": 0.08149568552253116,
+            "f1": 0.1501766784452297,
+            "tp": 85,
+            "fp": 4,
+            "fn": 958,
+            "support": 1043
+          },
+          "macro_f1": 0.2851583615902501,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 958,
+          "rows": 500
+        },
+        "maskara": {
+          "micro": {
+            "precision": 0.9480069324090121,
+            "recall": 0.2914224826851359,
+            "f1": 0.44580277098614507,
+            "tp": 547,
+            "fp": 30,
+            "fn": 1330,
+            "support": 1877
+          },
+          "macro_f1": 0.35404713938825855,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 1330,
+          "rows": 1000
+        },
+        "nemotron": {
+          "micro": {
+            "precision": 0.9626666666666667,
+            "recall": 0.2569395017793594,
+            "f1": 0.40561797752808987,
+            "tp": 361,
+            "fp": 14,
+            "fn": 1044,
+            "support": 1405
+          },
+          "macro_f1": 0.2826026574684945,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 1044,
+          "rows": 700
+        },
+        "openpii": {
+          "micro": {
+            "precision": 1.0,
+            "recall": 0.17639593908629442,
+            "f1": 0.2998921251348436,
+            "tp": 139,
+            "fp": 0,
+            "fn": 649,
+            "support": 788
+          },
+          "macro_f1": 0.1294934640522876,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 649,
+          "rows": 300
+        }
+      }
+    },
+    "hybrid": {
+      "micro": {
+        "precision": 0.9038139351532473,
+        "recall": 0.9560095903262795,
+        "f1": 0.9291793313069909,
+        "tp": 9171,
+        "fp": 976,
+        "fn": 422,
+        "support": 9593
+      },
+      "macro_f1": 0.9390479894818833,
+      "negatives": 260,
+      "flagged": 209,
+      "exposed": 229,
+      "per_label": {
+        "AADHAAR": {
+          "precision": 0.9226190476190477,
+          "recall": 1.0,
+          "f1": 0.9597523219814241,
+          "tp": 155,
+          "fp": 13,
+          "fn": 0,
+          "support": 155
+        },
+        "ABHA": {
+          "precision": 0.9911504424778761,
+          "recall": 1.0,
+          "f1": 0.9955555555555555,
+          "tp": 112,
+          "fp": 1,
+          "fn": 0,
+          "support": 112
+        },
+        "ACCESS_TOKEN": {
+          "precision": 0.9824561403508771,
+          "recall": 1.0,
+          "f1": 0.9911504424778761,
+          "tp": 112,
+          "fp": 2,
+          "fn": 0,
+          "support": 112
+        },
+        "ADDRESS": {
+          "precision": 0.7975376196990424,
+          "recall": 0.8535871156661786,
+          "f1": 0.8246110325318247,
+          "tp": 583,
+          "fp": 148,
+          "fn": 100,
+          "support": 683
+        },
+        "API_KEY": {
+          "precision": 0.8897058823529411,
+          "recall": 0.968,
+          "f1": 0.9272030651340997,
+          "tp": 121,
+          "fp": 15,
+          "fn": 4,
+          "support": 125
+        },
+        "BANK_ACCOUNT": {
+          "precision": 0.7966101694915254,
+          "recall": 0.9690721649484536,
+          "f1": 0.8744186046511628,
+          "tp": 188,
+          "fp": 48,
+          "fn": 6,
+          "support": 194
+        },
+        "CARD_EXPIRY": {
+          "precision": 0.900990099009901,
+          "recall": 0.8125,
+          "f1": 0.8544600938967136,
+          "tp": 91,
+          "fp": 10,
+          "fn": 21,
+          "support": 112
+        },
+        "CVV": {
+          "precision": 0.900709219858156,
+          "recall": 0.9921875,
+          "f1": 0.9442379182156134,
+          "tp": 127,
+          "fp": 14,
+          "fn": 1,
+          "support": 128
+        },
+        "DOB": {
+          "precision": 0.9864864864864865,
+          "recall": 1.0,
+          "f1": 0.9931972789115646,
+          "tp": 219,
+          "fp": 3,
+          "fn": 0,
+          "support": 219
+        },
+        "DRIVING_LICENSE": {
+          "precision": 0.7162790697674418,
+          "recall": 0.8850574712643678,
+          "f1": 0.7917737789203085,
+          "tp": 154,
+          "fp": 61,
+          "fn": 20,
+          "support": 174
+        },
+        "EMAIL": {
+          "precision": 0.9982964224872232,
+          "recall": 0.9982964224872232,
+          "f1": 0.9982964224872232,
+          "tp": 586,
+          "fp": 1,
+          "fn": 1,
+          "support": 587
+        },
+        "EMPLOYEE_ID": {
+          "precision": 0.8271028037383178,
+          "recall": 0.9672131147540983,
+          "f1": 0.8916876574307305,
+          "tp": 177,
+          "fp": 37,
+          "fn": 6,
+          "support": 183
+        },
+        "GSTIN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "IBAN": {
+          "precision": 0.9763779527559056,
+          "recall": 0.992,
+          "f1": 0.9841269841269841,
+          "tp": 124,
+          "fp": 3,
+          "fn": 1,
+          "support": 125
+        },
+        "IFSC": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "IP_ADDRESS": {
+          "precision": 0.9319148936170213,
+          "recall": 0.9776785714285714,
+          "f1": 0.954248366013072,
+          "tp": 219,
+          "fp": 16,
+          "fn": 5,
+          "support": 224
+        },
+        "JWT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "MAC_ADDRESS": {
+          "precision": 0.971830985915493,
+          "recall": 1.0,
+          "f1": 0.9857142857142858,
+          "tp": 138,
+          "fp": 4,
+          "fn": 0,
+          "support": 138
+        },
+        "MEDICAL_RECORD_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 146,
+          "fp": 0,
+          "fn": 0,
+          "support": 146
+        },
+        "NATIONAL_ID": {
+          "precision": 0.8369565217391305,
+          "recall": 0.9058823529411765,
+          "f1": 0.8700564971751412,
+          "tp": 231,
+          "fp": 45,
+          "fn": 24,
+          "support": 255
+        },
+        "OTP": {
+          "precision": 0.3108974358974359,
+          "recall": 0.8660714285714286,
+          "f1": 0.45754716981132076,
+          "tp": 97,
+          "fp": 215,
+          "fn": 15,
+          "support": 112
+        },
+        "PAN": {
+          "precision": 0.9451219512195121,
+          "recall": 1.0,
+          "f1": 0.9717868338557993,
+          "tp": 155,
+          "fp": 9,
+          "fn": 0,
+          "support": 155
+        },
+        "PASSPORT": {
+          "precision": 0.9682539682539683,
+          "recall": 0.9556135770234987,
+          "f1": 0.961892247043364,
+          "tp": 366,
+          "fp": 12,
+          "fn": 17,
+          "support": 383
+        },
+        "PASSWORD": {
+          "precision": 0.9246575342465754,
+          "recall": 0.9642857142857143,
+          "f1": 0.9440559440559441,
+          "tp": 135,
+          "fp": 11,
+          "fn": 5,
+          "support": 140
+        },
+        "PAYMENT_CARD": {
+          "precision": 0.9132231404958677,
+          "recall": 0.9650655021834061,
+          "f1": 0.9384288747346072,
+          "tp": 221,
+          "fp": 21,
+          "fn": 8,
+          "support": 229
+        },
+        "PERSON": {
+          "precision": 0.9354838709677419,
+          "recall": 0.9434229137199435,
+          "f1": 0.9394366197183098,
+          "tp": 1334,
+          "fp": 92,
+          "fn": 80,
+          "support": 1414
+        },
+        "PHONE": {
+          "precision": 0.9789719626168224,
+          "recall": 0.96878612716763,
+          "f1": 0.9738524113887275,
+          "tp": 838,
+          "fp": 18,
+          "fn": 27,
+          "support": 865
+        },
+        "PIN": {
+          "precision": 0.8579881656804734,
+          "recall": 0.9666666666666667,
+          "f1": 0.9090909090909091,
+          "tp": 145,
+          "fp": 24,
+          "fn": 5,
+          "support": 150
+        },
+        "POSTAL_CODE": {
+          "precision": 0.8434504792332268,
+          "recall": 0.9887640449438202,
+          "f1": 0.9103448275862069,
+          "tp": 264,
+          "fp": 49,
+          "fn": 3,
+          "support": 267
+        },
+        "PRAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "PRIVATE_KEY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "RATION_CARD": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "STUDENT_ID": {
+          "precision": 0.9491525423728814,
+          "recall": 1.0,
+          "f1": 0.9739130434782609,
+          "tp": 112,
+          "fp": 6,
+          "fn": 0,
+          "support": 112
+        },
+        "SWIFT_BIC": {
+          "precision": 0.9361702127659575,
+          "recall": 0.9832402234636871,
+          "f1": 0.9591280653950953,
+          "tp": 176,
+          "fp": 12,
+          "fn": 3,
+          "support": 179
+        },
+        "TAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        },
+        "UAN": {
+          "precision": 0.9911504424778761,
+          "recall": 1.0,
+          "f1": 0.9955555555555555,
+          "tp": 112,
+          "fp": 1,
+          "fn": 0,
+          "support": 112
+        },
+        "UPI_ID": {
+          "precision": 0.9941690962099126,
+          "recall": 1.0,
+          "f1": 0.9970760233918129,
+          "tp": 341,
+          "fp": 2,
+          "fn": 0,
+          "support": 341
+        },
+        "USERNAME": {
+          "precision": 0.9482758620689655,
+          "recall": 0.9821428571428571,
+          "f1": 0.9649122807017544,
+          "tp": 165,
+          "fp": 9,
+          "fn": 3,
+          "support": 168
+        },
+        "VEHICLE_REG": {
+          "precision": 0.817283950617284,
+          "recall": 0.8316582914572864,
+          "f1": 0.8244084682440846,
+          "tp": 331,
+          "fp": 74,
+          "fn": 67,
+          "support": 398
+        },
+        "VOTER_ID": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 112,
+          "fp": 0,
+          "fn": 0,
+          "support": 112
+        }
+      },
+      "rows": 5000,
+      "partial": 149,
+      "fully_missed": 80,
+      "language": {
+        "en": {
+          "micro": {
+            "precision": 0.8779949022939677,
+            "recall": 0.935034382917119,
+            "f1": 0.9056173867321006,
+            "tp": 5167,
+            "fp": 718,
+            "fn": 359,
+            "support": 5526
+          },
+          "macro_f1": 0.9058603513508956,
+          "negatives": 65,
+          "flagged": 48,
+          "exposed": 218,
+          "rows": 2800
+        },
+        "hi": {
+          "micro": {
+            "precision": 0.9276094276094277,
+            "recall": 0.9839285714285714,
+            "f1": 0.9549393414211439,
+            "tp": 1102,
+            "fp": 86,
+            "fn": 18,
+            "support": 1120
+          },
+          "macro_f1": 0.9730030411828772,
+          "negatives": 65,
+          "flagged": 65,
+          "exposed": 3,
+          "rows": 625
+        },
+        "hinglish": {
+          "micro": {
+            "precision": 0.9364908503767492,
+            "recall": 0.981941309255079,
+            "f1": 0.9586776859504132,
+            "tp": 1740,
+            "fp": 118,
+            "fn": 32,
+            "support": 1772
+          },
+          "macro_f1": 0.9648431299784181,
+          "negatives": 65,
+          "flagged": 64,
+          "exposed": 8,
+          "rows": 895
+        },
+        "mixed": {
+          "micro": {
+            "precision": 0.9722222222222222,
+            "recall": 1.0,
+            "f1": 0.9859154929577465,
+            "tp": 1120,
+            "fp": 32,
+            "fn": 0,
+            "support": 1120
+          },
+          "macro_f1": 0.9909090909090909,
+          "negatives": 65,
+          "flagged": 32,
+          "exposed": 0,
+          "rows": 625
+        },
+        "zxx": {
+          "micro": {
+            "precision": 0.65625,
+            "recall": 0.7636363636363637,
+            "f1": 0.7058823529411765,
+            "tp": 42,
+            "fp": 22,
+            "fn": 13,
+            "support": 55
+          },
+          "macro_f1": 0.7924528301886793,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 0,
+          "rows": 55
+        }
+      },
+      "source": {
+        "cld_synthetic": {
+          "micro": {
+            "precision": 0.947896647448217,
+            "recall": 0.9908482142857142,
+            "f1": 0.9688966495689185,
+            "tp": 4439,
+            "fp": 244,
+            "fn": 41,
+            "support": 4480
+          },
+          "macro_f1": 0.9800020470764043,
+          "negatives": 260,
+          "flagged": 209,
+          "exposed": 21,
+          "rows": 2500
+        },
+        "gretel": {
+          "micro": {
+            "precision": 0.697165991902834,
+            "recall": 0.825503355704698,
+            "f1": 0.7559262510974539,
+            "tp": 861,
+            "fp": 374,
+            "fn": 182,
+            "support": 1043
+          },
+          "macro_f1": 0.6769866078266845,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 135,
+          "rows": 500
+        },
+        "maskara": {
+          "micro": {
+            "precision": 0.9120654396728016,
+            "recall": 0.9504528502930207,
+            "f1": 0.9308635533524654,
+            "tp": 1784,
+            "fp": 172,
+            "fn": 93,
+            "support": 1877
+          },
+          "macro_f1": 0.9384657695134042,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 24,
+          "rows": 1000
+        },
+        "nemotron": {
+          "micro": {
+            "precision": 0.9539748953974896,
+            "recall": 0.9736654804270463,
+            "f1": 0.9637196195843607,
+            "tp": 1368,
+            "fp": 66,
+            "fn": 37,
+            "support": 1405
+          },
+          "macro_f1": 0.9580324967093157,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 24,
+          "rows": 700
+        },
+        "openpii": {
+          "micro": {
+            "precision": 0.8569725864123957,
+            "recall": 0.9124365482233503,
+            "f1": 0.8838352796558082,
+            "tp": 719,
+            "fp": 120,
+            "fn": 69,
+            "support": 788
+          },
+          "macro_f1": 0.8889632409300532,
+          "negatives": 0,
+          "flagged": 0,
+          "exposed": 25,
+          "rows": 300
+        }
+      }
+    }
+  },
+  "model_to_hybrid": {
+    "correct_added": 3,
+    "correct_lost": 0,
+    "false_added": 16,
+    "false_removed": 13
+  }
+}
