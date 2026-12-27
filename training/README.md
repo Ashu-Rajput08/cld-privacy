@@ -12,5 +12,3 @@ Run scripts from the repository root. The runtime library and its examples do no
 | 6 | [train.py](train.py), [balance.py](balance.py) | Fine-tune on the GPU, rank checkpoints by validation macro F1 and measure the selected model on a separate challenge |
 
 The [current Colab notebook](../notebooks/training.ipynb) embeds the training code. It checks the archive checksum before training. When you edit training code or data, regenerate the notebook and review the resulting diff. Archived notebooks document previous experiments.
-
-Phase numbers in archive names, audit keys and hashes identify historical datasets. See [the research history](../docs/history/README.md). Keep raw data, processed examples, checkpoint files and notebook outputs out of Git.
