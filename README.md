@@ -98,7 +98,7 @@ Try `python examples/basic_usage.py` after installing from a checkout. It runs w
 ## Project guide
 
 - [Contributing and starter tasks](CONTRIBUTING.md) · [Community standards](CODE_OF_CONDUCT.md) · [Security reporting](SECURITY.md)
-- [Data and samples](data/README.md) · [Training](training/README.md) · [Research history](docs/history/README.md) · [Release checklist](docs/RELEASE.md) · [Changelog](CHANGELOG.md)
+- [Data and samples](data/README.md) · [Training](training/README.md) · [Research history](docs/history/README.md)  · [Changelog](CHANGELOG.md)
 - [Code license](LICENSE) · [Model and dataset notices](THIRD_PARTY_NOTICES.md)
 
 The repository contains the Python library, training and evaluation tools, notebooks, synthetic templates and aggregate reports. Model weights and raw or processed training records are distributed separately or regenerated locally.
