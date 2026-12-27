@@ -22,7 +22,7 @@ Use fictional material only. Do not paste real names, contact details, account n
 
 1. Fork the repository, clone your fork and create a topic branch. Keep each pull request focused on one problem.
 2. Use a virtual environment with Python 3.11 or later. From the project root run `python -m pip install -e .`.
-3. Run `python -m unittest discover -s tests -v`. Data-dependent checks skip when their local inputs are absent. See [development notes](docs/DEVELOPMENT.md).
+3. Run `python -m unittest discover -s tests -v`. Data-dependent checks skip when their local inputs are absent.
 4. Reproduce the problem with a small test. Include both a sensitive example that must remain protected and a similar ordinary example. Assert labels and offsets as well as the output text.
 5. Run the suite again, review `git diff` and `git status --short`, and remove generated data, credentials, environments, weights and notebook outputs from your proposed changes.
 6. Open a pull request describing the user impact, the change, how you tested it and any remaining risks. Update public docs when behavior changes.
