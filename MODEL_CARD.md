@@ -23,7 +23,7 @@ metrics:
 ---
 # CLD Privacy · Multilingual MiniLM for sensitive text
 
-**Checkpoint** · Phase 7.1, epoch 3 · **Maintainer** · [ashuraj08](https://huggingface.co/ashuraj08)
+**Checkpoint** · Phase 7.1, epoch 3 · **Maintainer** · [ashuraj08](https://huggingface.co/ashuraj08) [Ashu-Rajput08](https://github.com/Ashu-Rajput08)
 
 CLD labels sensitive spans in English, Hindi, Romanized Hindi and Hindi-English mixed text. The checkpoint predicts 40 entity types through 81 BIO tags, including the outside tag. Categories cover contact information, Indian identifiers, health records, financial details, network addresses and credentials. The [configuration](https://huggingface.co/ashuraj08/cld-privacy/blob/main/phase71/config.json) lists each tag.
 
