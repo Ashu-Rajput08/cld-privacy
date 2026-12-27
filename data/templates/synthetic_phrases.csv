@@ -1,0 +1,801 @@
+label|en|hi|hinglish|mixed
+PERSON|The applicant is @|आवेदक का नाम @ है|Mera naam @ hai|Applicant का नाम @ है
+PERSON|Yesterday I met @ at the station|कल स्टेशन पर @ से मुलाकात हुई|Kal station pe @ se mila tha|कल station पर @ से मुलाकात हुई
+PERSON|Who invited @ to the interview?|@ को साक्षात्कार में किसने बुलाया?|@ ko interview ke liye kisne bulaya?|@ को interview के लिए किसने बुलाया?
+PERSON|My colleague @ will handle the refund|मेरे साथ काम करने वाले @ पैसे लौटाने की प्रक्रिया संभालेंगे|Mere colleague @ refund dekh lenge|मेरे साथी @ refund संभालेंगे
+PERSON|The letter was signed by @|पत्र पर @ के हस्ताक्षर हैं|Letter par @ ke sign hain|पत्र पर @ के signatures हैं
+PERSON|@ just called about the delivery|अभी सामान के बारे में @ का फ़ोन आया था|@ ka abhi delivery ke liye call aaya tha|अभी delivery के बारे में @ का फ़ोन आया
+PERSON|Address the complaint to @|शिकायत @ के नाम लिखें|Complaint @ ke naam likh dena|शिकायत @ को address करें
+PERSON|My sister asked me to contact @|मेरी बहन ने मुझे @ से संपर्क करने को कहा|Didi ne bola @ se baat kar lo|दीदी ने @ से contact करने को कहा
+PERSON|Did you get a reply from @ yet?|क्या @ का जवाब आ गया?|@ ka reply aaya kya ab tak?|क्या @ का reply आया?
+PERSON|We booked a room under @|कमरा @ के नाम से बुक किया था|Room @ ke naam se book hua tha|Room की booking @ के नाम से है
+PERSON|Thanks for your help, @!|मदद के लिए धन्यवाद, @!|Thanks @, kaafi help hui|शुक्रिया @, बहुत help मिली
+PERSON|The winner of the scholarship is @|छात्रवृत्ति @ को मिली है|Scholarship @ ko mili hai|Scholarship के लिए @ को चुना गया
+PERSON|I need a birthday message for @|@ के लिए जन्मदिन की शुभकामनाएँ लिखें|@ ke liye birthday wish likh do|@ के लिए birthday message लिखें
+PERSON|Only @ attended both meetings|दोनों बैठकों में सिर्फ़ @ मौजूद थे|Dono meetings mein sirf @ aaye the|दोनों meetings में सिर्फ़ @ आए थे
+PERSON|Ask @ to call back after lunch|@ से कहिए कि खाने के बाद फ़ोन करें|@ ko bolna lunch ke baad call karein|@ को कहना lunch के बाद फ़ोन करें
+PERSON|The parcel was collected by @|पार्सल @ ने लिया था|Parcel toh @ le gaye the|Parcel लेने @ आए थे
+PERSON|Our teacher @ explained the assignment|हमारे शिक्षक @ ने काम समझाया|Hamare teacher @ ne assignment samjhaya|हमारे teacher @ ने काम समझाया
+PERSON|I think the author is @|मुझे लगता है इसे @ ने लिखा है|Shayad @ ne ye likha hai|मेरे ख्याल से author @ हैं
+PERSON|Please introduce me to @|मेरा परिचय @ से करा दीजिए|Mujhe @ se introduce kara do|मुझे @ से introduce करा दें
+PERSON|The next person in the queue is @|कतार में अगला नाम @ है|Line mein agla naam @ hai|Queue में अगला नाम @ है
+EMAIL|Send the receipt to @|रसीद @ पर भेज दें|Receipt @ pe bhejna|Receipt को @ पर भेजें
+EMAIL|My invitation to @ bounced|@ पर भेजा निमंत्रण लौट आया|@ pe invite bounce ho gaya|@ पर भेजा invite वापस आया
+EMAIL|Copy @ on the reply|जवाब की एक प्रति @ पर भी भेजें|Reply mein @ ko CC karna|जवाब में @ को CC करें
+EMAIL|I never received the link at @|@ पर लिंक नहीं मिला|@ pe link aaya hi nahi|@ पर कोई link नहीं आया
+EMAIL|My profile still lists the old email address @|मेरी जानकारी में ईमेल पते का पुराना मान @ अब भी है|Profile mein abhi bhi purani entry hai, email ID @|Profile में अभी भी email address के आगे @ है
+EMAIL|Use @ as the email address on future orders|अगले ऑर्डर पर ईमेल पते में @ रखें|Agli baar order mein email ID ke liye @ rakhna|अगले order पर email address में @ रखें
+EMAIL|The courier couldn't verify the email address shown as @|कूरियर वाले ईमेल पते में लिखे @ की पुष्टि नहीं कर पाए|Courier wale email ID @ verify nahi kar paaye|कूरियर वाले email address @ की पुष्टि नहीं कर पाए
+EMAIL|I gave support @ when they asked for the email address|सहायता दल ने ईमेल पता पूछा तो मैंने @ बता दिया|Support ne email ID poocha tha toh maine @ bataya|Support ने email address पूछा तो मैंने @ बताया
+EMAIL|At checkout the email address changed back to @|भुगतान के समय ईमेल पता फिर से @ हो गया|Checkout pe email ID mein phir se @ aa gaya|भुगतान करते समय email address में फिर @ आया
+EMAIL|Can I keep the same email address @ for both recipients?|क्या दोनों प्राप्तकर्ताओं के लिए ईमेल पते में @ रख सकते हैं?|Dono ke liye same email ID @ rakh sakte hain kya?|दोनों के लिए एक ही email address @ रख सकते हैं?
+EMAIL|The contact list has two entries with email address @|संपर्क सूची में ईमेल पता @ वाली दो प्रविष्टियाँ हैं|Contacts mein email ID @ do jagah mila|संपर्क सूची में email address @ दो जगह मिला
+EMAIL|@ is the email address my family uses for deliveries|घर पर सामान मँगाते समय हम ईमेल पते में @ लिखते हैं|Ghar pe delivery ke liye hum email ID mein @ daalte hain|घर पर delivery के लिए हम email address में @ लिखते हैं
+EMAIL|I typed @ in the email address box by mistake|गलती से ईमेल पते वाले खाने में @ लिख दिया|Galti se @ daal diya email ID wale box mein|गलती से email address वाले box में @ डाल दिया
+EMAIL|I can read @ but the heading above it says email address|ऊपर ईमेल पता लिखा है और नीचे @ पढ़ा जा रहा है|Upar email ID likha hai aur neeche @|ऊपर email address लिखा है और नीचे @ है
+EMAIL|The last line of the message reveals the email address as @|संदेश की आखिरी पंक्ति में ईमेल पते के आगे @ दिखता है|Message ki last line mein email ID ke saath @ bhi aa gaya|संदेश की आखिरी line में email address के साथ @ भी आ गया
+EMAIL|The form is blank until I paste @ as the email address|जब तक ईमेल पते में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|email ID mein @ paste karte hi form bhar gaya|email address में @ डालते ही बाकी form भर गया
+EMAIL|I found a note that just says email address — @|एक पर्ची मिली जिस पर बस ईमेल पता — @ लिखा है|Ek parchi mili, sirf email ID — @ likha tha|एक पर्ची मिली जिस पर email address — @ लिखा है
+EMAIL|I copied @ from the email address field|मैंने ईमेल पते वाले खाने से @ कॉपी किया|Maine @ copy kiya tha email ID se|मैंने email address वाले खाने से @ copy किया
+EMAIL|The scanner reads the email address as @|स्कैन करने पर ईमेल पते की जगह @ मिलता है|Scan kiya toh email ID mein @ aaya|Scan करने पर email address में @ आया
+EMAIL|Please hide the email address @ before sharing this screenshot|तस्वीर भेजने से पहले ईमेल पते वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle email ID wala part @ blur karna|तस्वीर भेजने से पहले email address वाला हिस्सा @ blur करें
+PHONE|Call me at @|मुझे @ पर फ़ोन करें|Mujhe @ pe call karna|मेरा contact number @ है
+PHONE|I missed two calls from @|@ से दो कॉल छूट गईं|@ se do missed calls aayi|@ से दो missed calls आईं
+PHONE|Text @ when you arrive|पहुँचकर @ पर संदेश भेजें|Pahunch ke @ pe SMS karna|पहुँचकर @ पर SMS करें
+PHONE|You can reach reception on @|स्वागत कक्ष से @ पर बात करें|Reception se @ pe baat hogi|Reception से @ पर बात करें
+PHONE|My profile still lists the old phone number @|मेरी जानकारी में फ़ोन नंबर का पुराना मान @ अब भी है|Profile mein abhi bhi purani entry hai, phone number @|Profile में अभी भी phone number के आगे @ है
+PHONE|Use @ as the phone number on future orders|अगले ऑर्डर पर फ़ोन नंबर में @ रखें|Agli baar order mein phone number ke liye @ rakhna|अगले order पर phone number में @ रखें
+PHONE|The courier couldn't verify the phone number shown as @|कूरियर वाले फ़ोन नंबर में लिखे @ की पुष्टि नहीं कर पाए|Courier wale phone number @ verify nahi kar paaye|कूरियर वाले phone number @ की पुष्टि नहीं कर पाए
+PHONE|I gave support @ when they asked for the phone number|सहायता दल ने फ़ोन नंबर पूछा तो मैंने @ बता दिया|Support ne phone number poocha tha toh maine @ bataya|Support ने phone number पूछा तो मैंने @ बताया
+PHONE|At checkout the phone number changed back to @|भुगतान के समय फ़ोन नंबर फिर से @ हो गया|Checkout pe phone number mein phir se @ aa gaya|भुगतान करते समय phone number में फिर @ आया
+PHONE|Can I keep the same phone number @ for both recipients?|क्या दोनों प्राप्तकर्ताओं के लिए फ़ोन नंबर में @ रख सकते हैं?|Dono ke liye same phone number @ rakh sakte hain kya?|दोनों के लिए एक ही phone number @ रख सकते हैं?
+PHONE|The contact list has two entries with phone number @|संपर्क सूची में फ़ोन नंबर @ वाली दो प्रविष्टियाँ हैं|Contacts mein phone number @ do jagah mila|संपर्क सूची में phone number @ दो जगह मिला
+PHONE|@ is the phone number my family uses for deliveries|घर पर सामान मँगाते समय हम फ़ोन नंबर में @ लिखते हैं|Ghar pe delivery ke liye hum phone number mein @ daalte hain|घर पर delivery के लिए हम phone number में @ लिखते हैं
+PHONE|Please hide the phone number @ before sharing this screenshot|तस्वीर भेजने से पहले फ़ोन नंबर वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle phone number wala part @ blur karna|तस्वीर भेजने से पहले phone number वाला हिस्सा @ blur करें
+PHONE|The chat transcript still contains @ next to the phone number label|बातचीत की प्रति में अब भी फ़ोन नंबर के आगे @ मौजूद है|Chat history mein abhi bhi phone number ke aage @ pada hai|बातचीत की copy में अभी भी phone number के आगे @ है
+PHONE|Is @ the right phone number?|क्या फ़ोन नंबर के लिए @ सही है?|phone number ki jagah @ sahi hai kya?|क्या phone number के लिए @ सही है?
+PHONE|Remove the line containing phone number = @ from the draft|मसौदे से फ़ोन नंबर = @ वाली पंक्ति हटा दें|Draft mein se phone number = @ wali line hata do|मसौदे से phone number = @ वाली line हटाएँ
+PHONE|The phone number disappeared when I hit save, even though I entered @|फ़ोन नंबर में @ लिखा था पर सहेजते ही मिट गया|phone number mein @ tha par save karte hi gayab ho gaya|phone number में @ था पर save करते ही मिट गया
+PHONE|Check whether the phone number matches @ exactly|जाँचें कि फ़ोन नंबर वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna phone number ke saamne exactly @ hai kya|देखें कि phone number वाले खाने में ठीक @ लिखा है या नहीं
+PHONE|For the phone number I used @ instead of leaving it empty|फ़ोन नंबर का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|phone number khaali chhodne ki jagah maine @ bhar diya|phone number खाली छोड़ने की जगह मैंने @ भर दिया
+PHONE|@ appears twice under phone number|‘फ़ोन नंबर’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai phone number ke neeche|phone number के नीचे @ दो बार दिखता है
+ADDRESS|Deliver to @|सामान @ पर भेजिए|Parcel @ par dena|Delivery के लिए पता @ है
+ADDRESS|I moved to @ last week|पिछले हफ़्ते मैं @ में रहने लगा|Pichhle hafte @ shift hua|पिछले हफ़्ते @ shift हुआ
+ADDRESS|The driver is waiting outside @|चालक @ के बाहर इंतज़ार कर रहा है|Driver @ ke bahar khada hai|Driver @ के बाहर है
+ADDRESS|Collect the return from @ tomorrow|कल @ से सामान वापस ले जाएँ|Kal @ se pickup kar lena|कल @ से pickup कर लें
+ADDRESS|The home address in my application should be corrected to @|आवेदन में घर का पते की जगह @ दर्ज करें|Application mein ghar ka pata ko @ kar do|आवेदन में home address बदलकर @ करें
+ADDRESS|Look up the file using @ as the home address|घर का पते के आधार पर @ की फ़ाइल खोजें|ghar ke pate se search karo, value @ hai|home address की मदद से @ का record खोजें
+ADDRESS|My original document shows @ under home address|मूल दस्तावेज़ में घर का पते के सामने @ है|Original document pe ghar ka pata ki jagah @ hai|मूल दस्तावेज़ में home address के आगे @ है
+ADDRESS|The clerk found an earlier entry for this home address — @|कर्मचारी के मुताबिक घर का पते के रूप में @ पहले से दर्ज है|Counter pe bola ghar ke pate mein @ pehle se registered hai|कर्मचारी ने कहा कि home address में @ पहले से दर्ज है
+ADDRESS|Do I need proof that my home address is @?|क्या घर का पते के लिए @ का प्रमाण देना होगा?|ghar ke pate ke liye @ ka proof bhi dena padega kya?|क्या home address के लिए @ का प्रमाण देना पड़ेगा?
+ADDRESS|My receipt lists @ as the home address but the portal shows something else|रसीद पर घर का पते के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe ghar ke pate mein @ hai par portal pe kuch aur hai|रसीद पर home address में @ है पर portal पर कुछ और है
+ADDRESS|I quoted @ when they asked for the home address during verification|सत्यापन में घर का पता पूछने पर मैंने @ बताया|Verification mein ghar ka pata poocha toh maine @ bataya|जाँच के दौरान home address पूछने पर मैंने @ बताया
+ADDRESS|No records were found for home address @|घर का पता @ से जुड़ा कोई रिकॉर्ड नहीं मिला|ghar ka pata @ se koi record nahi mila|home address @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+ADDRESS|My request is on hold until they verify the home address I supplied — @|घर का पते के तौर पर @ की पुष्टि के बाद ही आवेदन आगे बढ़ेगा|ghar ka pata @ confirm karne ke baad hi request aage badhegi|home address @ की पुष्टि के बाद ही आवेदन आगे बढ़ेगा
+ADDRESS|The spelling on the certificate is wrong even though the home address matches @|प्रमाणपत्र पर नाम गलत है लेकिन घर का पता सही है — @|Certificate pe naam galat hai par ghar ka pata sahi hai — @|प्रमाणपत्र पर नाम गलत है पर home address सही है — @
+ADDRESS|@ appears twice under home address|‘घर का पता’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai ghar ke pate ke neeche|home address के नीचे @ दो बार दिखता है
+ADDRESS|I only noticed the home address after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र घर का पते पर पड़ी — @|Print nikalne ke baad ghar ka pata dikha — @|पन्ना print करने पर home address दिखा — @
+ADDRESS|I typed @ in the home address box by mistake|गलती से घर का पते वाले खाने में @ लिख दिया|Galti se @ daal diya ghar ka pata wale box mein|गलती से home address वाले box में @ डाल दिया
+ADDRESS|I can read @ but the heading above it says home address|ऊपर घर का पता लिखा है और नीचे @ पढ़ा जा रहा है|Upar ghar ka pata likha hai aur neeche @|ऊपर home address लिखा है और नीचे @ है
+ADDRESS|The last line of the message reveals the home address as @|संदेश की आखिरी पंक्ति में घर का पते के आगे @ दिखता है|Message ki last line mein ghar ke pate ke saath @ bhi aa gaya|संदेश की आखिरी line में home address के साथ @ भी आ गया
+ADDRESS|The form is blank until I paste @ as the home address|जब तक घर का पते में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|ghar ke pate mein @ paste karte hi form bhar gaya|home address में @ डालते ही बाकी form भर गया
+DOB|I was born on @|मेरी जन्मतिथि @ है|Meri paidaish @ ko hui thi|मेरी date of birth @ है
+DOB|The birth certificate says I was born on @|जन्म प्रमाणपत्र के अनुसार मेरा जन्म @ को हुआ|Birth certificate ke hisaab se mera janam @ ko hua|Birth certificate पर जन्म की तारीख @ है
+DOB|How old is someone born on @?|@ को जन्मे व्यक्ति की उम्र कितनी होगी?|@ ko paida hue insaan ki age kitni hogi?|@ को जन्मे व्यक्ति की age कितनी है?
+DOB|My daughter was born on @|मेरी बेटी का जन्म @ को हुआ था|Beti ka janam @ ko hua tha|मेरी बेटी की birth date @ है
+DOB|My school records have the wrong birth date, @|स्कूल में मेरी जन्मतिथि गलती से @ दर्ज है|School mein galat DOB @ hai|स्कूल में मेरी DOB गलती से @ लिखी है
+DOB|Born on @, am I eligible for the scholarship?|मेरा जन्म @ को हुआ था। क्या मुझे छात्रवृत्ति मिल सकती है?|Meri DOB @ hai, scholarship milegi kya?|मेरा जन्म @ को हुआ। क्या मैं scholarship के योग्य हूँ?
+DOB|My passport lists @ as my birth date|पासपोर्ट में मेरी जन्मतिथि @ दर्ज है|Passport pe meri DOB @ hai|पासपोर्ट में date of birth @ है
+DOB|The twins were born on @|जुड़वाँ बच्चों की जन्मतिथि @ है|Dono twins @ ko paida hue the|दोनों बच्चों की birth date @ है
+DOB|I reversed the day and month of my birth date @|आवेदन में जन्मतिथि @ का दिन और महीना उलट गया|Form mein DOB @ ka din aur mahina ulta ho gaya|आवेदन में DOB @ का दिन और महीना उलट गया
+DOB|My father was born on @ in a village|मेरे पिता का जन्म @ को एक गाँव में हुआ|Papa ka janam @ ko ek gaon mein hua tha|पापा की birth date @ है और जन्म गाँव में हुआ था
+DOB|Calculate my retirement date from my birth date @|मेरी जन्मतिथि @ से सेवानिवृत्ति की तारीख निकालें|Meri DOB @ se retirement ki date nikalo|मेरी DOB @ से रिटायरमेंट की तारीख निकालें
+DOB|My insurer needs proof of my birth date @|बीमा कंपनी ने जन्मतिथि @ का प्रमाण माँगा है|Insurance company ko DOB @ ka proof chahiye|बीमा कंपनी ने birth date @ का प्रमाण माँगा
+DOB|I copied @ from the date of birth field|मैंने जन्मतिथि वाले खाने से @ कॉपी किया|Maine @ copy kiya tha date of birth se|मैंने birth date वाले खाने से @ copy किया
+DOB|The scanner reads the date of birth as @|स्कैन करने पर जन्मतिथि की जगह @ मिलता है|Scan kiya toh date of birth mein @ aaya|Scan करने पर birth date में @ आया
+DOB|Please hide the date of birth @ before sharing this screenshot|तस्वीर भेजने से पहले जन्मतिथि वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle date of birth wala part @ blur karna|तस्वीर भेजने से पहले birth date वाला हिस्सा @ blur करें
+DOB|The chat transcript still contains @ next to the date of birth label|बातचीत की प्रति में अब भी जन्मतिथि के आगे @ मौजूद है|Chat history mein abhi bhi date of birth ke aage @ pada hai|बातचीत की copy में अभी भी birth date के आगे @ है
+DOB|Is @ the right date of birth?|क्या जन्मतिथि के लिए @ सही है?|date of birth ki jagah @ sahi hai kya?|क्या birth date के लिए @ सही है?
+DOB|Remove the line containing date of birth = @ from the draft|मसौदे से जन्मतिथि = @ वाली पंक्ति हटा दें|Draft mein se date of birth = @ wali line hata do|मसौदे से birth date = @ वाली line हटाएँ
+DOB|The date of birth disappeared when I hit save, even though I entered @|जन्मतिथि में @ लिखा था पर सहेजते ही मिट गया|date of birth mein @ tha par save karte hi gayab ho gaya|birth date में @ था पर save करते ही मिट गया
+DOB|Check whether the date of birth matches @ exactly|जाँचें कि जन्मतिथि वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna date of birth ke saamne exactly @ hai kya|देखें कि birth date वाले खाने में ठीक @ लिखा है या नहीं
+POSTAL_CODE|The postal code is @|इलाके का पिन कोड @ है|Area ka pin code @ hai|यहाँ का postal code @ है
+POSTAL_CODE|Do you ship to postcode @?|क्या डाक कोड @ में सामान भेजते हैं?|Pin code @ mein delivery hoti hai kya?|क्या PIN code @ में सामान भेजते हैं?
+POSTAL_CODE|Which post office covers @?|@ किस डाकघर का पिन है?|@ kis post office ka PIN hai?|@ किस post office का पिन है?
+POSTAL_CODE|The parcel went to the wrong PIN area, @|पार्सल गलत डाक क्षेत्र @ में चला गया|Parcel galat PIN @ par chala gaya|Parcel गलत पिन कोड @ पर गया
+POSTAL_CODE|My profile still lists the old postal code @|मेरी जानकारी में डाक पिन कोड का पुराना मान @ अब भी है|Profile mein abhi bhi purani entry hai, area ka PIN code @|Profile में अभी भी postal code के आगे @ है
+POSTAL_CODE|Use @ as the postal code on future orders|अगले ऑर्डर पर डाक पिन कोड में @ रखें|Agli baar order mein area ka PIN code ke liye @ rakhna|अगले order पर postal code में @ रखें
+POSTAL_CODE|The courier couldn't verify the postal code shown as @|कूरियर वाले डाक पिन कोड में लिखे @ की पुष्टि नहीं कर पाए|Courier wale area ka PIN code @ verify nahi kar paaye|कूरियर वाले postal code @ की पुष्टि नहीं कर पाए
+POSTAL_CODE|I gave support @ when they asked for the postal code|सहायता दल ने डाक पिन कोड पूछा तो मैंने @ बता दिया|Support ne area ka PIN code poocha tha toh maine @ bataya|Support ने postal code पूछा तो मैंने @ बताया
+POSTAL_CODE|At checkout the postal code changed back to @|भुगतान के समय डाक पिन कोड फिर से @ हो गया|Checkout pe area ka PIN code mein phir se @ aa gaya|भुगतान करते समय postal code में फिर @ आया
+POSTAL_CODE|Can I keep the same postal code @ for both recipients?|क्या दोनों प्राप्तकर्ताओं के लिए डाक पिन कोड में @ रख सकते हैं?|Dono ke liye same area ka PIN code @ rakh sakte hain kya?|दोनों के लिए एक ही postal code @ रख सकते हैं?
+POSTAL_CODE|The contact list has two entries with postal code @|संपर्क सूची में डाक पिन कोड @ वाली दो प्रविष्टियाँ हैं|Contacts mein area ka PIN code @ do jagah mila|संपर्क सूची में postal code @ दो जगह मिला
+POSTAL_CODE|@ is the postal code my family uses for deliveries|घर पर सामान मँगाते समय हम डाक पिन कोड में @ लिखते हैं|Ghar pe delivery ke liye hum area ka PIN code mein @ daalte hain|घर पर delivery के लिए हम postal code में @ लिखते हैं
+POSTAL_CODE|Check whether the postal code matches @ exactly|जाँचें कि डाक पिन कोड वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna area ka PIN code ke saamne exactly @ hai kya|देखें कि postal code वाले खाने में ठीक @ लिखा है या नहीं
+POSTAL_CODE|For the postal code I used @ instead of leaving it empty|डाक पिन कोड का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|area ka PIN code khaali chhodne ki jagah maine @ bhar diya|postal code खाली छोड़ने की जगह मैंने @ भर दिया
+POSTAL_CODE|@ appears twice under postal code|‘डाक पिन कोड’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai area ka PIN code ke neeche|postal code के नीचे @ दो बार दिखता है
+POSTAL_CODE|I only noticed the postal code after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र डाक पिन कोड पर पड़ी — @|Print nikalne ke baad area ka PIN code dikha — @|पन्ना print करने पर postal code दिखा — @
+POSTAL_CODE|I typed @ in the postal code box by mistake|गलती से डाक पिन कोड वाले खाने में @ लिख दिया|Galti se @ daal diya area ka PIN code wale box mein|गलती से postal code वाले box में @ डाल दिया
+POSTAL_CODE|I can read @ but the heading above it says postal code|ऊपर डाक पिन कोड लिखा है और नीचे @ पढ़ा जा रहा है|Upar area ka PIN code likha hai aur neeche @|ऊपर postal code लिखा है और नीचे @ है
+POSTAL_CODE|The last line of the message reveals the postal code as @|संदेश की आखिरी पंक्ति में डाक पिन कोड के आगे @ दिखता है|Message ki last line mein area ka PIN code ke saath @ bhi aa gaya|संदेश की आखिरी line में postal code के साथ @ भी आ गया
+POSTAL_CODE|The form is blank until I paste @ as the postal code|जब तक डाक पिन कोड में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|area ka PIN code mein @ paste karte hi form bhar gaya|postal code में @ डालते ही बाकी form भर गया
+USERNAME|I sign in as @|मेरा उपयोगकर्ता नाम @ है|Mera username @ hai|मैं @ से login करता हूँ
+USERNAME|The handle @ is already taken|उपयोगकर्ता नाम @ पहले से लिया गया है|@ username pehle se taken hai|@ वाला username पहले से लिया गया है
+USERNAME|Follow me under the handle @|मुझे @ उपयोगकर्ता नाम से खोजें|Meri profile @ se dhoondo|मेरी profile @ से खोजें
+USERNAME|I forgot which account uses the login name @|याद नहीं कि @ किस खाते का उपयोगकर्ता नाम है|@ kis account ka login naam tha yaad nahi|@ किस खाते का login नाम था?
+USERNAME|The username in my application should be corrected to @|आवेदन में उपयोगकर्ता नाम की जगह @ दर्ज करें|Application mein username ko @ kar do|आवेदन में username बदलकर @ करें
+USERNAME|Look up the file using @ as the username|उपयोगकर्ता नाम के आधार पर @ की फ़ाइल खोजें|username se search karo, value @ hai|username की मदद से @ का record खोजें
+USERNAME|The forum mentions me as @|मंच पर मेरा उपयोगकर्ता नाम @ है|Forum par mera handle @ hai|मंच पर मेरा username @ है
+USERNAME|Is @ available as a gaming handle?|क्या खेल में उपयोगकर्ता नाम @ उपलब्ध है?|Game mein @ handle le sakta hu kya?|क्या खेल में username @ मिल सकता है?
+USERNAME|I want to change my screen name from @|मैं स्क्रीन पर दिखने वाला नाम @ बदलना चाहता हूँ|Apna screen name @ badalna hai|मुझे अपना screen name @ बदलना है
+USERNAME|The recovery email lists my login as @|खाता बहाल करने वाले ईमेल में मेरा उपयोगकर्ता नाम @ है|Recovery mail mein login ID @ hai|खाता बहाली के संदेश में login ID @ है
+USERNAME|I quoted @ when they asked for the username during verification|सत्यापन में उपयोगकर्ता नाम पूछने पर मैंने @ बताया|Verification mein username poocha toh maine @ bataya|जाँच के दौरान username पूछने पर मैंने @ बताया
+USERNAME|No records were found for username @|उपयोगकर्ता नाम @ से जुड़ा कोई रिकॉर्ड नहीं मिला|username @ se koi record nahi mila|username @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+USERNAME|My account was suspended under the handle @|उपयोगकर्ता नाम @ वाला खाता बंद है|Handle @ wala account suspend ho gaya|मेरा handle @ निलंबित है
+USERNAME|My profile link still contains my old username @|प्रोफ़ाइल के लिंक में पुराना उपयोगकर्ता नाम @ है|Profile link mein purana username @ hai|प्रोफ़ाइल में पुराना username @ दिखता है
+USERNAME|The form is blank until I paste @ as the username|जब तक उपयोगकर्ता नाम में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|username mein @ paste karte hi form bhar gaya|username में @ डालते ही बाकी form भर गया
+USERNAME|I found a note that just says username — @|एक पर्ची मिली जिस पर बस उपयोगकर्ता नाम — @ लिखा है|Ek parchi mili, sirf username — @ likha tha|एक पर्ची मिली जिस पर username — @ लिखा है
+USERNAME|I copied @ from the username field|मैंने उपयोगकर्ता नाम वाले खाने से @ कॉपी किया|Maine @ copy kiya tha username se|मैंने username वाले खाने से @ copy किया
+USERNAME|The scanner reads the username as @|स्कैन करने पर उपयोगकर्ता नाम की जगह @ मिलता है|Scan kiya toh username mein @ aaya|Scan करने पर username में @ आया
+USERNAME|Please hide the username @ before sharing this screenshot|तस्वीर भेजने से पहले उपयोगकर्ता नाम वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle username wala part @ blur karna|तस्वीर भेजने से पहले username वाला हिस्सा @ blur करें
+USERNAME|The chat transcript still contains @ next to the username label|बातचीत की प्रति में अब भी उपयोगकर्ता नाम के आगे @ मौजूद है|Chat history mein abhi bhi username ke aage @ pada hai|बातचीत की copy में अभी भी username के आगे @ है
+PAYMENT_CARD|I paid with card number @|भुगतान के लिए कार्ड नंबर @ था|Card no @ se pay kiya tha|मैंने card @ से भुगतान किया
+PAYMENT_CARD|I froze card @ after losing my wallet|बटुआ खोने पर कार्ड @ बंद करवाया|Wallet khoya toh card @ block karaya|बटुआ खोने पर card @ बंद कराया
+PAYMENT_CARD|Was the refund sent to card @?|क्या रकम कार्ड @ पर लौटी?|Refund card @ pe aaya kya?|क्या refund कार्ड @ पर आया?
+PAYMENT_CARD|The checkout page stored card @ without asking|भुगतान पृष्ठ ने बिना पूछे कार्ड @ सहेज लिया|Bina pooche card @ save ho gaya|बिना पूछे card @ सहेज लिया गया
+PAYMENT_CARD|The bank rejected a transfer that used card number @|बैंक ने कार्ड नंबर @ वाले भुगतान को अस्वीकार कर दिया|Bank ne card number @ wali transfer reject kar di|बैंक ने card number @ वाली transfer रोक दी
+PAYMENT_CARD|The beneficiary details list @ under card number|लाभार्थी के विवरण में कार्ड नंबर के सामने @ है|Beneficiary ki details mein card number ke neeche @ hai|लाभार्थी की details में card number के नीचे @ है
+PAYMENT_CARD|Our accounts team needs confirmation of the card number shown here — @|लेखा विभाग ने इस कार्ड नंबर की पुष्टि माँगी है — @|Accounts team ko card number verify karna hai — @|लेखा विभाग को card number की पुष्टि चाहिए — @
+PAYMENT_CARD|Can we reverse the payment linked to card number @?|क्या कार्ड नंबर @ वाला भुगतान वापस हो सकता है?|card number @ wali payment reverse ho sakti hai kya?|card number @ वाला भुगतान reverse हो सकता है?
+PAYMENT_CARD|I spotted an unfamiliar card number on the payment slip — @|भुगतान पर्ची पर यह विवरण समझ नहीं आया — कार्ड नंबर @|Payment slip par ek alag card number dikha — @|भुगतान की slip पर अलग card number दिखा — @
+PAYMENT_CARD|The saved payee uses @ for the card number|सहेजे गए प्राप्तकर्ता के लिए कार्ड नंबर में @ है|Saved payee ke card number mein @ hai|सहेजे गए payee के card number में @ है
+PAYMENT_CARD|The refund is pending because the card number was entered as @|कार्ड नंबर में @ भरने के कारण वापसी रुकी हुई है|card number mein @ bharne se refund atak gaya|card number में @ भरने के कारण refund अटका है
+PAYMENT_CARD|The invoice and the bank disagree about card number @|बिल और बैंक में कार्ड नंबर @ का मिलान नहीं हुआ|Invoice aur bank mein card number @ match nahi hua|बिल पर card number @ बैंक से match नहीं हुआ
+PAYMENT_CARD|Remove the line containing card number = @ from the draft|मसौदे से कार्ड नंबर = @ वाली पंक्ति हटा दें|Draft mein se card number = @ wali line hata do|मसौदे से card number = @ वाली line हटाएँ
+PAYMENT_CARD|The card number disappeared when I hit save, even though I entered @|कार्ड नंबर में @ लिखा था पर सहेजते ही मिट गया|card number mein @ tha par save karte hi gayab ho gaya|card number में @ था पर save करते ही मिट गया
+PAYMENT_CARD|Check whether the card number matches @ exactly|जाँचें कि कार्ड नंबर वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna card number ke saamne exactly @ hai kya|देखें कि card number वाले खाने में ठीक @ लिखा है या नहीं
+PAYMENT_CARD|For the card number I used @ instead of leaving it empty|कार्ड नंबर का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|card number khaali chhodne ki jagah maine @ bhar diya|card number खाली छोड़ने की जगह मैंने @ भर दिया
+PAYMENT_CARD|@ appears twice under card number|‘कार्ड नंबर’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai card number ke neeche|card number के नीचे @ दो बार दिखता है
+PAYMENT_CARD|I only noticed the card number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र कार्ड नंबर पर पड़ी — @|Print nikalne ke baad card number dikha — @|पन्ना print करने पर card number दिखा — @
+PAYMENT_CARD|I typed @ in the card number box by mistake|गलती से कार्ड नंबर वाले खाने में @ लिख दिया|Galti se @ daal diya card number wale box mein|गलती से card number वाले box में @ डाल दिया
+PAYMENT_CARD|I can read @ but the heading above it says card number|ऊपर कार्ड नंबर लिखा है और नीचे @ पढ़ा जा रहा है|Upar card number likha hai aur neeche @|ऊपर card number लिखा है और नीचे @ है
+BANK_ACCOUNT|Credit the refund to account @|रकम खाता संख्या @ में डालें|Paise account @ mein bhejo|Refund खाते @ में भेजें
+BANK_ACCOUNT|My salary goes into account @|वेतन खाते @ में आता है|Salary account @ mein aati hai|वेतन account @ में आता है
+BANK_ACCOUNT|Send me a statement for bank account @|खाता @ का विवरण भेज दें|Account @ ki statement bhejo|खाते @ का statement भेजें
+BANK_ACCOUNT|A debit appeared on account @ overnight|रात में खाते @ से रकम कटी|Raat ko account @ se paise kat gaye|रात में account @ से पैसे कटे
+BANK_ACCOUNT|The bank rejected a transfer that used bank account number @|बैंक ने बैंक खाता संख्या @ वाले भुगतान को अस्वीकार कर दिया|Bank ne bank account number @ wali transfer reject kar di|बैंक ने account number @ वाली transfer रोक दी
+BANK_ACCOUNT|The beneficiary details list @ under bank account number|लाभार्थी के विवरण में बैंक खाता संख्या के सामने @ है|Beneficiary ki details mein bank account number ke neeche @ hai|लाभार्थी की details में account number के नीचे @ है
+BANK_ACCOUNT|Our accounts team needs confirmation of the bank account number shown here — @|लेखा विभाग ने इस बैंक खाता संख्या की पुष्टि माँगी है — @|Accounts team ko bank account number verify karna hai — @|लेखा विभाग को account number की पुष्टि चाहिए — @
+BANK_ACCOUNT|Can we reverse the payment linked to bank account number @?|क्या बैंक खाता संख्या @ वाला भुगतान वापस हो सकता है?|bank account number @ wali payment reverse ho sakti hai kya?|account number @ वाला भुगतान reverse हो सकता है?
+BANK_ACCOUNT|I spotted an unfamiliar bank account number on the payment slip — @|भुगतान पर्ची पर यह विवरण समझ नहीं आया — बैंक खाता संख्या @|Payment slip par ek alag bank account number dikha — @|भुगतान की slip पर अलग account number दिखा — @
+BANK_ACCOUNT|The saved payee uses @ for the bank account number|सहेजे गए प्राप्तकर्ता के लिए बैंक खाता संख्या में @ है|Saved payee ke bank account number mein @ hai|सहेजे गए payee के account number में @ है
+BANK_ACCOUNT|The refund is pending because the bank account number was entered as @|बैंक खाता संख्या में @ भरने के कारण वापसी रुकी हुई है|bank account number mein @ bharne se refund atak gaya|account number में @ भरने के कारण refund अटका है
+BANK_ACCOUNT|The invoice and the bank disagree about bank account number @|बिल और बैंक में बैंक खाता संख्या @ का मिलान नहीं हुआ|Invoice aur bank mein bank account number @ match nahi hua|बिल पर account number @ बैंक से match नहीं हुआ
+BANK_ACCOUNT|I can read @ but the heading above it says bank account number|ऊपर बैंक खाता संख्या लिखा है और नीचे @ पढ़ा जा रहा है|Upar bank account number likha hai aur neeche @|ऊपर account number लिखा है और नीचे @ है
+BANK_ACCOUNT|The last line of the message reveals the bank account number as @|संदेश की आखिरी पंक्ति में बैंक खाता संख्या के आगे @ दिखता है|Message ki last line mein bank account number ke saath @ bhi aa gaya|संदेश की आखिरी line में account number के साथ @ भी आ गया
+BANK_ACCOUNT|The form is blank until I paste @ as the bank account number|जब तक बैंक खाता संख्या में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|bank account number mein @ paste karte hi form bhar gaya|account number में @ डालते ही बाकी form भर गया
+BANK_ACCOUNT|I found a note that just says bank account number — @|एक पर्ची मिली जिस पर बस बैंक खाता संख्या — @ लिखा है|Ek parchi mili, sirf bank account number — @ likha tha|एक पर्ची मिली जिस पर account number — @ लिखा है
+BANK_ACCOUNT|I copied @ from the bank account number field|मैंने बैंक खाता संख्या वाले खाने से @ कॉपी किया|Maine @ copy kiya tha bank account number se|मैंने account number वाले खाने से @ copy किया
+BANK_ACCOUNT|The scanner reads the bank account number as @|स्कैन करने पर बैंक खाता संख्या की जगह @ मिलता है|Scan kiya toh bank account number mein @ aaya|Scan करने पर account number में @ आया
+BANK_ACCOUNT|Please hide the bank account number @ before sharing this screenshot|तस्वीर भेजने से पहले बैंक खाता संख्या वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle bank account number wala part @ blur karna|तस्वीर भेजने से पहले account number वाला हिस्सा @ blur करें
+BANK_ACCOUNT|The chat transcript still contains @ next to the bank account number label|बातचीत की प्रति में अब भी बैंक खाता संख्या के आगे @ मौजूद है|Chat history mein abhi bhi bank account number ke aage @ pada hai|बातचीत की copy में अभी भी account number के आगे @ है
+IBAN|My international account IBAN is @|मेरे खाते का आईबैन @ है|Bank kan IBAN @ hai|विदेशी खाते का IBAN @ है
+IBAN|The overseas client paid into IBAN @|विदेशी ग्राहक ने आईबैन @ पर भुगतान किया|Foreign client ne IBAN @ par paise bheje|विदेशी ग्राहक ने IBAN @ पर रकम भेजी
+IBAN|Does IBAN @ need a country prefix?|क्या आईबैन @ में देश कोड चाहिए?|IBAN @ mein country prefix chahiye kya?|क्या IBAN @ में देश का कोड चाहिए?
+IBAN|My statement shows the international account as @|विवरण में अंतरराष्ट्रीय खाता संख्या @ है|Statement mein international account no @ hai|विवरण में international account number @ है
+IBAN|The bank rejected a transfer that used IBAN @|बैंक ने आईबैन @ वाले भुगतान को अस्वीकार कर दिया|Bank ne IBAN @ wali transfer reject kar di|बैंक ने IBAN @ वाली transfer रोक दी
+IBAN|The beneficiary details list @ under IBAN|लाभार्थी के विवरण में आईबैन के सामने @ है|Beneficiary ki details mein IBAN ke neeche @ hai|लाभार्थी की details में IBAN के नीचे @ है
+IBAN|Our accounts team needs confirmation of the IBAN shown here — @|लेखा विभाग ने इस आईबैन की पुष्टि माँगी है — @|Accounts team ko IBAN verify karna hai — @|लेखा विभाग को IBAN की पुष्टि चाहिए — @
+IBAN|Can we reverse the payment linked to IBAN @?|क्या आईबैन @ वाला भुगतान वापस हो सकता है?|IBAN @ wali payment reverse ho sakti hai kya?|IBAN @ वाला भुगतान reverse हो सकता है?
+IBAN|I spotted an unfamiliar IBAN on the payment slip — @|भुगतान पर्ची पर यह विवरण समझ नहीं आया — आईबैन @|Payment slip par ek alag IBAN dikha — @|भुगतान की slip पर अलग IBAN दिखा — @
+IBAN|The saved payee uses @ for the IBAN|सहेजे गए प्राप्तकर्ता के लिए आईबैन में @ है|Saved payee ke IBAN mein @ hai|सहेजे गए payee के IBAN में @ है
+IBAN|The refund is pending because the IBAN was entered as @|आईबैन में @ भरने के कारण वापसी रुकी हुई है|IBAN mein @ bharne se refund atak gaya|IBAN में @ भरने के कारण refund अटका है
+IBAN|The invoice and the bank disagree about IBAN @|बिल और बैंक में आईबैन @ का मिलान नहीं हुआ|Invoice aur bank mein IBAN @ match nahi hua|बिल पर IBAN @ बैंक से match नहीं हुआ
+IBAN|The chat transcript still contains @ next to the IBAN label|बातचीत की प्रति में अब भी आईबैन के आगे @ मौजूद है|Chat history mein abhi bhi IBAN ke aage @ pada hai|बातचीत की copy में अभी भी IBAN के आगे @ है
+IBAN|Is @ the right IBAN?|क्या आईबैन के लिए @ सही है?|IBAN ki jagah @ sahi hai kya?|क्या IBAN के लिए @ सही है?
+IBAN|Remove the line containing IBAN = @ from the draft|मसौदे से आईबैन = @ वाली पंक्ति हटा दें|Draft mein se IBAN = @ wali line hata do|मसौदे से IBAN = @ वाली line हटाएँ
+IBAN|The IBAN disappeared when I hit save, even though I entered @|आईबैन में @ लिखा था पर सहेजते ही मिट गया|IBAN mein @ tha par save karte hi gayab ho gaya|IBAN में @ था पर save करते ही मिट गया
+IBAN|Check whether the IBAN matches @ exactly|जाँचें कि आईबैन वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhnan IBAN ke saamne exactly @ hai kya|देखें कि IBAN वाले खाने में ठीक @ लिखा है या नहीं
+IBAN|For the IBAN I used @ instead of leaving it empty|आईबैन का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|IBAN khaali chhodne ki jagah maine @ bhar diya|IBAN खाली छोड़ने की जगह मैंने @ भर दिया
+IBAN|@ appears twice under IBAN|‘आईबैन’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai IBAN ke neeche|IBAN के नीचे @ दो बार दिखता है
+IBAN|I only noticed the IBAN after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र आईबैन पर पड़ी — @|Print nikalne ke baad IBAN dikha — @|पन्ना print करने पर IBAN दिखा — @
+SWIFT_BIC|The receiving bank uses BIC @|बैंक का स्विफ्ट कोड @ है|Bank ka swift code @ hai|शाखा का SWIFT code @ है
+SWIFT_BIC|Which bank uses BIC @?|स्विफ्ट पहचान @ किस बैंक की है?|BIC @ kis bank ka hai?|BIC @ किस बैंक का है?
+SWIFT_BIC|Route this wire through SWIFT @|विदेशी भुगतान स्विफ्ट @ से भेजें|Wire transfer SWIFT @ se bhejna|विदेशी भुगतान SWIFT @ से भेजें
+SWIFT_BIC|The correspondent bank gave me @ as its BIC|मध्यस्थ बैंक ने अपना बीआईसी @ बताया|Beech wale bank ka BIC @ mila|मध्यस्थ बैंक का BIC @ मिला
+SWIFT_BIC|The bank rejected a transfer that used SWIFT code @|बैंक ने स्विफ्ट कोड @ वाले भुगतान को अस्वीकार कर दिया|Bank ne SWIFT code @ wali transfer reject kar di|बैंक ने SWIFT code @ वाली transfer रोक दी
+SWIFT_BIC|The beneficiary details list @ under SWIFT code|लाभार्थी के विवरण में स्विफ्ट कोड के सामने @ है|Beneficiary ki details mein SWIFT code ke neeche @ hai|लाभार्थी की details में SWIFT code के नीचे @ है
+SWIFT_BIC|Our accounts team needs confirmation of the SWIFT code shown here — @|लेखा विभाग ने इस स्विफ्ट कोड की पुष्टि माँगी है — @|Accounts team ko SWIFT code verify karna hai — @|लेखा विभाग को SWIFT code की पुष्टि चाहिए — @
+SWIFT_BIC|Can we reverse the payment linked to SWIFT code @?|क्या स्विफ्ट कोड @ वाला भुगतान वापस हो सकता है?|SWIFT code @ wali payment reverse ho sakti hai kya?|SWIFT code @ वाला भुगतान reverse हो सकता है?
+SWIFT_BIC|I spotted an unfamiliar SWIFT code on the payment slip — @|भुगतान पर्ची पर यह विवरण समझ नहीं आया — स्विफ्ट कोड @|Payment slip par ek alag SWIFT code dikha — @|भुगतान की slip पर अलग SWIFT code दिखा — @
+SWIFT_BIC|The saved payee uses @ for the SWIFT code|सहेजे गए प्राप्तकर्ता के लिए स्विफ्ट कोड में @ है|Saved payee ke SWIFT code mein @ hai|सहेजे गए payee के SWIFT code में @ है
+SWIFT_BIC|The refund is pending because the SWIFT code was entered as @|स्विफ्ट कोड में @ भरने के कारण वापसी रुकी हुई है|SWIFT code mein @ bharne se refund atak gaya|SWIFT code में @ भरने के कारण refund अटका है
+SWIFT_BIC|The invoice and the bank disagree about SWIFT code @|बिल और बैंक में स्विफ्ट कोड @ का मिलान नहीं हुआ|Invoice aur bank mein SWIFT code @ match nahi hua|बिल पर SWIFT code @ बैंक से match नहीं हुआ
+SWIFT_BIC|I only noticed the SWIFT code after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र स्विफ्ट कोड पर पड़ी — @|Print nikalne ke baad SWIFT code dikha — @|पन्ना print करने पर SWIFT code दिखा — @
+SWIFT_BIC|I typed @ in the SWIFT code box by mistake|गलती से स्विफ्ट कोड वाले खाने में @ लिख दिया|Galti se @ daal diya SWIFT code wale box mein|गलती से SWIFT code वाले box में @ डाल दिया
+SWIFT_BIC|I can read @ but the heading above it says SWIFT code|ऊपर स्विफ्ट कोड लिखा है और नीचे @ पढ़ा जा रहा है|Upar SWIFT code likha hai aur neeche @|ऊपर SWIFT code लिखा है और नीचे @ है
+SWIFT_BIC|The last line of the message reveals the SWIFT code as @|संदेश की आखिरी पंक्ति में स्विफ्ट कोड के आगे @ दिखता है|Message ki last line mein SWIFT code ke saath @ bhi aa gaya|संदेश की आखिरी line में SWIFT code के साथ @ भी आ गया
+SWIFT_BIC|The form is blank until I paste @ as the SWIFT code|जब तक स्विफ्ट कोड में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|SWIFT code mein @ paste karte hi form bhar gaya|SWIFT code में @ डालते ही बाकी form भर गया
+SWIFT_BIC|I found a note that just says SWIFT code — @|एक पर्ची मिली जिस पर बस स्विफ्ट कोड — @ लिखा है|Ek parchi mili, sirf SWIFT code — @ likha tha|एक पर्ची मिली जिस पर SWIFT code — @ लिखा है
+SWIFT_BIC|I copied @ from the SWIFT code field|मैंने स्विफ्ट कोड वाले खाने से @ कॉपी किया|Maine @ copy kiya tha SWIFT code se|मैंने SWIFT code वाले खाने से @ copy किया
+SWIFT_BIC|The scanner reads the SWIFT code as @|स्कैन करने पर स्विफ्ट कोड की जगह @ मिलता है|Scan kiya toh SWIFT code mein @ aaya|Scan करने पर SWIFT code में @ आया
+CVV|The card security code is @|कार्ड के पीछे का सुरक्षा कोड @ है|Card ke peeche CVV @ hai|कार्ड का CVV @ है
+CVV|The back of my card reads @ beside the signature|कार्ड के पीछे हस्ताक्षर के पास सुरक्षा अंक @ हैं|Card ke peeche sign ke paas @ likha hai|कार्ड के पीछे signature के पास CVV @ है
+CVV|I confused the CVV @ with my PIN|मैंने कार्ड के सुरक्षा अंक @ को पिन समझ लिया|CVV @ ko PIN samajh liya tha|मैंने CVV @ को पिन समझ लिया
+CVV|Do I retype @ when asked for CVC?|कार्ड सुरक्षा कोड पूछने पर क्या फिर @ भरूँ?|CVC maange toh phir se @ daalun kya?|CVC पूछने पर क्या फिर @ भरना है?
+CVV|I accidentally shared the card security code @ in a group chat|गलती से समूह में कार्ड सुरक्षा कोड @ भेज दिया|Galti se group mein CVV @ share kar diya|गलती से group में CVV @ भेज दिया
+CVV|After three attempts with @ the card security code field locked|कार्ड सुरक्षा कोड में तीन बार @ डालने के बाद वह खाना बंद हो गया|CVV mein @ teen baar dala toh field lock ho gayi|CVV में तीन बार @ डालने पर field बंद हो गई
+CVV|The card security code is still visible as @ when I turn off autofill|अपने आप भरने का विकल्प बंद करने पर भी कार्ड सुरक्षा कोड में @ दिखता है|Autofill off kiya phir bhi CVV mein @ dikhta hai|Autofill बंद करने पर भी CVV में @ दिखता है
+CVV|Could entering @ as my card security code be why verification failed?|क्या कार्ड सुरक्षा कोड में @ डालने से जाँच विफल हुई?|CVV mein @ daalne se verification fail hua kya?|क्या CVV में @ डालने से verification रुका?
+CVV|Someone on the call read out my card security code, @|फ़ोन पर किसी ने मेरा गोपनीय विवरण पढ़ा, कार्ड सुरक्षा कोड — @|Call pe kisi ne CVV bol diya, @|फ़ोन पर किसी ने CVV पढ़ दिया, @
+CVV|I cleared the clipboard after pasting @ into the card security code box|कार्ड सुरक्षा कोड में @ चिपकाने के बाद मैंने क्लिपबोर्ड साफ़ कर दिया|CVV mein @ paste karke clipboard clear kar diya|CVV में @ डालकर clipboard साफ़ किया
+CVV|Should I report it if the card security code was exposed as @?|अगर कार्ड सुरक्षा कोड का मान @ उजागर हो गया है तो क्या शिकायत करूँ?|CVV @ leak ho gaya toh report karun kya?|अगर CVV @ उजागर हो गया तो report करूँ?
+CVV|Instead of dots the card security code box displays @|बिंदुओं की जगह कार्ड सुरक्षा कोड में @ दिखाई देता है|CVV mein dots ki jagah @ dikh raha hai|CVV में dots की जगह @ दिखता है
+CVV|The scanner reads the card security code as @|स्कैन करने पर कार्ड सुरक्षा कोड की जगह @ मिलता है|Scan kiya toh CVV mein @ aaya|Scan करने पर CVV में @ आया
+CVV|Please hide the card security code @ before sharing this screenshot|तस्वीर भेजने से पहले कार्ड सुरक्षा कोड वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle CVV wala part @ blur karna|तस्वीर भेजने से पहले CVV वाला हिस्सा @ blur करें
+CVV|The chat transcript still contains @ next to the card security code label|बातचीत की प्रति में अब भी कार्ड सुरक्षा कोड के आगे @ मौजूद है|Chat history mein abhi bhi CVV ke aage @ pada hai|बातचीत की copy में अभी भी CVV के आगे @ है
+CVV|Is @ the right card security code?|क्या कार्ड सुरक्षा कोड के लिए @ सही है?|CVV ki jagah @ sahi hai kya?|क्या CVV के लिए @ सही है?
+CVV|Remove the line containing card security code = @ from the draft|मसौदे से कार्ड सुरक्षा कोड = @ वाली पंक्ति हटा दें|Draft mein se CVV = @ wali line hata do|मसौदे से CVV = @ वाली line हटाएँ
+CVV|The card security code disappeared when I hit save, even though I entered @|कार्ड सुरक्षा कोड में @ लिखा था पर सहेजते ही मिट गया|CVV mein @ tha par save karte hi gayab ho gaya|CVV में @ था पर save करते ही मिट गया
+CVV|Check whether the card security code matches @ exactly|जाँचें कि कार्ड सुरक्षा कोड वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna CVV ke saamne exactly @ hai kya|देखें कि CVV वाले खाने में ठीक @ लिखा है या नहीं
+CVV|For the card security code I used @ instead of leaving it empty|कार्ड सुरक्षा कोड का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|CVV khaali chhodne ki jagah maine @ bhar diya|CVV खाली छोड़ने की जगह मैंने @ भर दिया
+PIN|I set my ATM PIN to @|मैंने एटीएम का पिन @ रखा है|ATM ka pin @ rakha tha|मेरा UPI PIN @ है
+PIN|My debit card PIN used to be @|मेरे डेबिट कार्ड का पुराना पिन @ था|Pehle debit card ka PIN @ tha|पहले मेरा debit card PIN @ था
+PIN|The ATM refused my PIN @|एटीएम ने पिन @ स्वीकार नहीं किया|ATM ne PIN @ nahi liya|ATM पर पिन @ नहीं चला
+PIN|I changed my UPI PIN from @ yesterday|कल मैंने यूपीआई पिन @ बदल दिया|Kal UPI ka purana PIN @ badla|कल मैंने UPI पिन @ बदला
+PIN|I accidentally shared the banking PIN @ in a group chat|गलती से समूह में बैंकिंग पिन @ भेज दिया|Galti se group mein banking PIN @ share kar diya|गलती से group में banking PIN @ भेज दिया
+PIN|After three attempts with @ the banking PIN field locked|बैंकिंग पिन में तीन बार @ डालने के बाद वह खाना बंद हो गया|banking PIN mein @ teen baar dala toh field lock ho gayi|banking PIN में तीन बार @ डालने पर field बंद हो गई
+PIN|The banking PIN is still visible as @ when I turn off autofill|अपने आप भरने का विकल्प बंद करने पर भी बैंकिंग पिन में @ दिखता है|Autofill off kiya phir bhi banking PIN mein @ dikhta hai|Autofill बंद करने पर भी banking PIN में @ दिखता है
+PIN|Could entering @ as my banking PIN be why verification failed?|क्या बैंकिंग पिन में @ डालने से जाँच विफल हुई?|banking PIN mein @ daalne se verification fail hua kya?|क्या banking PIN में @ डालने से verification रुका?
+PIN|Someone on the call read out my banking PIN, @|फ़ोन पर किसी ने मेरा गोपनीय विवरण पढ़ा, बैंकिंग पिन — @|Call pe kisi ne banking PIN bol diya, @|फ़ोन पर किसी ने banking PIN पढ़ दिया, @
+PIN|I cleared the clipboard after pasting @ into the banking PIN box|बैंकिंग पिन में @ चिपकाने के बाद मैंने क्लिपबोर्ड साफ़ कर दिया|banking PIN mein @ paste karke clipboard clear kar diya|banking PIN में @ डालकर clipboard साफ़ किया
+PIN|Should I report it if the banking PIN was exposed as @?|अगर बैंकिंग पिन का मान @ उजागर हो गया है तो क्या शिकायत करूँ?|banking PIN @ leak ho gaya toh report karun kya?|अगर banking PIN @ उजागर हो गया तो report करूँ?
+PIN|Instead of dots the banking PIN box displays @|बिंदुओं की जगह बैंकिंग पिन में @ दिखाई देता है|banking PIN mein dots ki jagah @ dikh raha hai|banking PIN में dots की जगह @ दिखता है
+PIN|For the banking PIN I used @ instead of leaving it empty|बैंकिंग पिन का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|banking PIN khaali chhodne ki jagah maine @ bhar diya|banking PIN खाली छोड़ने की जगह मैंने @ भर दिया
+PIN|@ appears twice under banking PIN|‘बैंकिंग पिन’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai banking PIN ke neeche|banking PIN के नीचे @ दो बार दिखता है
+PIN|I only noticed the banking PIN after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र बैंकिंग पिन पर पड़ी — @|Print nikalne ke baad banking PIN dikha — @|पन्ना print करने पर banking PIN दिखा — @
+PIN|I typed @ in the banking PIN box by mistake|गलती से बैंकिंग पिन वाले खाने में @ लिख दिया|Galti se @ daal diya banking PIN wale box mein|गलती से banking PIN वाले box में @ डाल दिया
+PIN|I can read @ but the heading above it says banking PIN|ऊपर बैंकिंग पिन लिखा है और नीचे @ पढ़ा जा रहा है|Upar banking PIN likha hai aur neeche @|ऊपर banking PIN लिखा है और नीचे @ है
+PIN|The last line of the message reveals the banking PIN as @|संदेश की आखिरी पंक्ति में बैंकिंग पिन के आगे @ दिखता है|Message ki last line mein banking PIN ke saath @ bhi aa gaya|संदेश की आखिरी line में banking PIN के साथ @ भी आ गया
+PIN|The form is blank until I paste @ as the banking PIN|जब तक बैंकिंग पिन में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|banking PIN mein @ paste karte hi form bhar gaya|banking PIN में @ डालते ही बाकी form भर गया
+PIN|I found a note that just says banking PIN — @|एक पर्ची मिली जिस पर बस बैंकिंग पिन — @ लिखा है|Ek parchi mili, sirf banking PIN — @ likha tha|एक पर्ची मिली जिस पर banking PIN — @ लिखा है
+CARD_EXPIRY|The card expires in @|कार्ड की वैधता @ तक है|Card @ tak valid hai|कार्ड पर valid thru @ लिखा है
+CARD_EXPIRY|Is a card marked valid thru @ still usable?|कार्ड पर वैधता @ है तो क्या यह चलेगा?|Card pe valid thru @ hai, abhi chalega kya?|कार्ड पर valid thru @ है, अभी चलेगा?
+CARD_EXPIRY|The replacement card has @ printed under expiry|नए कार्ड पर समाप्ति तिथि @ छपी है|Naye card par expiry @ chhapi hai|नए कार्ड पर expiry @ छपी है
+CARD_EXPIRY|Remind me to renew my card before it expires in @|कार्ड की अवधि @ में खत्म होने से पहले याद दिलाना|Card @ mein expire hoga, pehle yaad dilana|कार्ड @ में expire होगा, पहले याद दिलाएँ
+CARD_EXPIRY|Does @ mean the card works until the end of that month?|कार्ड पर @ लिखा है तो क्या महीने के आखिरी दिन तक चलेगा?|Card pe @ hai toh month end tak chalega kya?|कार्ड पर @ है तो month end तक चलेगा?
+CARD_EXPIRY|My wallet app shortened the expiry to @|बटुए के ऐप ने कार्ड की अवधि को छोटा करके @ लिखा|Wallet app ne card expiry short karke @ likhi|Wallet में कार्ड की अवधि सिर्फ @ दिखी
+CARD_EXPIRY|Should I use @ for the month and year on the payment page?|भुगतान पेज पर कार्ड के महीने और साल के लिए @ भरूँ?|Payment page pe card ka month aur year @ daalun kya?|भुगतान पेज पर card expiry में @ भरूँ?
+CARD_EXPIRY|The debit card was renewed but still shows an expiry of @|डेबिट कार्ड बदल गया पर वैधता अब भी @ तक है|Debit card naya mila par expiry abhi bhi @ hai|डेबिट कार्ड बदला फिर भी expiry @ है
+CARD_EXPIRY|I mixed up the issue date with the expiry date @ on my card|मैंने कार्ड की समाप्ति तिथि @ को जारी होने की तिथि समझ लिया|Card ki expiry @ ko issue date samajh liya|कार्ड की expiry @ को मैंने जारी होने की तारीख समझ लिया
+CARD_EXPIRY|The bank says my card will stop working after @|बैंक ने कहा कि @ के बाद कार्ड नहीं चलेगा|Bank ne bola @ ke baad card nahi chalega|बैंक के मुताबिक @ के बाद card बंद हो जाएगा
+CARD_EXPIRY|The payment failed because the card expired in @|कार्ड की अवधि @ में खत्म होने से भुगतान नहीं हुआ|Card @ mein expire hua isliye payment nahi hui|कार्ड @ में expire हुआ इसलिए भुगतान नहीं हुआ
+CARD_EXPIRY|I found a note that just says card expiry date — @|एक पर्ची मिली जिस पर बस कार्ड की समाप्ति तिथि — @ लिखा है|Ek parchi mili, sirf card ki expiry — @ likha tha|एक पर्ची मिली जिस पर card expiry — @ लिखा है
+CARD_EXPIRY|I copied @ from the card expiry date field|मैंने कार्ड की समाप्ति तिथि वाले खाने से @ कॉपी किया|Maine @ copy kiya tha card ki expiry se|मैंने card expiry वाले खाने से @ copy किया
+CARD_EXPIRY|The scanner reads the card expiry date as @|स्कैन करने पर कार्ड की समाप्ति तिथि की जगह @ मिलता है|Scan kiya toh card ki expiry mein @ aaya|Scan करने पर card expiry में @ आया
+CARD_EXPIRY|Please hide the card expiry date @ before sharing this screenshot|तस्वीर भेजने से पहले कार्ड की समाप्ति तिथि वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle card ki expiry wala part @ blur karna|तस्वीर भेजने से पहले card expiry वाला हिस्सा @ blur करें
+CARD_EXPIRY|The chat transcript still contains @ next to the card expiry date label|बातचीत की प्रति में अब भी कार्ड की समाप्ति तिथि के आगे @ मौजूद है|Chat history mein abhi bhi card ki expiry ke aage @ pada hai|बातचीत की copy में अभी भी card expiry के आगे @ है
+CARD_EXPIRY|Is @ the right card expiry date?|क्या कार्ड की समाप्ति तिथि के लिए @ सही है?|card ki expiry ki jagah @ sahi hai kya?|क्या card expiry के लिए @ सही है?
+CARD_EXPIRY|Remove the line containing card expiry date = @ from the draft|मसौदे से कार्ड की समाप्ति तिथि = @ वाली पंक्ति हटा दें|Draft mein se card ki expiry = @ wali line hata do|मसौदे से card expiry = @ वाली line हटाएँ
+CARD_EXPIRY|The card expiry date disappeared when I hit save, even though I entered @|कार्ड की समाप्ति तिथि में @ लिखा था पर सहेजते ही मिट गया|card ki expiry mein @ tha par save karte hi gayab ho gaya|card expiry में @ था पर save करते ही मिट गया
+CARD_EXPIRY|Check whether the card expiry date matches @ exactly|जाँचें कि कार्ड की समाप्ति तिथि वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna card ki expiry ke saamne exactly @ hai kya|देखें कि card expiry वाले खाने में ठीक @ लिखा है या नहीं
+PASSWORD|I used @ as my password|मेरा पासवर्ड @ था|Password @ rakha tha|मेरा पुराना password @ था
+PASSWORD|I can't sign in with my old password @|पुराने पासवर्ड @ से खाता नहीं खुल रहा|Purane password @ se login nahi ho raha|पुराने password @ से खाता नहीं खुल रहा
+PASSWORD|The password manager suggests @|पासवर्ड प्रबंधक ने @ सुझाया|Password manager ne @ suggest kiya|Password manager ने @ सुझाया
+PASSWORD|I reset the password to @ yesterday|कल पासवर्ड बदलकर @ रखा|Kal password change karke @ kar diya|कल password बदलकर @ रखा
+PASSWORD|I accidentally shared the password @ in a group chat|गलती से समूह में पासवर्ड @ भेज दिया|Galti se group mein password @ share kar diya|गलती से group में password @ भेज दिया
+PASSWORD|After three attempts with @ the password field locked|पासवर्ड में तीन बार @ डालने के बाद वह खाना बंद हो गया|password mein @ teen baar dala toh field lock ho gayi|password में तीन बार @ डालने पर field बंद हो गई
+PASSWORD|The password is still visible as @ when I turn off autofill|अपने आप भरने का विकल्प बंद करने पर भी पासवर्ड में @ दिखता है|Autofill off kiya phir bhi password mein @ dikhta hai|Autofill बंद करने पर भी password में @ दिखता है
+PASSWORD|Could entering @ as my password be why verification failed?|क्या पासवर्ड में @ डालने से जाँच विफल हुई?|password mein @ daalne se verification fail hua kya?|क्या password में @ डालने से verification रुका?
+PASSWORD|Someone on the call read out my password, @|फ़ोन पर किसी ने मेरा गोपनीय विवरण पढ़ा, पासवर्ड — @|Call pe kisi ne password bol diya, @|फ़ोन पर किसी ने password पढ़ दिया, @
+PASSWORD|I cleared the clipboard after pasting @ into the password box|पासवर्ड में @ चिपकाने के बाद मैंने क्लिपबोर्ड साफ़ कर दिया|password mein @ paste karke clipboard clear kar diya|password में @ डालकर clipboard साफ़ किया
+PASSWORD|Should I report it if the password was exposed as @?|अगर पासवर्ड का मान @ उजागर हो गया है तो क्या शिकायत करूँ?|password @ leak ho gaya toh report karun kya?|अगर password @ उजागर हो गया तो report करूँ?
+PASSWORD|Instead of dots the password box displays @|बिंदुओं की जगह पासवर्ड में @ दिखाई देता है|password mein dots ki jagah @ dikh raha hai|password में dots की जगह @ दिखता है
+PASSWORD|The password disappeared when I hit save, even though I entered @|पासवर्ड में @ लिखा था पर सहेजते ही मिट गया|password mein @ tha par save karte hi gayab ho gaya|password में @ था पर save करते ही मिट गया
+PASSWORD|Check whether the password matches @ exactly|जाँचें कि पासवर्ड वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna password ke saamne exactly @ hai kya|देखें कि password वाले खाने में ठीक @ लिखा है या नहीं
+PASSWORD|For the password I used @ instead of leaving it empty|पासवर्ड का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|password khaali chhodne ki jagah maine @ bhar diya|password खाली छोड़ने की जगह मैंने @ भर दिया
+PASSWORD|@ appears twice under password|‘पासवर्ड’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai password ke neeche|password के नीचे @ दो बार दिखता है
+PASSWORD|I only noticed the password after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र पासवर्ड पर पड़ी — @|Print nikalne ke baad password dikha — @|पन्ना print करने पर password दिखा — @
+PASSWORD|I typed @ in the password box by mistake|गलती से पासवर्ड वाले खाने में @ लिख दिया|Galti se @ daal diya password wale box mein|गलती से password वाले box में @ डाल दिया
+PASSWORD|I can read @ but the heading above it says password|ऊपर पासवर्ड लिखा है और नीचे @ पढ़ा जा रहा है|Upar password likha hai aur neeche @|ऊपर password लिखा है और नीचे @ है
+PASSWORD|The last line of the message reveals the password as @|संदेश की आखिरी पंक्ति में पासवर्ड के आगे @ दिखता है|Message ki last line mein password ke saath @ bhi aa gaya|संदेश की आखिरी line में password के साथ @ भी आ गया
+API_KEY|The SDK uses API key @|सेवा की एपीआई कुंजी @ है|API ki key @ thi|इस सेवा की API key @ है
+API_KEY|Requests billed to API key @ doubled|एपीआई कुंजी @ पर अनुरोध दोगुने हुए|API key @ pe requests double ho gayi|API key @ पर अनुरोध दोगुने हुए
+API_KEY|Revoke the developer key @ after the demo|प्रदर्शन के बाद एपीआई कुंजी @ रद्द करें|Demo ke baad API key @ hata dena|Demo के बाद API कुंजी @ रद्द करें
+API_KEY|My sample uses the header X-API-Key: @|नमूने में एपीआई कुंजी @ लिखी है|Mere sample mein header hai X-API-Key: @|नमूने में X-API-Key: @ लिखा है
+API_KEY|The debug log exposed API key @ during startup|चालू होते समय जाँच लॉग में एपीआई कुंजी @ दिखा|Startup ke debug log mein API key @ aa gaya|शुरू होते ही debug log में API key @ दिखा
+API_KEY|Is it safe to leave @ in the API key setting?|क्या एपीआई कुंजी की सेटिंग में @ छोड़ना सुरक्षित है?|API key ki setting mein @ rehne dena safe hai kya?|क्या API key की setting में @ छोड़ना ठीक है?
+API_KEY|We traced the failure to a stale API key value of @|विफलता का कारण एपीआई कुंजी का पुराना मान @ निकला|Failure ki wajah purani setting thi, API key = @|खराबी की वजह पुरानी setting थी, API key = @
+API_KEY|The test server reports @ for its API key|परीक्षण सर्वर ने एपीआई कुंजी के लिए @ बताया|Test server par API key ki value @ mili|Test server पर API key का मान @ मिला
+API_KEY|Which component wrote API key= @ to the console?|किस हिस्से ने कंसोल पर एपीआई कुंजी= @ लिखा?|Console pe API key= @ kis module ne likha?|किस module ने console पर API key= @ लिखा?
+API_KEY|We replaced @ in the API key configuration before deployment|जारी करने से पहले हमने एपीआई कुंजी में दर्ज @ बदल दिया|Deploy karne se pehle API key mein @ badal diya|Deploy करने से पहले API key में दर्ज @ बदला
+API_KEY|The backup still contains the old API key @|बैकअप में एपीआई कुंजी का पुराना मान @ बचा है|Backup mein purani value mil gayi, API key @|Backup में API key का पुराना मान @ बचा है
+API_KEY|After restarting, the service picked up @ as its API key|दोबारा शुरू होने पर सेवा ने एपीआई कुंजी के लिए @ चुना|Restart ke baad service ne API key ke liye @ liya|Restart के बाद सेवा ने API key के लिए @ चुना
+API_KEY|The last line of the message reveals the API key as @|संदेश की आखिरी पंक्ति में एपीआई कुंजी के आगे @ दिखता है|Message ki last line mein API key ke saath @ bhi aa gaya|संदेश की आखिरी line में API key के साथ @ भी आ गया
+API_KEY|The form is blank until I paste @ as the API key|जब तक एपीआई कुंजी में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|API key mein @ paste karte hi form bhar gaya|API key में @ डालते ही बाकी form भर गया
+API_KEY|I found a note that just says API key — @|एक पर्ची मिली जिस पर बस एपीआई कुंजी — @ लिखा है|Ek parchi mili, sirf API key — @ likha tha|एक पर्ची मिली जिस पर API key — @ लिखा है
+API_KEY|I copied @ from the API key field|मैंने एपीआई कुंजी वाले खाने से @ कॉपी किया|Maine @ copy kiya than API key se|मैंने API key वाले खाने से @ copy किया
+API_KEY|The scanner reads the API key as @|स्कैन करने पर एपीआई कुंजी की जगह @ मिलता है|Scan kiya toh API key mein @ aaya|Scan करने पर API key में @ आया
+API_KEY|Please hide the API key @ before sharing this screenshot|तस्वीर भेजने से पहले एपीआई कुंजी वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle API key wala part @ blur karna|तस्वीर भेजने से पहले API key वाला हिस्सा @ blur करें
+API_KEY|The chat transcript still contains @ next to the API key label|बातचीत की प्रति में अब भी एपीआई कुंजी के आगे @ मौजूद है|Chat history mein abhi bhi API key ke aage @ pada hai|बातचीत की copy में अभी भी API key के आगे @ है
+API_KEY|Is @ the right API key?|क्या एपीआई कुंजी के लिए @ सही है?|API key ki jagah @ sahi hai kya?|क्या API key के लिए @ सही है?
+ACCESS_TOKEN|The authorization header says Bearer @|मेरा एक्सेस टोकन @ है|Login ke baad access token @ mila|मुझे access token @ मिला
+ACCESS_TOKEN|The access token @ expires in an hour|एक्सेस टोकन @ एक घंटे बाद अमान्य होगा|Access token @ ek ghante mein expire hoga|Access token @ एक घंटे बाद बंद होगा
+ACCESS_TOKEN|The server rejected Bearer @ with a 401|सर्वर ने बेयरर टोकन @ अस्वीकार किया|Bearer @ bhejne par 401 aaya|Bearer @ भेजने पर त्रुटि आई
+ACCESS_TOKEN|The login response returned access_token= @|प्रवेश के जवाब में एक्सेस टोकन @ मिला|Login response mein access_token= @ tha|जवाब में access_token= @ मिला
+ACCESS_TOKEN|The debug log exposed access token @ during startup|चालू होते समय जाँच लॉग में एक्सेस टोकन @ दिखा|Startup ke debug log mein access token @ aa gaya|शुरू होते ही debug log में access token @ दिखा
+ACCESS_TOKEN|Is it safe to leave @ in the access token setting?|क्या एक्सेस टोकन की सेटिंग में @ छोड़ना सुरक्षित है?|access token ki setting mein @ rehne dena safe hai kya?|क्या access token की setting में @ छोड़ना ठीक है?
+ACCESS_TOKEN|We traced the failure to a stale access token value of @|विफलता का कारण एक्सेस टोकन का पुराना मान @ निकला|Failure ki wajah purani setting thi, access token = @|खराबी की वजह पुरानी setting थी, access token = @
+ACCESS_TOKEN|The test server reports @ for its access token|परीक्षण सर्वर ने एक्सेस टोकन के लिए @ बताया|Test server par access token ki value @ mili|Test server पर access token का मान @ मिला
+ACCESS_TOKEN|Which component wrote access token= @ to the console?|किस हिस्से ने कंसोल पर एक्सेस टोकन= @ लिखा?|Console pe access token= @ kis module ne likha?|किस module ने console पर access token= @ लिखा?
+ACCESS_TOKEN|We replaced @ in the access token configuration before deployment|जारी करने से पहले हमने एक्सेस टोकन में दर्ज @ बदल दिया|Deploy karne se pehle access token mein @ badal diya|Deploy करने से पहले access token में दर्ज @ बदला
+ACCESS_TOKEN|The backup still contains the old access token @|बैकअप में एक्सेस टोकन का पुराना मान @ बचा है|Backup mein purani value mil gayi, access token @|Backup में access token का पुराना मान @ बचा है
+ACCESS_TOKEN|After restarting, the service picked up @ as its access token|दोबारा शुरू होने पर सेवा ने एक्सेस टोकन के लिए @ चुना|Restart ke baad service ne access token ke liye @ liya|Restart के बाद सेवा ने access token के लिए @ चुना
+ACCESS_TOKEN|Is @ the right access token?|क्या एक्सेस टोकन के लिए @ सही है?|access token ki jagah @ sahi hai kya?|क्या access token के लिए @ सही है?
+ACCESS_TOKEN|Remove the line containing access token = @ from the draft|मसौदे से एक्सेस टोकन = @ वाली पंक्ति हटा दें|Draft mein se access token = @ wali line hata do|मसौदे से access token = @ वाली line हटाएँ
+ACCESS_TOKEN|The access token disappeared when I hit save, even though I entered @|एक्सेस टोकन में @ लिखा था पर सहेजते ही मिट गया|access token mein @ tha par save karte hi gayab ho gaya|access token में @ था पर save करते ही मिट गया
+ACCESS_TOKEN|Check whether the access token matches @ exactly|जाँचें कि एक्सेस टोकन वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna access token ke saamne exactly @ hai kya|देखें कि access token वाले खाने में ठीक @ लिखा है या नहीं
+ACCESS_TOKEN|For the access token I used @ instead of leaving it empty|एक्सेस टोकन का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|access token khaali chhodne ki jagah maine @ bhar diya|access token खाली छोड़ने की जगह मैंने @ भर दिया
+ACCESS_TOKEN|@ appears twice under access token|‘एक्सेस टोकन’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai access token ke neeche|access token के नीचे @ दो बार दिखता है
+ACCESS_TOKEN|I only noticed the access token after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र एक्सेस टोकन पर पड़ी — @|Print nikalne ke baad access token dikha — @|पन्ना print करने पर access token दिखा — @
+ACCESS_TOKEN|I typed @ in the access token box by mistake|गलती से एक्सेस टोकन वाले खाने में @ लिख दिया|Galti se @ daal diya access token wale box mein|गलती से access token वाले box में @ डाल दिया
+JWT|The session JWT was @|सत्र का जेडब्ल्यूटी @ था|Session ka JWT @ tha|सत्र का JWT @ है
+JWT|The JWT parser stopped at @|जेडब्ल्यूटी पढ़ते समय @ पर त्रुटि आई|JWT parse karte waqt @ pe error aaya|JWT पढ़ते समय @ पर त्रुटि आई
+JWT|The session ended when JWT @ expired|जेडब्ल्यूटी @ की अवधि खत्म होते ही सत्र बंद हो गया|JWT @ expire hua toh session band ho gaya|JWT @ की अवधि खत्म होते ही सत्र बंद हुआ
+JWT|I found @ in the JWT column of the trace|जाँच विवरण के जेडब्ल्यूटी कॉलम में @ मिला|Trace ke JWT column mein @ mila|जाँच विवरण के JWT खाने में @ मिला
+JWT|The debug log exposed JWT @ during startup|चालू होते समय जाँच लॉग में जेडब्ल्यूटी @ दिखा|Startup ke debug log mein JWT @ aa gaya|शुरू होते ही debug log में JWT @ दिखा
+JWT|Is it safe to leave @ in the JWT setting?|क्या जेडब्ल्यूटी की सेटिंग में @ छोड़ना सुरक्षित है?|JWT ki setting mein @ rehne dena safe hai kya?|क्या JWT की setting में @ छोड़ना ठीक है?
+JWT|We traced the failure to a stale JWT value of @|विफलता का कारण जेडब्ल्यूटी का पुराना मान @ निकला|Failure ki wajah purani setting thi, JWT = @|खराबी की वजह पुरानी setting थी, JWT = @
+JWT|The test server reports @ for its JWT|परीक्षण सर्वर ने जेडब्ल्यूटी के लिए @ बताया|Test server par JWT ki value @ mili|Test server पर JWT का मान @ मिला
+JWT|Which component wrote JWT= @ to the console?|किस हिस्से ने कंसोल पर जेडब्ल्यूटी= @ लिखा?|Console pe JWT= @ kis module ne likha?|किस module ने console पर JWT= @ लिखा?
+JWT|We replaced @ in the JWT configuration before deployment|जारी करने से पहले हमने जेडब्ल्यूटी में दर्ज @ बदल दिया|Deploy karne se pehle JWT mein @ badal diya|Deploy करने से पहले JWT में दर्ज @ बदला
+JWT|The backup still contains the old JWT @|बैकअप में जेडब्ल्यूटी का पुराना मान @ बचा है|Backup mein purani value mil gayi, JWT @|Backup में JWT का पुराना मान @ बचा है
+JWT|After restarting, the service picked up @ as its JWT|दोबारा शुरू होने पर सेवा ने जेडब्ल्यूटी के लिए @ चुना|Restart ke baad service ne JWT ke liye @ liya|Restart के बाद सेवा ने JWT के लिए @ चुना
+JWT|I typed @ in the JWT box by mistake|गलती से जेडब्ल्यूटी वाले खाने में @ लिख दिया|Galti se @ daal diya JWT wale box mein|गलती से JWT वाले box में @ डाल दिया
+JWT|I can read @ but the heading above it says JWT|ऊपर जेडब्ल्यूटी लिखा है और नीचे @ पढ़ा जा रहा है|Upar JWT likha hai aur neeche @|ऊपर JWT लिखा है और नीचे @ है
+JWT|The last line of the message reveals the JWT as @|संदेश की आखिरी पंक्ति में जेडब्ल्यूटी के आगे @ दिखता है|Message ki last line mein JWT ke saath @ bhi aa gaya|संदेश की आखिरी line में JWT के साथ @ भी आ गया
+JWT|The form is blank until I paste @ as the JWT|जब तक जेडब्ल्यूटी में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|JWT mein @ paste karte hi form bhar gaya|JWT में @ डालते ही बाकी form भर गया
+JWT|I found a note that just says JWT — @|एक पर्ची मिली जिस पर बस जेडब्ल्यूटी — @ लिखा है|Ek parchi mili, sirf JWT — @ likha tha|एक पर्ची मिली जिस पर JWT — @ लिखा है
+JWT|I copied @ from the JWT field|मैंने जेडब्ल्यूटी वाले खाने से @ कॉपी किया|Maine @ copy kiya tha JWT se|मैंने JWT वाले खाने से @ copy किया
+JWT|The scanner reads the JWT as @|स्कैन करने पर जेडब्ल्यूटी की जगह @ मिलता है|Scan kiya toh JWT mein @ aaya|Scan करने पर JWT में @ आया
+JWT|Please hide the JWT @ before sharing this screenshot|तस्वीर भेजने से पहले जेडब्ल्यूटी वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle JWT wala part @ blur karna|तस्वीर भेजने से पहले JWT वाला हिस्सा @ blur करें
+PRIVATE_KEY|The private key file contains @|निजी कुंजी की फ़ाइल में @ है|Private key file mein @ tha|निजी key की सामग्री @ है
+PRIVATE_KEY|My editor inserted a line break in this private key: @|संपादक ने इस निजी कुंजी में पंक्ति तोड़ दी — @|Editor ne private key mein line tod di — @|Editor ने इस निजी कुंजी में पंक्ति तोड़ दी — @
+PRIVATE_KEY|The private key import failed for @|निजी कुंजी @ का आयात विफल हुआ|Private key @ import nahi hui|Private key @ का आयात विफल हुआ
+PRIVATE_KEY|I removed this private key from the attachment: @|मैंने संलग्न फ़ाइल से यह निजी कुंजी हटाई — @|Attachment se ye private key hatayi — @|Attachment से यह निजी कुंजी हटाई — @
+PRIVATE_KEY|The debug log exposed private key @ during startup|चालू होते समय जाँच लॉग में निजी कुंजी @ दिखा|Startup ke debug log mein private key @ aa gaya|शुरू होते ही debug log में private key @ दिखा
+PRIVATE_KEY|Is it safe to leave @ in the private key setting?|क्या निजी कुंजी की सेटिंग में @ छोड़ना सुरक्षित है?|private key ki setting mein @ rehne dena safe hai kya?|क्या private key की setting में @ छोड़ना ठीक है?
+PRIVATE_KEY|We traced the failure to a stale private key value of @|विफलता का कारण निजी कुंजी का पुराना मान @ निकला|Failure ki wajah purani setting thi, private key = @|खराबी की वजह पुरानी setting थी, private key = @
+PRIVATE_KEY|The test server reports @ for its private key|परीक्षण सर्वर ने निजी कुंजी के लिए @ बताया|Test server par private key ki value @ mili|Test server पर private key का मान @ मिला
+PRIVATE_KEY|Which component wrote private key= @ to the console?|किस हिस्से ने कंसोल पर निजी कुंजी= @ लिखा?|Console pe private key= @ kis module ne likha?|किस module ने console पर private key= @ लिखा?
+PRIVATE_KEY|We replaced @ in the private key configuration before deployment|जारी करने से पहले हमने निजी कुंजी में दर्ज @ बदल दिया|Deploy karne se pehle private key mein @ badal diya|Deploy करने से पहले private key में दर्ज @ बदला
+PRIVATE_KEY|The backup still contains the old private key @|बैकअप में निजी कुंजी का पुराना मान @ बचा है|Backup mein purani value mil gayi, private key @|Backup में private key का पुराना मान @ बचा है
+PRIVATE_KEY|After restarting, the service picked up @ as its private key|दोबारा शुरू होने पर सेवा ने निजी कुंजी के लिए @ चुना|Restart ke baad service ne private key ke liye @ liya|Restart के बाद सेवा ने private key के लिए @ चुना
+PRIVATE_KEY|Please hide the private key @ before sharing this screenshot|तस्वीर भेजने से पहले निजी कुंजी वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle private key wala part @ blur karna|तस्वीर भेजने से पहले private key वाला हिस्सा @ blur करें
+PRIVATE_KEY|The chat transcript still contains @ next to the private key label|बातचीत की प्रति में अब भी निजी कुंजी के आगे @ मौजूद है|Chat history mein abhi bhi private key ke aage @ pada hai|बातचीत की copy में अभी भी private key के आगे @ है
+PRIVATE_KEY|Is @ the right private key?|क्या निजी कुंजी के लिए @ सही है?|private key ki jagah @ sahi hai kya?|क्या private key के लिए @ सही है?
+PRIVATE_KEY|Remove the line containing private key = @ from the draft|मसौदे से निजी कुंजी = @ वाली पंक्ति हटा दें|Draft mein se private key = @ wali line hata do|मसौदे से private key = @ वाली line हटाएँ
+PRIVATE_KEY|The private key disappeared when I hit save, even though I entered @|निजी कुंजी में @ लिखा था पर सहेजते ही मिट गया|private key mein @ tha par save karte hi gayab ho gaya|private key में @ था पर save करते ही मिट गया
+PRIVATE_KEY|Check whether the private key matches @ exactly|जाँचें कि निजी कुंजी वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna private key ke saamne exactly @ hai kya|देखें कि private key वाले खाने में ठीक @ लिखा है या नहीं
+PRIVATE_KEY|For the private key I used @ instead of leaving it empty|निजी कुंजी का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|private key khaali chhodne ki jagah maine @ bhar diya|private key खाली छोड़ने की जगह मैंने @ भर दिया
+PRIVATE_KEY|@ appears twice under private key|‘निजी कुंजी’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai private key ke neeche|private key के नीचे @ दो बार दिखता है
+IP_ADDRESS|The request came from @|अनुरोध इस आईपी पते से आया था @|Request @ IP se aayi thi|यह request IP @ से आई
+IP_ADDRESS|Traffic from @ spiked overnight|रात में @ से आने वाला ट्रैफ़िक बढ़ा|Raat ko @ se traffic badh gaya|रात में @ से traffic बढ़ा
+IP_ADDRESS|Which server is listening on @?|@ पर कौन सा सर्वर चल रहा है?|@ pe kaunsa server chal raha hai?|@ पर कौन सा server चल रहा है?
+IP_ADDRESS|The DNS lookup returned @|डोमेन खोजने पर @ मिला|DNS lookup mein @ mila|DNS खोजने पर @ मिला
+IP_ADDRESS|The debug log exposed IP address @ during startup|चालू होते समय जाँच लॉग में आईपी पता @ दिखा|Startup ke debug log mein IP address @ aa gaya|शुरू होते ही debug log में IP address @ दिखा
+IP_ADDRESS|Is it safe to leave @ in the IP address setting?|क्या आईपी पते की सेटिंग में @ छोड़ना सुरक्षित है?|IP address ki setting mein @ rehne dena safe hai kya?|क्या IP address की setting में @ छोड़ना ठीक है?
+IP_ADDRESS|We traced the failure to a stale IP address value of @|विफलता का कारण आईपी पते का पुराना मान @ निकला|Failure ki wajah purani setting thi, IP address = @|खराबी की वजह पुरानी setting थी, IP address = @
+IP_ADDRESS|The test server reports @ for its IP address|परीक्षण सर्वर ने आईपी पते के लिए @ बताया|Test server par IP address ki value @ mili|Test server पर IP address का मान @ मिला
+IP_ADDRESS|Which component wrote IP address= @ to the console?|किस हिस्से ने कंसोल पर आईपी पता= @ लिखा?|Console pe IP address= @ kis module ne likha?|किस module ने console पर IP address= @ लिखा?
+IP_ADDRESS|We replaced @ in the IP address configuration before deployment|जारी करने से पहले हमने आईपी पते में दर्ज @ बदल दिया|Deploy karne se pehle IP address mein @ badal diya|Deploy करने से पहले IP address में दर्ज @ बदला
+IP_ADDRESS|The backup still contains the old IP address @|बैकअप में आईपी पते का पुराना मान @ बचा है|Backup mein purani value mil gayi, IP address @|Backup में IP address का पुराना मान @ बचा है
+IP_ADDRESS|After restarting, the service picked up @ as its IP address|दोबारा शुरू होने पर सेवा ने आईपी पते के लिए @ चुना|Restart ke baad service ne IP address ke liye @ liya|Restart के बाद सेवा ने IP address के लिए @ चुना
+IP_ADDRESS|@ appears twice under IP address|‘आईपी पता’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai IP address ke neeche|IP address के नीचे @ दो बार दिखता है
+IP_ADDRESS|I only noticed the IP address after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र आईपी पते पर पड़ी — @|Print nikalne ke baad IP address dikha — @|पन्ना print करने पर IP address दिखा — @
+IP_ADDRESS|I typed @ in the IP address box by mistake|गलती से आईपी पते वाले खाने में @ लिख दिया|Galti se @ daal diya IP address wale box mein|गलती से IP address वाले box में @ डाल दिया
+IP_ADDRESS|I can read @ but the heading above it says IP address|ऊपर आईपी पता लिखा है और नीचे @ पढ़ा जा रहा है|Upar IP address likha hai aur neeche @|ऊपर IP address लिखा है और नीचे @ है
+IP_ADDRESS|The last line of the message reveals the IP address as @|संदेश की आखिरी पंक्ति में आईपी पते के आगे @ दिखता है|Message ki last line mein IP address ke saath @ bhi aa gaya|संदेश की आखिरी line में IP address के साथ @ भी आ गया
+IP_ADDRESS|The form is blank until I paste @ as the IP address|जब तक आईपी पते में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|IP address mein @ paste karte hi form bhar gaya|IP address में @ डालते ही बाकी form भर गया
+IP_ADDRESS|I found a note that just says IP address — @|एक पर्ची मिली जिस पर बस आईपी पता — @ लिखा है|Ek parchi mili, sirf IP address — @ likha tha|एक पर्ची मिली जिस पर IP address — @ लिखा है
+IP_ADDRESS|I copied @ from the IP address field|मैंने आईपी पते वाले खाने से @ कॉपी किया|Maine @ copy kiya tha IP address se|मैंने IP address वाले खाने से @ copy किया
+MAC_ADDRESS|The router shows hardware address @|राउटर का मैक पता @ है|Router ka MAC address @ hai|डिवाइस का MAC address @ है
+MAC_ADDRESS|The adapter with MAC @ went offline|मैक पते @ वाला उपकरण बंद हो गया|MAC @ wala adapter offline ho gaya|MAC @ वाला उपकरण बंद हुआ
+MAC_ADDRESS|The Wi-Fi list shows @ as a hardware address|वाईफ़ाई सूची में हार्डवेयर पता @ है|WiFi list mein hardware address @ hai|वाईफ़ाई सूची में hardware address @ है
+MAC_ADDRESS|I recognize the device by its MAC @|मैक पते @ से मैंने उपकरण पहचाना|MAC @ se device pehchana|MAC @ से उपकरण पहचाना
+MAC_ADDRESS|The debug log exposed MAC address @ during startup|चालू होते समय जाँच लॉग में मैक पता @ दिखा|Startup ke debug log mein MAC address @ aa gaya|शुरू होते ही debug log में MAC address @ दिखा
+MAC_ADDRESS|Is it safe to leave @ in the MAC address setting?|क्या मैक पते की सेटिंग में @ छोड़ना सुरक्षित है?|MAC address ki setting mein @ rehne dena safe hai kya?|क्या MAC address की setting में @ छोड़ना ठीक है?
+MAC_ADDRESS|We traced the failure to a stale MAC address value of @|विफलता का कारण मैक पते का पुराना मान @ निकला|Failure ki wajah purani setting thi, MAC address = @|खराबी की वजह पुरानी setting थी, MAC address = @
+MAC_ADDRESS|The test server reports @ for its MAC address|परीक्षण सर्वर ने मैक पते के लिए @ बताया|Test server par MAC address ki value @ mili|Test server पर MAC address का मान @ मिला
+MAC_ADDRESS|Which component wrote MAC address= @ to the console?|किस हिस्से ने कंसोल पर मैक पता= @ लिखा?|Console pe MAC address= @ kis module ne likha?|किस module ने console पर MAC address= @ लिखा?
+MAC_ADDRESS|We replaced @ in the MAC address configuration before deployment|जारी करने से पहले हमने मैक पते में दर्ज @ बदल दिया|Deploy karne se pehle MAC address mein @ badal diya|Deploy करने से पहले MAC address में दर्ज @ बदला
+MAC_ADDRESS|The backup still contains the old MAC address @|बैकअप में मैक पते का पुराना मान @ बचा है|Backup mein purani value mil gayi, MAC address @|Backup में MAC address का पुराना मान @ बचा है
+MAC_ADDRESS|After restarting, the service picked up @ as its MAC address|दोबारा शुरू होने पर सेवा ने मैक पते के लिए @ चुना|Restart ke baad service ne MAC address ke liye @ liya|Restart के बाद सेवा ने MAC address के लिए @ चुना
+MAC_ADDRESS|I copied @ from the MAC address field|मैंने मैक पते वाले खाने से @ कॉपी किया|Maine @ copy kiya tha MAC address se|मैंने MAC address वाले खाने से @ copy किया
+MAC_ADDRESS|The scanner reads the MAC address as @|स्कैन करने पर मैक पते की जगह @ मिलता है|Scan kiya toh MAC address mein @ aaya|Scan करने पर MAC address में @ आया
+MAC_ADDRESS|Please hide the MAC address @ before sharing this screenshot|तस्वीर भेजने से पहले मैक पते वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle MAC address wala part @ blur karna|तस्वीर भेजने से पहले MAC address वाला हिस्सा @ blur करें
+MAC_ADDRESS|The chat transcript still contains @ next to the MAC address label|बातचीत की प्रति में अब भी मैक पते के आगे @ मौजूद है|Chat history mein abhi bhi MAC address ke aage @ pada hai|बातचीत की copy में अभी भी MAC address के आगे @ है
+MAC_ADDRESS|Is @ the right MAC address?|क्या मैक पते के लिए @ सही है?|MAC address ki jagah @ sahi hai kya?|क्या MAC address के लिए @ सही है?
+MAC_ADDRESS|Remove the line containing MAC address = @ from the draft|मसौदे से मैक पता = @ वाली पंक्ति हटा दें|Draft mein se MAC address = @ wali line hata do|मसौदे से MAC address = @ वाली line हटाएँ
+MAC_ADDRESS|The MAC address disappeared when I hit save, even though I entered @|मैक पते में @ लिखा था पर सहेजते ही मिट गया|MAC address mein @ tha par save karte hi gayab ho gaya|MAC address में @ था पर save करते ही मिट गया
+MAC_ADDRESS|Check whether the MAC address matches @ exactly|जाँचें कि मैक पते वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna MAC address ke saamne exactly @ hai kya|देखें कि MAC address वाले खाने में ठीक @ लिखा है या नहीं
+OTP|The one-time login code is @|लॉगिन के लिए एक बार का कोड @ है|Login ka OTP @ aaya hai|लॉगिन के लिए OTP @ आया
+OTP|The verification SMS says @ and expires in five minutes|सत्यापन संदेश का कोड @ पाँच मिनट तक चलेगा|SMS ka OTP @ paanch minute tak chalega|सत्यापन का OTP @ पाँच मिनट तक चलेगा
+OTP|@ is the one-time code for this payment|@ इस भुगतान का एक बार वाला कोड है|@ iss payment ka OTP hai|@ इस भुगतान का OTP है
+OTP|A second login code arrived after @ had expired|@ की अवधि खत्म होने पर दूसरा लॉगिन कोड आया|OTP @ expire hua tab doosra aaya|OTP @ की अवधि खत्म होने पर दूसरा आया
+OTP|I accidentally shared the one-time code @ in a group chat|गलती से समूह में एक बार इस्तेमाल होने वाला कोड @ भेज दिया|Galti se group mein OTP @ share kar diya|गलती से group में OTP @ भेज दिया
+OTP|After three attempts with @ the one-time code field locked|एक बार इस्तेमाल होने वाला कोड में तीन बार @ डालने के बाद वह खाना बंद हो गया|OTP mein @ teen baar dala toh field lock ho gayi|OTP में तीन बार @ डालने पर field बंद हो गई
+OTP|The one-time code is still visible as @ when I turn off autofill|अपने आप भरने का विकल्प बंद करने पर भी एक बार इस्तेमाल होने वाला कोड में @ दिखता है|Autofill off kiya phir bhi OTP mein @ dikhta hai|Autofill बंद करने पर भी OTP में @ दिखता है
+OTP|Could entering @ as my one-time code be why verification failed?|क्या एक बार इस्तेमाल होने वाला कोड में @ डालने से जाँच विफल हुई?|OTP mein @ daalne se verification fail hua kya?|क्या OTP में @ डालने से verification रुका?
+OTP|Someone on the call read out my one-time code, @|फ़ोन पर किसी ने मेरा गोपनीय विवरण पढ़ा, एक बार इस्तेमाल होने वाला कोड — @|Call pe kisi ne OTP bol diya, @|फ़ोन पर किसी ने OTP पढ़ दिया, @
+OTP|I cleared the clipboard after pasting @ into the one-time code box|एक बार इस्तेमाल होने वाला कोड में @ चिपकाने के बाद मैंने क्लिपबोर्ड साफ़ कर दिया|OTP mein @ paste karke clipboard clear kar diya|OTP में @ डालकर clipboard साफ़ किया
+OTP|Should I report it if the one-time code was exposed as @?|अगर एक बार इस्तेमाल होने वाला कोड का मान @ उजागर हो गया है तो क्या शिकायत करूँ?|OTP @ leak ho gaya toh report karun kya?|अगर OTP @ उजागर हो गया तो report करूँ?
+OTP|Instead of dots the one-time code box displays @|बिंदुओं की जगह एक बार इस्तेमाल होने वाला कोड में @ दिखाई देता है|OTP mein dots ki jagah @ dikh raha hai|OTP में dots की जगह @ दिखता है
+OTP|Check whether the one-time code matches @ exactly|जाँचें कि एक बार इस्तेमाल होने वाला कोड वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna OTP ke saamne exactly @ hai kya|देखें कि OTP वाले खाने में ठीक @ लिखा है या नहीं
+OTP|For the one-time code I used @ instead of leaving it empty|एक बार इस्तेमाल होने वाला कोड का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|OTP khaali chhodne ki jagah maine @ bhar diya|OTP खाली छोड़ने की जगह मैंने @ भर दिया
+OTP|@ appears twice under one-time code|‘एक बार इस्तेमाल होने वाला कोड’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai OTP ke neeche|OTP के नीचे @ दो बार दिखता है
+OTP|I only noticed the one-time code after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र एक बार इस्तेमाल होने वाला कोड पर पड़ी — @|Print nikalne ke baad OTP dikha — @|पन्ना print करने पर OTP दिखा — @
+OTP|I typed @ in the one-time code box by mistake|गलती से एक बार इस्तेमाल होने वाला कोड वाले खाने में @ लिख दिया|Galti se @ daal diya OTP wale box mein|गलती से OTP वाले box में @ डाल दिया
+OTP|I can read @ but the heading above it says one-time code|ऊपर एक बार इस्तेमाल होने वाला कोड लिखा है और नीचे @ पढ़ा जा रहा है|Upar OTP likha hai aur neeche @|ऊपर OTP लिखा है और नीचे @ है
+OTP|The last line of the message reveals the one-time code as @|संदेश की आखिरी पंक्ति में एक बार इस्तेमाल होने वाला कोड के आगे @ दिखता है|Message ki last line mein OTP ke saath @ bhi aa gaya|संदेश की आखिरी line में OTP के साथ @ भी आ गया
+OTP|The form is blank until I paste @ as the one-time code|जब तक एक बार इस्तेमाल होने वाला कोड में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|OTP mein @ paste karte hi form bhar gaya|OTP में @ डालते ही बाकी form भर गया
+PASSPORT|I travelled on passport @|मेरी पासपोर्ट संख्या @ है|Passport number @ dala tha|मेरे passport का नंबर @ है
+PASSPORT|My visa is tied to passport @|मेरा वीज़ा पासपोर्ट @ से जुड़ा है|Visa passport @ se linked hai|मेरा visa पासपोर्ट @ से जुड़ा है
+PASSPORT|The airline still has my expired passport @|विमान कंपनी के पास पुराना पासपोर्ट नंबर @ है|Airline ke paas purana passport @ hai|Airline में पुराना पासपोर्ट @ दर्ज है
+PASSPORT|I renewed passport @ before my trip|यात्रा से पहले पासपोर्ट @ का नवीनीकरण करवाया|Trip se pehle passport @ renew karaya|यात्रा से पहले passport @ नया करवाया
+PASSPORT|The passport number in my application should be corrected to @|आवेदन में पासपोर्ट नंबर की जगह @ दर्ज करें|Application mein passport number ko @ kar do|आवेदन में passport number बदलकर @ करें
+PASSPORT|Look up the file using @ as the passport number|पासपोर्ट नंबर के आधार पर @ की फ़ाइल खोजें|passport number se search karo, value @ hai|passport number की मदद से @ का record खोजें
+PASSPORT|My original document shows @ under passport number|मूल दस्तावेज़ में पासपोर्ट नंबर के सामने @ है|Original document pe passport number ki jagah @ hai|मूल दस्तावेज़ में passport number के आगे @ है
+PASSPORT|The clerk found an earlier entry for this passport number — @|कर्मचारी के मुताबिक पासपोर्ट नंबर के रूप में @ पहले से दर्ज है|Counter pe bola passport number mein @ pehle se registered hai|कर्मचारी ने कहा कि passport number में @ पहले से दर्ज है
+PASSPORT|Do I need proof that my passport number is @?|क्या पासपोर्ट नंबर के लिए @ का प्रमाण देना होगा?|passport number ke liye @ ka proof bhi dena padega kya?|क्या passport number के लिए @ का प्रमाण देना पड़ेगा?
+PASSPORT|My receipt lists @ as the passport number but the portal shows something else|रसीद पर पासपोर्ट नंबर के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe passport number mein @ hai par portal pe kuch aur hai|रसीद पर passport number में @ है पर portal पर कुछ और है
+PASSPORT|I quoted @ when they asked for the passport number during verification|सत्यापन में पासपोर्ट नंबर पूछने पर मैंने @ बताया|Verification mein passport number poocha toh maine @ bataya|जाँच के दौरान passport number पूछने पर मैंने @ बताया
+PASSPORT|No records were found for passport number @|पासपोर्ट नंबर @ से जुड़ा कोई रिकॉर्ड नहीं मिला|passport number @ se koi record nahi mila|passport number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+PASSPORT|The boarding pass lists passport @ for the return trip|वापसी के बोर्डिंग पास पर पासपोर्ट @ दर्ज है|Return boarding pass pe passport @ hai|वापसी के boarding pass पर पासपोर्ट @ दर्ज है
+PASSPORT|The spelling on the certificate is wrong even though the passport number matches @|प्रमाणपत्र पर नाम गलत है लेकिन पासपोर्ट नंबर सही है — @|Certificate pe naam galat hai par passport number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर passport number सही है — @
+PASSPORT|The form is blank until I paste @ as the passport number|जब तक पासपोर्ट नंबर में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|passport number mein @ paste karte hi form bhar gaya|passport number में @ डालते ही बाकी form भर गया
+PASSPORT|I found a note that just says passport number — @|एक पर्ची मिली जिस पर बस पासपोर्ट नंबर — @ लिखा है|Ek parchi mili, sirf passport number — @ likha tha|एक पर्ची मिली जिस पर passport number — @ लिखा है
+PASSPORT|I copied @ from the passport number field|मैंने पासपोर्ट नंबर वाले खाने से @ कॉपी किया|Maine @ copy kiya tha passport number se|मैंने passport number वाले खाने से @ copy किया
+PASSPORT|The scanner reads the passport number as @|स्कैन करने पर पासपोर्ट नंबर की जगह @ मिलता है|Scan kiya toh passport number mein @ aaya|Scan करने पर passport number में @ आया
+PASSPORT|Please hide the passport number @ before sharing this screenshot|तस्वीर भेजने से पहले पासपोर्ट नंबर वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle passport number wala part @ blur karna|तस्वीर भेजने से पहले passport number वाला हिस्सा @ blur करें
+PASSPORT|The chat transcript still contains @ next to the passport number label|बातचीत की प्रति में अब भी पासपोर्ट नंबर के आगे @ मौजूद है|Chat history mein abhi bhi passport number ke aage @ pada hai|बातचीत की copy में अभी भी passport number के आगे @ है
+DRIVING_LICENSE|My driving licence number is @|मेरा वाहन चालक लाइसेंस क्रमांक @ है|Driving licence ka no @ hai|मेरे driving licence की संख्या @ है
+DRIVING_LICENSE|The rental desk scanned driving licence @|गाड़ी किराए पर लेते समय ड्राइविंग लाइसेंस @ जाँचा गया|Rental counter pe driving licence @ scan hua|किराए पर गाड़ी लेते समय driving licence @ जाँचा गया
+DRIVING_LICENSE|Is licence @ valid for motorcycles?|क्या लाइसेंस @ से मोटरसाइकिल चला सकते हैं?|Licence @ se bike chala sakta hu kya?|क्या licence @ से बाइक चला सकते हैं?
+DRIVING_LICENSE|I lost my driving permit @ yesterday|कल मेरा ड्राइविंग लाइसेंस @ खो गया|Kal driving licence @ gum ho gaya|कल driving licence @ खो गया
+DRIVING_LICENSE|The driving licence number in my application should be corrected to @|आवेदन में ड्राइविंग लाइसेंस नंबर की जगह @ दर्ज करें|Application mein driving licence no. ko @ kar do|आवेदन में driving licence number बदलकर @ करें
+DRIVING_LICENSE|Look up the file using @ as the driving licence number|ड्राइविंग लाइसेंस नंबर के आधार पर @ की फ़ाइल खोजें|driving licence no. se search karo, value @ hai|driving licence number की मदद से @ का record खोजें
+DRIVING_LICENSE|My original document shows @ under driving licence number|मूल दस्तावेज़ में ड्राइविंग लाइसेंस नंबर के सामने @ है|Original document pe driving licence no. ki jagah @ hai|मूल दस्तावेज़ में driving licence number के आगे @ है
+DRIVING_LICENSE|The clerk found an earlier entry for this driving licence number — @|कर्मचारी के मुताबिक ड्राइविंग लाइसेंस नंबर के रूप में @ पहले से दर्ज है|Counter pe bola driving licence no. mein @ pehle se registered hai|कर्मचारी ने कहा कि driving licence number में @ पहले से दर्ज है
+DRIVING_LICENSE|Do I need proof that my driving licence number is @?|क्या ड्राइविंग लाइसेंस नंबर के लिए @ का प्रमाण देना होगा?|driving licence no. ke liye @ ka proof bhi dena padega kya?|क्या driving licence number के लिए @ का प्रमाण देना पड़ेगा?
+DRIVING_LICENSE|My receipt lists @ as the driving licence number but the portal shows something else|रसीद पर ड्राइविंग लाइसेंस नंबर के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe driving licence no. mein @ hai par portal pe kuch aur hai|रसीद पर driving licence number में @ है पर portal पर कुछ और है
+DRIVING_LICENSE|I quoted @ when they asked for the driving licence number during verification|सत्यापन में ड्राइविंग लाइसेंस नंबर पूछने पर मैंने @ बताया|Verification mein driving licence no. poocha toh maine @ bataya|जाँच के दौरान driving licence number पूछने पर मैंने @ बताया
+DRIVING_LICENSE|No records were found for driving licence number @|ड्राइविंग लाइसेंस नंबर @ से जुड़ा कोई रिकॉर्ड नहीं मिला|driving licence no. @ se koi record nahi mila|driving licence number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+DRIVING_LICENSE|I passed the road test but licence @ hasn't arrived|परीक्षा पास कर ली लेकिन लाइसेंस @ नहीं आया|Test pass ho gaya par licence @ nahi aaya|परीक्षा पास की पर licence @ नहीं आया
+DRIVING_LICENSE|The spelling on the certificate is wrong even though the driving licence number matches @|प्रमाणपत्र पर नाम गलत है लेकिन ड्राइविंग लाइसेंस नंबर सही है — @|Certificate pe naam galat hai par driving licence no. sahi hai — @|प्रमाणपत्र पर नाम गलत है पर driving licence number सही है — @
+DRIVING_LICENSE|Remove the line containing driving licence number = @ from the draft|मसौदे से ड्राइविंग लाइसेंस नंबर = @ वाली पंक्ति हटा दें|Draft mein se driving licence no. = @ wali line hata do|मसौदे से driving licence number = @ वाली line हटाएँ
+DRIVING_LICENSE|The driving licence number disappeared when I hit save, even though I entered @|ड्राइविंग लाइसेंस नंबर में @ लिखा था पर सहेजते ही मिट गया|driving licence no. mein @ tha par save karte hi gayab ho gaya|driving licence number में @ था पर save करते ही मिट गया
+DRIVING_LICENSE|Check whether the driving licence number matches @ exactly|जाँचें कि ड्राइविंग लाइसेंस नंबर वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna driving licence no. ke saamne exactly @ hai kya|देखें कि driving licence number वाले खाने में ठीक @ लिखा है या नहीं
+DRIVING_LICENSE|For the driving licence number I used @ instead of leaving it empty|ड्राइविंग लाइसेंस नंबर का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|driving licence no. khaali chhodne ki jagah maine @ bhar diya|driving licence number खाली छोड़ने की जगह मैंने @ भर दिया
+DRIVING_LICENSE|@ appears twice under driving licence number|‘ड्राइविंग लाइसेंस नंबर’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai driving licence no. ke neeche|driving licence number के नीचे @ दो बार दिखता है
+DRIVING_LICENSE|I only noticed the driving licence number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र ड्राइविंग लाइसेंस नंबर पर पड़ी — @|Print nikalne ke baad driving licence no. dikha — @|पन्ना print करने पर driving licence number दिखा — @
+NATIONAL_ID|My national ID number is @|मेरी राष्ट्रीय पहचान संख्या @ है|National ID ka number @ hai|राष्ट्रीय ID का नंबर @ है
+NATIONAL_ID|The embassy asked for my national ID @|दूतावास ने मेरी राष्ट्रीय पहचान संख्या @ माँगी|Embassy ne national ID @ maangi|दूतावास ने national ID @ माँगी
+NATIONAL_ID|My citizenship file is linked to national ID @|मेरी नागरिकता फ़ाइल राष्ट्रीय पहचान संख्या @ से जुड़ी है|Citizenship file national ID @ se judi hai|नागरिकता की फ़ाइल national ID @ से जुड़ी है
+NATIONAL_ID|Use @ for the national identifier, not the passport|@ राष्ट्रीय पहचान संख्या है, पासपोर्ट नंबर नहीं|@ national ID hai, passport no nahi|@ राष्ट्रीय ID है, पासपोर्ट नंबर नहीं
+NATIONAL_ID|The national ID number in my application should be corrected to @|आवेदन में राष्ट्रीय पहचान संख्या की जगह @ दर्ज करें|Application mein national ID number ko @ kar do|आवेदन में national ID number बदलकर @ करें
+NATIONAL_ID|Look up the file using @ as the national ID number|राष्ट्रीय पहचान संख्या के आधार पर @ की फ़ाइल खोजें|national ID number se search karo, value @ hai|national ID number की मदद से @ का record खोजें
+NATIONAL_ID|My original document shows @ under national ID number|मूल दस्तावेज़ में राष्ट्रीय पहचान संख्या के सामने @ है|Original document pe national ID number ki jagah @ hai|मूल दस्तावेज़ में national ID number के आगे @ है
+NATIONAL_ID|The clerk found an earlier entry for this national ID number — @|कर्मचारी के मुताबिक राष्ट्रीय पहचान संख्या के रूप में @ पहले से दर्ज है|Counter pe bola national ID number mein @ pehle se registered hai|कर्मचारी ने कहा कि national ID number में @ पहले से दर्ज है
+NATIONAL_ID|Do I need proof that my national ID number is @?|क्या राष्ट्रीय पहचान संख्या के लिए @ का प्रमाण देना होगा?|national ID number ke liye @ ka proof bhi dena padega kya?|क्या national ID number के लिए @ का प्रमाण देना पड़ेगा?
+NATIONAL_ID|My receipt lists @ as the national ID number but the portal shows something else|रसीद पर राष्ट्रीय पहचान संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe national ID number mein @ hai par portal pe kuch aur hai|रसीद पर national ID number में @ है पर portal पर कुछ और है
+NATIONAL_ID|I quoted @ when they asked for the national ID number during verification|सत्यापन में राष्ट्रीय पहचान संख्या पूछने पर मैंने @ बताया|Verification mein national ID number poocha toh maine @ bataya|जाँच के दौरान national ID number पूछने पर मैंने @ बताया
+NATIONAL_ID|No records were found for national ID number @|राष्ट्रीय पहचान संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|national ID number @ se koi record nahi mila|national ID number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+NATIONAL_ID|The national identity document numbered @ was damaged|राष्ट्रीय पहचान पत्र संख्या @ क्षतिग्रस्त हो गया|National ID @ bheeg gayi|राष्ट्रीय ID @ बारिश में भीग गई
+NATIONAL_ID|The spelling on the certificate is wrong even though the national ID number matches @|प्रमाणपत्र पर नाम गलत है लेकिन राष्ट्रीय पहचान संख्या सही है — @|Certificate pe naam galat hai par national ID number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर national ID number सही है — @
+NATIONAL_ID|I can read @ but the heading above it says national ID number|ऊपर राष्ट्रीय पहचान संख्या लिखा है और नीचे @ पढ़ा जा रहा है|Upar national ID number likha hai aur neeche @|ऊपर national ID number लिखा है और नीचे @ है
+NATIONAL_ID|The last line of the message reveals the national ID number as @|संदेश की आखिरी पंक्ति में राष्ट्रीय पहचान संख्या के आगे @ दिखता है|Message ki last line mein national ID number ke saath @ bhi aa gaya|संदेश की आखिरी line में national ID number के साथ @ भी आ गया
+NATIONAL_ID|The form is blank until I paste @ as the national ID number|जब तक राष्ट्रीय पहचान संख्या में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|national ID number mein @ paste karte hi form bhar gaya|national ID number में @ डालते ही बाकी form भर गया
+NATIONAL_ID|I found a note that just says national ID number — @|एक पर्ची मिली जिस पर बस राष्ट्रीय पहचान संख्या — @ लिखा है|Ek parchi mili, sirf national ID number — @ likha tha|एक पर्ची मिली जिस पर national ID number — @ लिखा है
+NATIONAL_ID|I copied @ from the national ID number field|मैंने राष्ट्रीय पहचान संख्या वाले खाने से @ कॉपी किया|Maine @ copy kiya tha national ID number se|मैंने national ID number वाले खाने से @ copy किया
+NATIONAL_ID|The scanner reads the national ID number as @|स्कैन करने पर राष्ट्रीय पहचान संख्या की जगह @ मिलता है|Scan kiya toh national ID number mein @ aaya|Scan करने पर national ID number में @ आया
+MEDICAL_RECORD_ID|My hospital record number is @|अस्पताल में मेरी रोगी संख्या @ है|Hospital mein meri patient ID @ hai|अस्पताल का record ID @ है
+MEDICAL_RECORD_ID|Attach these lab results to patient file @|जाँच रिपोर्ट रोगी की फ़ाइल @ में जोड़ें|Lab report patient file @ mein laga do|जाँच रिपोर्ट patient file @ में लगाएँ
+MEDICAL_RECORD_ID|I booked a follow-up using hospital ID @|अस्पताल की रोगी संख्या @ से अगली मुलाकात तय की|Hospital ID @ se follow-up book kiya|अस्पताल की patient ID @ से समय लिया
+MEDICAL_RECORD_ID|The clinic merged my records under MRN @|क्लिनिक ने मेरे सारे रिकॉर्ड रोगी क्रमांक @ में जोड़ दिए|Clinic ne saari reports MRN @ mein jod di|क्लिनिक में सभी रिपोर्ट MRN @ में जुड़ी हैं
+MEDICAL_RECORD_ID|The patient record number in my application should be corrected to @|आवेदन में रोगी क्रमांक की जगह @ दर्ज करें|Application mein patient record number ko @ kar do|आवेदन में patient record ID बदलकर @ करें
+MEDICAL_RECORD_ID|Look up the file using @ as the patient record number|रोगी क्रमांक के आधार पर @ की फ़ाइल खोजें|patient record number se search karo, value @ hai|patient record ID की मदद से @ का record खोजें
+MEDICAL_RECORD_ID|My original document shows @ under patient record number|मूल दस्तावेज़ में रोगी क्रमांक के सामने @ है|Original document pe patient record number ki jagah @ hai|मूल दस्तावेज़ में patient record ID के आगे @ है
+MEDICAL_RECORD_ID|The clerk found an earlier entry for this patient record number — @|कर्मचारी के मुताबिक रोगी क्रमांक के रूप में @ पहले से दर्ज है|Counter pe bola patient record number mein @ pehle se registered hai|कर्मचारी ने कहा कि patient record ID में @ पहले से दर्ज है
+MEDICAL_RECORD_ID|Do I need proof that my patient record number is @?|क्या रोगी क्रमांक के लिए @ का प्रमाण देना होगा?|patient record number ke liye @ ka proof bhi dena padega kya?|क्या patient record ID के लिए @ का प्रमाण देना पड़ेगा?
+MEDICAL_RECORD_ID|My receipt lists @ as the patient record number but the portal shows something else|रसीद पर रोगी क्रमांक के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe patient record number mein @ hai par portal pe kuch aur hai|रसीद पर patient record ID में @ है पर portal पर कुछ और है
+MEDICAL_RECORD_ID|I quoted @ when they asked for the patient record number during verification|सत्यापन में रोगी क्रमांक पूछने पर मैंने @ बताया|Verification mein patient record number poocha toh maine @ bataya|जाँच के दौरान patient record ID पूछने पर मैंने @ बताया
+MEDICAL_RECORD_ID|No records were found for patient record number @|रोगी क्रमांक @ से जुड़ा कोई रिकॉर्ड नहीं मिला|patient record number @ se koi record nahi mila|patient record ID @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+MEDICAL_RECORD_ID|My discharge slip refers to patient file @|छुट्टी की पर्ची में मरीज की फ़ाइल @ का उल्लेख है|Discharge slip mein patient file @ likhi hai|छुट्टी की पर्ची में patient ID @ है
+MEDICAL_RECORD_ID|The spelling on the certificate is wrong even though the patient record number matches @|प्रमाणपत्र पर नाम गलत है लेकिन रोगी क्रमांक सही है — @|Certificate pe naam galat hai par patient record number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर patient record ID सही है — @
+MEDICAL_RECORD_ID|The chat transcript still contains @ next to the patient record number label|बातचीत की प्रति में अब भी रोगी क्रमांक के आगे @ मौजूद है|Chat history mein abhi bhi patient record number ke aage @ pada hai|बातचीत की copy में अभी भी patient record ID के आगे @ है
+MEDICAL_RECORD_ID|Is @ the right patient record number?|क्या रोगी क्रमांक के लिए @ सही है?|patient record number ki jagah @ sahi hai kya?|क्या patient record ID के लिए @ सही है?
+MEDICAL_RECORD_ID|Remove the line containing patient record number = @ from the draft|मसौदे से रोगी क्रमांक = @ वाली पंक्ति हटा दें|Draft mein se patient record number = @ wali line hata do|मसौदे से patient record ID = @ वाली line हटाएँ
+MEDICAL_RECORD_ID|The patient record number disappeared when I hit save, even though I entered @|रोगी क्रमांक में @ लिखा था पर सहेजते ही मिट गया|patient record number mein @ tha par save karte hi gayab ho gaya|patient record ID में @ था पर save करते ही मिट गया
+MEDICAL_RECORD_ID|Check whether the patient record number matches @ exactly|जाँचें कि रोगी क्रमांक वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna patient record number ke saamne exactly @ hai kya|देखें कि patient record ID वाले खाने में ठीक @ लिखा है या नहीं
+MEDICAL_RECORD_ID|For the patient record number I used @ instead of leaving it empty|रोगी क्रमांक का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|patient record number khaali chhodne ki jagah maine @ bhar diya|patient record ID खाली छोड़ने की जगह मैंने @ भर दिया
+EMPLOYEE_ID|My staff badge reads @|मेरा कर्मचारी क्रमांक @ है|Office mein meri staff ID @ hai|मेरे कर्मचारी कार्ड पर ID @ है
+EMPLOYEE_ID|Payroll has no payslip for staff ID @|कर्मचारी क्रमांक @ की वेतन पर्ची नहीं मिली|Staff ID @ ki salary slip nahi mili|कर्मचारी ID @ की वेतन पर्ची नहीं मिली
+EMPLOYEE_ID|My leave was logged under employee code @|मेरी छुट्टी कर्मचारी कोड @ पर दर्ज हुई|Chhutti employee code @ pe lagi|मेरी छुट्टी employee code @ पर दर्ज हुई
+EMPLOYEE_ID|Please deactivate staff badge @ after my last shift|आखिरी पाली के बाद कर्मचारी कार्ड @ बंद करें|Last shift ke baad staff badge @ band karna|आखिरी पाली के बाद staff ID @ बंद करें
+EMPLOYEE_ID|The employee ID in my application should be corrected to @|आवेदन में कर्मचारी क्रमांक की जगह @ दर्ज करें|Application mein employee ID ko @ kar do|आवेदन में employee ID बदलकर @ करें
+EMPLOYEE_ID|Look up the file using @ as the employee ID|कर्मचारी क्रमांक के आधार पर @ की फ़ाइल खोजें|employee ID se search karo, value @ hai|employee ID की मदद से @ का record खोजें
+EMPLOYEE_ID|My original document shows @ under employee ID|मूल दस्तावेज़ में कर्मचारी क्रमांक के सामने @ है|Original document pe employee ID ki jagah @ hai|मूल दस्तावेज़ में employee ID के आगे @ है
+EMPLOYEE_ID|The clerk found an earlier entry for this employee ID — @|कर्मचारी के मुताबिक कर्मचारी क्रमांक के रूप में @ पहले से दर्ज है|Counter pe bola employee ID mein @ pehle se registered hai|कर्मचारी ने कहा कि employee ID में @ पहले से दर्ज है
+EMPLOYEE_ID|Do I need proof that my employee ID is @?|क्या कर्मचारी क्रमांक के लिए @ का प्रमाण देना होगा?|employee ID ke liye @ ka proof bhi dena padega kya?|क्या employee ID के लिए @ का प्रमाण देना पड़ेगा?
+EMPLOYEE_ID|My receipt lists @ as the employee ID but the portal shows something else|रसीद पर कर्मचारी क्रमांक के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe employee ID mein @ hai par portal pe kuch aur hai|रसीद पर employee ID में @ है पर portal पर कुछ और है
+EMPLOYEE_ID|I quoted @ when they asked for the employee ID during verification|सत्यापन में कर्मचारी क्रमांक पूछने पर मैंने @ बताया|Verification mein employee ID poocha toh maine @ bataya|जाँच के दौरान employee ID पूछने पर मैंने @ बताया
+EMPLOYEE_ID|No records were found for employee ID @|कर्मचारी क्रमांक @ से जुड़ा कोई रिकॉर्ड नहीं मिला|employee ID @ se koi record nahi mila|employee ID @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+EMPLOYEE_ID|The gate scanner skipped my staff badge @|फाटक पर कर्मचारी कार्ड @ दर्ज नहीं हुआ|Gate pe staff card @ scan nahi hua|फाटक पर staff card @ नहीं चला
+EMPLOYEE_ID|The spelling on the certificate is wrong even though the employee ID matches @|प्रमाणपत्र पर नाम गलत है लेकिन कर्मचारी क्रमांक सही है — @|Certificate pe naam galat hai par employee ID sahi hai — @|प्रमाणपत्र पर नाम गलत है पर employee ID सही है — @
+EMPLOYEE_ID|I only noticed the employee ID after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र कर्मचारी क्रमांक पर पड़ी — @|Print nikalne ke baad employee ID dikha — @|पन्ना print करने पर employee ID दिखा — @
+EMPLOYEE_ID|I typed @ in the employee ID box by mistake|गलती से कर्मचारी क्रमांक वाले खाने में @ लिख दिया|Galti se @ daal diyan employee ID wale box mein|गलती से employee ID वाले box में @ डाल दिया
+EMPLOYEE_ID|I can read @ but the heading above it says employee ID|ऊपर कर्मचारी क्रमांक लिखा है और नीचे @ पढ़ा जा रहा है|Upar employee ID likha hai aur neeche @|ऊपर employee ID लिखा है और नीचे @ है
+EMPLOYEE_ID|The last line of the message reveals the employee ID as @|संदेश की आखिरी पंक्ति में कर्मचारी क्रमांक के आगे @ दिखता है|Message ki last line mein employee ID ke saath @ bhi aa gaya|संदेश की आखिरी line में employee ID के साथ @ भी आ गया
+EMPLOYEE_ID|The form is blank until I paste @ as the employee ID|जब तक कर्मचारी क्रमांक में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|employee ID mein @ paste karte hi form bhar gaya|employee ID में @ डालते ही बाकी form भर गया
+EMPLOYEE_ID|I found a note that just says employee ID — @|एक पर्ची मिली जिस पर बस कर्मचारी क्रमांक — @ लिखा है|Ek parchi mili, sirf employee ID — @ likha tha|एक पर्ची मिली जिस पर employee ID — @ लिखा है
+STUDENT_ID|My exam roll number is @|मेरा अनुक्रमांक @ है|College ka roll no @ hai|परीक्षा का roll number @ है
+STUDENT_ID|Did roll number @ pass the practical?|क्या अनुक्रमांक @ प्रयोगात्मक परीक्षा में पास हुआ?|Roll no @ practical mein pass hua kya?|क्या roll number @ परीक्षा में पास हुआ?
+STUDENT_ID|My marks are missing under enrolment number @|नामांकन संख्या @ के अंक नहीं दिख रहे|Enrollment no @ ke marks gayab hain|नामांकन ID @ के अंक नहीं दिख रहे
+STUDENT_ID|The library linked this book to student @|पुस्तकालय ने किताब छात्र क्रमांक @ पर दर्ज की|Library ne book student ID @ par issue ki|पुस्तकालय ने किताब student ID @ पर दी
+STUDENT_ID|The student ID in my application should be corrected to @|आवेदन में छात्र पहचान संख्या की जगह @ दर्ज करें|Application mein student ID ko @ kar do|आवेदन में student ID बदलकर @ करें
+STUDENT_ID|Look up the file using @ as the student ID|छात्र पहचान संख्या के आधार पर @ की फ़ाइल खोजें|student ID se search karo, value @ hai|student ID की मदद से @ का record खोजें
+STUDENT_ID|My original document shows @ under student ID|मूल दस्तावेज़ में छात्र पहचान संख्या के सामने @ है|Original document pe student ID ki jagah @ hai|मूल दस्तावेज़ में student ID के आगे @ है
+STUDENT_ID|The clerk found an earlier entry for this student ID — @|कर्मचारी के मुताबिक छात्र पहचान संख्या के रूप में @ पहले से दर्ज है|Counter pe bola student ID mein @ pehle se registered hai|कर्मचारी ने कहा कि student ID में @ पहले से दर्ज है
+STUDENT_ID|Do I need proof that my student ID is @?|क्या छात्र पहचान संख्या के लिए @ का प्रमाण देना होगा?|student ID ke liye @ ka proof bhi dena padega kya?|क्या student ID के लिए @ का प्रमाण देना पड़ेगा?
+STUDENT_ID|My receipt lists @ as the student ID but the portal shows something else|रसीद पर छात्र पहचान संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe student ID mein @ hai par portal pe kuch aur hai|रसीद पर student ID में @ है पर portal पर कुछ और है
+STUDENT_ID|I quoted @ when they asked for the student ID during verification|सत्यापन में छात्र पहचान संख्या पूछने पर मैंने @ बताया|Verification mein student ID poocha toh maine @ bataya|जाँच के दौरान student ID पूछने पर मैंने @ बताया
+STUDENT_ID|No records were found for student ID @|छात्र पहचान संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|student ID @ se koi record nahi mila|student ID @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+STUDENT_ID|My hostel room was allotted under roll number @|अनुक्रमांक @ पर छात्रावास का कमरा मिला|Roll no @ pe hostel room mila|छात्रावास का कमरा roll number @ पर मिला
+STUDENT_ID|The spelling on the certificate is wrong even though the student ID matches @|प्रमाणपत्र पर नाम गलत है लेकिन छात्र पहचान संख्या सही है — @|Certificate pe naam galat hai par student ID sahi hai — @|प्रमाणपत्र पर नाम गलत है पर student ID सही है — @
+STUDENT_ID|The scanner reads the student ID as @|स्कैन करने पर छात्र पहचान संख्या की जगह @ मिलता है|Scan kiya toh student ID mein @ aaya|Scan करने पर student ID में @ आया
+STUDENT_ID|Please hide the student ID @ before sharing this screenshot|तस्वीर भेजने से पहले छात्र पहचान संख्या वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle student ID wala part @ blur karna|तस्वीर भेजने से पहले student ID वाला हिस्सा @ blur करें
+STUDENT_ID|The chat transcript still contains @ next to the student ID label|बातचीत की प्रति में अब भी छात्र पहचान संख्या के आगे @ मौजूद है|Chat history mein abhi bhi student ID ke aage @ pada hai|बातचीत की copy में अभी भी student ID के आगे @ है
+STUDENT_ID|Is @ the right student ID?|क्या छात्र पहचान संख्या के लिए @ सही है?|student ID ki jagah @ sahi hai kya?|क्या student ID के लिए @ सही है?
+STUDENT_ID|Remove the line containing student ID = @ from the draft|मसौदे से छात्र पहचान संख्या = @ वाली पंक्ति हटा दें|Draft mein se student ID = @ wali line hata do|मसौदे से student ID = @ वाली line हटाएँ
+STUDENT_ID|The student ID disappeared when I hit save, even though I entered @|छात्र पहचान संख्या में @ लिखा था पर सहेजते ही मिट गया|student ID mein @ tha par save karte hi gayab ho gaya|student ID में @ था पर save करते ही मिट गया
+VEHICLE_REG|The bike registration is @|गाड़ी का पंजीकरण क्रमांक @ है|Gaadi ka number @ hai|गाड़ी का registration @ है
+VEHICLE_REG|The car parked outside bears plate @|बाहर खड़ी कार की नंबर प्लेट @ है|Bahar wali car ki plate @ hai|बाहर खड़ी car की नंबर प्लेट @ है
+VEHICLE_REG|Was a traffic fine issued for vehicle @?|क्या गाड़ी @ का चालान कटा है?|Gaadi @ ka challan kata kya?|क्या vehicle @ का चालान कटा है?
+VEHICLE_REG|The toll receipt shows registration @|टोल रसीद पर गाड़ी का नंबर @ है|Toll slip pe gaadi ka no @ hai|टोल पर गाड़ी का registration @ दर्ज है
+VEHICLE_REG|The registration plate number in my application should be corrected to @|आवेदन में वाहन पंजीकरण नंबर की जगह @ दर्ज करें|Application mein gaadi ka registration number ko @ kar do|आवेदन में vehicle registration number बदलकर @ करें
+VEHICLE_REG|Look up the file using @ as the registration plate number|वाहन पंजीकरण नंबर के आधार पर @ की फ़ाइल खोजें|gaadi ka registration number se search karo, value @ hai|vehicle registration number की मदद से @ का record खोजें
+VEHICLE_REG|My original document shows @ under registration plate number|मूल दस्तावेज़ में वाहन पंजीकरण नंबर के सामने @ है|Original document pe gaadi ka registration number ki jagah @ hai|मूल दस्तावेज़ में vehicle registration number के आगे @ है
+VEHICLE_REG|The clerk found an earlier entry for this registration plate number — @|कर्मचारी के मुताबिक वाहन पंजीकरण नंबर के रूप में @ पहले से दर्ज है|Counter pe bola gaadi ka registration number mein @ pehle se registered hai|कर्मचारी ने कहा कि vehicle registration number में @ पहले से दर्ज है
+VEHICLE_REG|Do I need proof that my registration plate number is @?|क्या वाहन पंजीकरण नंबर के लिए @ का प्रमाण देना होगा?|gaadi ka registration number ke liye @ ka proof bhi dena padega kya?|क्या vehicle registration number के लिए @ का प्रमाण देना पड़ेगा?
+VEHICLE_REG|My receipt lists @ as the registration plate number but the portal shows something else|रसीद पर वाहन पंजीकरण नंबर के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe gaadi ka registration number mein @ hai par portal pe kuch aur hai|रसीद पर vehicle registration number में @ है पर portal पर कुछ और है
+VEHICLE_REG|I quoted @ when they asked for the registration plate number during verification|सत्यापन में वाहन पंजीकरण नंबर पूछने पर मैंने @ बताया|Verification mein gaadi ka registration number poocha toh maine @ bataya|जाँच के दौरान vehicle registration number पूछने पर मैंने @ बताया
+VEHICLE_REG|No records were found for registration plate number @|वाहन पंजीकरण नंबर @ से जुड़ा कोई रिकॉर्ड नहीं मिला|gaadi ka registration number @ se koi record nahi mila|vehicle registration number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+VEHICLE_REG|The parking pass only works for plate @|पार्किंग पास केवल गाड़ी संख्या @ के लिए है|Parking pass sirf gaadi @ ka hai|पार्किंग pass सिर्फ़ गाड़ी @ के लिए है
+VEHICLE_REG|The spelling on the certificate is wrong even though the registration plate number matches @|प्रमाणपत्र पर नाम गलत है लेकिन वाहन पंजीकरण नंबर सही है — @|Certificate pe naam galat hai par gaadi ka registration number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर vehicle registration number सही है — @
+VEHICLE_REG|For the registration plate number I used @ instead of leaving it empty|वाहन पंजीकरण नंबर का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|gaadi ka registration number khaali chhodne ki jagah maine @ bhar diya|vehicle registration number खाली छोड़ने की जगह मैंने @ भर दिया
+VEHICLE_REG|@ appears twice under registration plate number|‘वाहन पंजीकरण नंबर’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai gaadi ka registration number ke neeche|vehicle registration number के नीचे @ दो बार दिखता है
+VEHICLE_REG|I only noticed the registration plate number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र वाहन पंजीकरण नंबर पर पड़ी — @|Print nikalne ke baad gaadi ka registration number dikha — @|पन्ना print करने पर vehicle registration number दिखा — @
+VEHICLE_REG|I typed @ in the registration plate number box by mistake|गलती से वाहन पंजीकरण नंबर वाले खाने में @ लिख दिया|Galti se @ daal diya gaadi ka registration number wale box mein|गलती से vehicle registration number वाले box में @ डाल दिया
+VEHICLE_REG|I can read @ but the heading above it says registration plate number|ऊपर वाहन पंजीकरण नंबर लिखा है और नीचे @ पढ़ा जा रहा है|Upar gaadi ka registration number likha hai aur neeche @|ऊपर vehicle registration number लिखा है और नीचे @ है
+VEHICLE_REG|The last line of the message reveals the registration plate number as @|संदेश की आखिरी पंक्ति में वाहन पंजीकरण नंबर के आगे @ दिखता है|Message ki last line mein gaadi ka registration number ke saath @ bhi aa gaya|संदेश की आखिरी line में vehicle registration number के साथ @ भी आ गया
+AADHAAR|The Aadhaar number on file is @|मेरी आधार संख्या @ है|Meran Aadhaar no @ hai|रिकॉर्ड में Aadhaar number @ है
+AADHAAR|My mobile is linked to Aadhaar @|मेरा मोबाइल आधार @ से जुड़ा है|Mobile Aadhaar @ se link hai|मेरा mobile आधार @ से जुड़ा है
+AADHAAR|I requested an address update for Aadhaar @|आधार @ में पता बदलने का अनुरोध किया|Aadhaar @ ka address update karaya|आधार @ पर address बदलने का अनुरोध किया
+AADHAAR|Mask @ on the Aadhaar photocopy|आधार की प्रति पर @ छिपा दें|Aadhaar copy par @ hide kar do|आधार की copy से @ छिपाएँ
+AADHAAR|The Aadhaar number in my application should be corrected to @|आवेदन में आधार संख्या की जगह @ दर्ज करें|Application mein Aadhaar number ko @ kar do|आवेदन में Aadhaar number बदलकर @ करें
+AADHAAR|Look up the file using @ as the Aadhaar number|आधार संख्या के आधार पर @ की फ़ाइल खोजें|Aadhaar number se search karo, value @ hai|Aadhaar number की मदद से @ का record खोजें
+AADHAAR|My original document shows @ under Aadhaar number|मूल दस्तावेज़ में आधार संख्या के सामने @ है|Original document pe Aadhaar number ki jagah @ hai|मूल दस्तावेज़ में Aadhaar number के आगे @ है
+AADHAAR|The clerk found an earlier entry for this Aadhaar number — @|कर्मचारी के मुताबिक आधार संख्या के रूप में @ पहले से दर्ज है|Counter pe bola Aadhaar number mein @ pehle se registered hai|कर्मचारी ने कहा कि Aadhaar number में @ पहले से दर्ज है
+AADHAAR|Do I need proof that my Aadhaar number is @?|क्या आधार संख्या के लिए @ का प्रमाण देना होगा?|Aadhaar number ke liye @ ka proof bhi dena padega kya?|क्या Aadhaar number के लिए @ का प्रमाण देना पड़ेगा?
+AADHAAR|My receipt lists @ as the Aadhaar number but the portal shows something else|रसीद पर आधार संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe Aadhaar number mein @ hai par portal pe kuch aur hai|रसीद पर Aadhaar number में @ है पर portal पर कुछ और है
+AADHAAR|I quoted @ when they asked for the Aadhaar number during verification|सत्यापन में आधार संख्या पूछने पर मैंने @ बताया|Verification mein Aadhaar number poocha toh maine @ bataya|जाँच के दौरान Aadhaar number पूछने पर मैंने @ बताया
+AADHAAR|No records were found for Aadhaar number @|आधार संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|Aadhaar number @ se koi record nahi mila|Aadhaar number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+AADHAAR|Do I have to bring the original Aadhaar card numbered @?|क्या मूल आधार कार्ड संख्या @ लाना पड़ेगा?|Original Aadhaar @ lana zaroori hai kya?|क्या original आधार कार्ड @ लाना होगा?
+AADHAAR|The spelling on the certificate is wrong even though the Aadhaar number matches @|प्रमाणपत्र पर नाम गलत है लेकिन आधार संख्या सही है — @|Certificate pe naam galat hai par Aadhaar number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर Aadhaar number सही है — @
+AADHAAR|I found a note that just says Aadhaar number — @|एक पर्ची मिली जिस पर बस आधार संख्या — @ लिखा है|Ek parchi mili, sirf Aadhaar number — @ likha tha|एक पर्ची मिली जिस पर Aadhaar number — @ लिखा है
+AADHAAR|I copied @ from the Aadhaar number field|मैंने आधार संख्या वाले खाने से @ कॉपी किया|Maine @ copy kiya than Aadhaar number se|मैंने Aadhaar number वाले खाने से @ copy किया
+AADHAAR|The scanner reads the Aadhaar number as @|स्कैन करने पर आधार संख्या की जगह @ मिलता है|Scan kiya toh Aadhaar number mein @ aaya|Scan करने पर Aadhaar number में @ आया
+AADHAAR|Please hide the Aadhaar number @ before sharing this screenshot|तस्वीर भेजने से पहले आधार संख्या वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle Aadhaar number wala part @ blur karna|तस्वीर भेजने से पहले Aadhaar number वाला हिस्सा @ blur करें
+AADHAAR|The chat transcript still contains @ next to the Aadhaar number label|बातचीत की प्रति में अब भी आधार संख्या के आगे @ मौजूद है|Chat history mein abhi bhi Aadhaar number ke aage @ pada hai|बातचीत की copy में अभी भी Aadhaar number के आगे @ है
+AADHAAR|Is @ the right Aadhaar number?|क्या आधार संख्या के लिए @ सही है?|Aadhaar number ki jagah @ sahi hai kya?|क्या Aadhaar number के लिए @ सही है?
+PAN|My PAN is @|मेरी स्थायी खाता संख्या @ है|PAN card pe @ likha hai|मेरे PAN पर @ है
+PAN|The tax return was filed under PAN @|आयकर विवरणी पैन @ से दाखिल हुई|ITR PAN @ se file kiya tha|आयकर विवरणी PAN @ से भरी
+PAN|My broker couldn't verify PAN @|दलाल पैन @ की पुष्टि नहीं कर पाया|Broker se PAN @ verify nahi hua|ब्रोकर से PAN @ की पुष्टि नहीं हुई
+PAN|Is @ the PAN linked to this savings account?|क्या इस बचत खाते से पैन @ जुड़ा है?|Saving account mein @ wala PAN laga hai kya?|क्या बचत खाते से PAN @ जुड़ा है?
+PAN|The permanent account number in my application should be corrected to @|आवेदन में स्थायी खाता संख्या की जगह @ दर्ज करें|Application mein PAN number ko @ kar do|आवेदन में PAN बदलकर @ करें
+PAN|Look up the file using @ as the permanent account number|स्थायी खाता संख्या के आधार पर @ की फ़ाइल खोजें|PAN number se search karo, value @ hai|PAN की मदद से @ का record खोजें
+PAN|My original document shows @ under permanent account number|मूल दस्तावेज़ में स्थायी खाता संख्या के सामने @ है|Original document pe PAN number ki jagah @ hai|मूल दस्तावेज़ में PAN के आगे @ है
+PAN|The clerk found an earlier entry for this permanent account number — @|कर्मचारी के मुताबिक स्थायी खाता संख्या के रूप में @ पहले से दर्ज है|Counter pe bola PAN number mein @ pehle se registered hai|कर्मचारी ने कहा कि PAN में @ पहले से दर्ज है
+PAN|Do I need proof that my permanent account number is @?|क्या स्थायी खाता संख्या के लिए @ का प्रमाण देना होगा?|PAN number ke liye @ ka proof bhi dena padega kya?|क्या PAN के लिए @ का प्रमाण देना पड़ेगा?
+PAN|My receipt lists @ as the permanent account number but the portal shows something else|रसीद पर स्थायी खाता संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe PAN number mein @ hai par portal pe kuch aur hai|रसीद पर PAN में @ है पर portal पर कुछ और है
+PAN|I quoted @ when they asked for the permanent account number during verification|सत्यापन में स्थायी खाता संख्या पूछने पर मैंने @ बताया|Verification mein PAN number poocha toh maine @ bataya|जाँच के दौरान PAN पूछने पर मैंने @ बताया
+PAN|No records were found for permanent account number @|स्थायी खाता संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|PAN number @ se koi record nahi mila|PAN @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+PAN|My tax refund is held up over a mismatch in PAN @|पैन @ के बेमेल होने से कर वापसी रुकी है|PAN @ mismatch se refund ruk gaya|PAN @ में गड़बड़ी से कर वापसी रुकी है
+PAN|The spelling on the certificate is wrong even though the permanent account number matches @|प्रमाणपत्र पर नाम गलत है लेकिन स्थायी खाता संख्या सही है — @|Certificate pe naam galat hai par PAN number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर PAN सही है — @
+PAN|The permanent account number disappeared when I hit save, even though I entered @|स्थायी खाता संख्या में @ लिखा था पर सहेजते ही मिट गया|PAN number mein @ tha par save karte hi gayab ho gaya|PAN में @ था पर save करते ही मिट गया
+PAN|Check whether the permanent account number matches @ exactly|जाँचें कि स्थायी खाता संख्या वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna PAN number ke saamne exactly @ hai kya|देखें कि PAN वाले खाने में ठीक @ लिखा है या नहीं
+PAN|For the permanent account number I used @ instead of leaving it empty|स्थायी खाता संख्या का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|PAN number khaali chhodne ki jagah maine @ bhar diya|PAN खाली छोड़ने की जगह मैंने @ भर दिया
+PAN|@ appears twice under permanent account number|‘स्थायी खाता संख्या’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai PAN number ke neeche|PAN के नीचे @ दो बार दिखता है
+PAN|I only noticed the permanent account number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र स्थायी खाता संख्या पर पड़ी — @|Print nikalne ke baad PAN number dikha — @|पन्ना print करने पर PAN दिखा — @
+PAN|I typed @ in the permanent account number box by mistake|गलती से स्थायी खाता संख्या वाले खाने में @ लिख दिया|Galti se @ daal diya PAN number wale box mein|गलती से PAN वाले box में @ डाल दिया
+VOTER_ID|My voter card shows EPIC @|मेरे मतदाता पहचान पत्र का क्रमांक @ है|Voter card ka number @ hai|मतदाता कार्ड पर EPIC @ है
+VOTER_ID|Which polling booth is assigned to EPIC @?|मतदाता क्रमांक @ का मतदान केंद्र कौन सा है?|EPIC @ ka polling booth kahan hai?|EPIC @ का मतदान केंद्र कहाँ है?
+VOTER_ID|I found @ on the electoral roll under voter number|मतदाता सूची में पहचान क्रमांक @ मिला|Voter list mein ID @ mil gayi|मतदाता सूची में voter ID @ मिली
+VOTER_ID|My voter card @ was issued before I moved|मतदाता कार्ड @ घर बदलने से पहले बना था|Shift hone se pehle voter card @ bana tha|घर बदलने से पहले voter card @ बना था
+VOTER_ID|The voter ID number in my application should be corrected to @|आवेदन में मतदाता पहचान पत्र क्रमांक की जगह @ दर्ज करें|Application mein voter ID ko @ kar do|आवेदन में voter ID बदलकर @ करें
+VOTER_ID|Look up the file using @ as the voter ID number|मतदाता पहचान पत्र क्रमांक के आधार पर @ की फ़ाइल खोजें|voter ID se search karo, value @ hai|voter ID की मदद से @ का record खोजें
+VOTER_ID|My original document shows @ under voter ID number|मूल दस्तावेज़ में मतदाता पहचान पत्र क्रमांक के सामने @ है|Original document pe voter ID ki jagah @ hai|मूल दस्तावेज़ में voter ID के आगे @ है
+VOTER_ID|The clerk found an earlier entry for this voter ID number — @|कर्मचारी के मुताबिक मतदाता पहचान पत्र क्रमांक के रूप में @ पहले से दर्ज है|Counter pe bola voter ID mein @ pehle se registered hai|कर्मचारी ने कहा कि voter ID में @ पहले से दर्ज है
+VOTER_ID|Do I need proof that my voter ID number is @?|क्या मतदाता पहचान पत्र क्रमांक के लिए @ का प्रमाण देना होगा?|voter ID ke liye @ ka proof bhi dena padega kya?|क्या voter ID के लिए @ का प्रमाण देना पड़ेगा?
+VOTER_ID|My receipt lists @ as the voter ID number but the portal shows something else|रसीद पर मतदाता पहचान पत्र क्रमांक के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe voter ID mein @ hai par portal pe kuch aur hai|रसीद पर voter ID में @ है पर portal पर कुछ और है
+VOTER_ID|I quoted @ when they asked for the voter ID number during verification|सत्यापन में मतदाता पहचान पत्र क्रमांक पूछने पर मैंने @ बताया|Verification mein voter ID poocha toh maine @ bataya|जाँच के दौरान voter ID पूछने पर मैंने @ बताया
+VOTER_ID|No records were found for voter ID number @|मतदाता पहचान पत्र क्रमांक @ से जुड़ा कोई रिकॉर्ड नहीं मिला|voter ID @ se koi record nahi mila|voter ID @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+VOTER_ID|The new polling slip still refers to voter ID @|नई मतदान पर्ची पर भी मतदाता पहचान संख्या @ है|Nayi polling slip pe bhi voter ID @ hai|नई मतदान पर्ची पर भी voter ID @ है
+VOTER_ID|The spelling on the certificate is wrong even though the voter ID number matches @|प्रमाणपत्र पर नाम गलत है लेकिन मतदाता पहचान पत्र क्रमांक सही है — @|Certificate pe naam galat hai par voter ID sahi hai — @|प्रमाणपत्र पर नाम गलत है पर voter ID सही है — @
+VOTER_ID|The last line of the message reveals the voter ID number as @|संदेश की आखिरी पंक्ति में मतदाता पहचान पत्र क्रमांक के आगे @ दिखता है|Message ki last line mein voter ID ke saath @ bhi aa gaya|संदेश की आखिरी line में voter ID के साथ @ भी आ गया
+VOTER_ID|The form is blank until I paste @ as the voter ID number|जब तक मतदाता पहचान पत्र क्रमांक में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|voter ID mein @ paste karte hi form bhar gaya|voter ID में @ डालते ही बाकी form भर गया
+VOTER_ID|I found a note that just says voter ID number — @|एक पर्ची मिली जिस पर बस मतदाता पहचान पत्र क्रमांक — @ लिखा है|Ek parchi mili, sirf voter ID — @ likha tha|एक पर्ची मिली जिस पर voter ID — @ लिखा है
+VOTER_ID|I copied @ from the voter ID number field|मैंने मतदाता पहचान पत्र क्रमांक वाले खाने से @ कॉपी किया|Maine @ copy kiya tha voter ID se|मैंने voter ID वाले खाने से @ copy किया
+VOTER_ID|The scanner reads the voter ID number as @|स्कैन करने पर मतदाता पहचान पत्र क्रमांक की जगह @ मिलता है|Scan kiya toh voter ID mein @ aaya|Scan करने पर voter ID में @ आया
+VOTER_ID|Please hide the voter ID number @ before sharing this screenshot|तस्वीर भेजने से पहले मतदाता पहचान पत्र क्रमांक वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle voter ID wala part @ blur karna|तस्वीर भेजने से पहले voter ID वाला हिस्सा @ blur करें
+UPI_ID|Send the payment to UPI ID @|मेरी यूपीआई पहचान @ है|Paise @ pe UPI se bhejna|मेरी UPI ID @ है
+UPI_ID|My QR code points to @ for UPI payments|यूपीआई भुगतान के लिए क्यूआर कोड @ से जुड़ा है|QR scan kiya toh UPI pe @ aaya|QR पढ़ने पर यूपीआई पता @ आया
+UPI_ID|A collect request came from UPI handle @|यूपीआई पते @ से पैसे माँगने का अनुरोध आया|UPI handle @ se collect request aayi|UPI पते @ से पैसे माँगे गए
+UPI_ID|I paid the shop using @ as its VPA|दुकान के यूपीआई पते @ पर भुगतान किया|Dukaan ke VPA @ pe pay kiya|दुकान के UPI पते @ पर भुगतान किया
+UPI_ID|The bank rejected a transfer that used UPI address @|बैंक ने यूपीआई आईडी @ वाले भुगतान को अस्वीकार कर दिया|Bank ne UPI ID @ wali transfer reject kar di|बैंक ने UPI ID @ वाली transfer रोक दी
+UPI_ID|The beneficiary details list @ under UPI address|लाभार्थी के विवरण में यूपीआई आईडी के सामने @ है|Beneficiary ki details mein UPI ID ke neeche @ hai|लाभार्थी की details में UPI ID के नीचे @ है
+UPI_ID|Our accounts team needs confirmation of the UPI address shown here — @|लेखा विभाग ने इस यूपीआई आईडी की पुष्टि माँगी है — @|Accounts team ko UPI ID verify karna hai — @|लेखा विभाग को UPI ID की पुष्टि चाहिए — @
+UPI_ID|Can we reverse the payment linked to UPI address @?|क्या यूपीआई आईडी @ वाला भुगतान वापस हो सकता है?|UPI ID @ wali payment reverse ho sakti hai kya?|UPI ID @ वाला भुगतान reverse हो सकता है?
+UPI_ID|I spotted an unfamiliar UPI address on the payment slip — @|भुगतान पर्ची पर यह विवरण समझ नहीं आया — यूपीआई आईडी @|Payment slip par ek alag UPI ID dikha — @|भुगतान की slip पर अलग UPI ID दिखा — @
+UPI_ID|The saved payee uses @ for the UPI address|सहेजे गए प्राप्तकर्ता के लिए यूपीआई आईडी में @ है|Saved payee ke UPI ID mein @ hai|सहेजे गए payee के UPI ID में @ है
+UPI_ID|The refund is pending because the UPI address was entered as @|यूपीआई आईडी में @ भरने के कारण वापसी रुकी हुई है|UPI ID mein @ bharne se refund atak gaya|UPI ID में @ भरने के कारण refund अटका है
+UPI_ID|The invoice and the bank disagree about UPI address @|बिल और बैंक में यूपीआई आईडी @ का मिलान नहीं हुआ|Invoice aur bank mein UPI ID @ match nahi hua|बिल पर UPI ID @ बैंक से match नहीं हुआ
+UPI_ID|Is @ the right UPI address?|क्या यूपीआई आईडी के लिए @ सही है?|UPI ID ki jagah @ sahi hai kya?|क्या UPI ID के लिए @ सही है?
+UPI_ID|Remove the line containing UPI address = @ from the draft|मसौदे से यूपीआई आईडी = @ वाली पंक्ति हटा दें|Draft mein se UPI ID = @ wali line hata do|मसौदे से UPI ID = @ वाली line हटाएँ
+UPI_ID|The UPI address disappeared when I hit save, even though I entered @|यूपीआई आईडी में @ लिखा था पर सहेजते ही मिट गया|UPI ID mein @ tha par save karte hi gayab ho gaya|UPI ID में @ था पर save करते ही मिट गया
+UPI_ID|Check whether the UPI address matches @ exactly|जाँचें कि यूपीआई आईडी वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna UPI ID ke saamne exactly @ hai kya|देखें कि UPI ID वाले खाने में ठीक @ लिखा है या नहीं
+UPI_ID|For the UPI address I used @ instead of leaving it empty|यूपीआई आईडी का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|UPI ID khaali chhodne ki jagah maine @ bhar diya|UPI ID खाली छोड़ने की जगह मैंने @ भर दिया
+UPI_ID|@ appears twice under UPI address|‘यूपीआई आईडी’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai UPI ID ke neeche|UPI ID के नीचे @ दो बार दिखता है
+UPI_ID|I only noticed the UPI address after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र यूपीआई आईडी पर पड़ी — @|Print nikalne ke baad UPI ID dikha — @|पन्ना print करने पर UPI ID दिखा — @
+UPI_ID|I typed @ in the UPI address box by mistake|गलती से यूपीआई आईडी वाले खाने में @ लिख दिया|Galti se @ daal diya UPI ID wale box mein|गलती से UPI ID वाले box में @ डाल दिया
+IFSC|The branch uses IFSC @|शाखा का आईएफएससी कोड @ है|Branch kan IFSC @ hai|बैंक शाखा का IFSC @ है
+IFSC|Which branch corresponds to IFSC @?|आईएफएससी @ किस शाखा का है?|IFSC @ kis branch ka hai?|IFSC @ किस शाखा का है?
+IFSC|The cheque book still shows the old IFSC @|चेकबुक में अब भी पुराना आईएफएससी @ है|Cheque book mein abhi bhi puranan IFSC @ hai|चेकबुक पर पुराना IFSC @ है
+IFSC|NEFT failed after I entered @ as the branch code|शाखा कोड @ डालने पर बैंक हस्तांतरण विफल हुआ|Branch code @ dala toh NEFT fail hua|शाखा का IFSC @ डालने पर भुगतान रुका
+IFSC|The bank rejected a transfer that used IFSC @|बैंक ने आईएफएससी @ वाले भुगतान को अस्वीकार कर दिया|Bank ne IFSC @ wali transfer reject kar di|बैंक ने IFSC @ वाली transfer रोक दी
+IFSC|The beneficiary details list @ under IFSC|लाभार्थी के विवरण में आईएफएससी के सामने @ है|Beneficiary ki details mein IFSC ke neeche @ hai|लाभार्थी की details में IFSC के नीचे @ है
+IFSC|Our accounts team needs confirmation of the IFSC shown here — @|लेखा विभाग ने इस आईएफएससी की पुष्टि माँगी है — @|Accounts team ko IFSC verify karna hai — @|लेखा विभाग को IFSC की पुष्टि चाहिए — @
+IFSC|Can we reverse the payment linked to IFSC @?|क्या आईएफएससी @ वाला भुगतान वापस हो सकता है?|IFSC @ wali payment reverse ho sakti hai kya?|IFSC @ वाला भुगतान reverse हो सकता है?
+IFSC|I spotted an unfamiliar IFSC on the payment slip — @|भुगतान पर्ची पर यह विवरण समझ नहीं आया — आईएफएससी @|Payment slip par ek alag IFSC dikha — @|भुगतान की slip पर अलग IFSC दिखा — @
+IFSC|The saved payee uses @ for the IFSC|सहेजे गए प्राप्तकर्ता के लिए आईएफएससी में @ है|Saved payee ke IFSC mein @ hai|सहेजे गए payee के IFSC में @ है
+IFSC|The refund is pending because the IFSC was entered as @|आईएफएससी में @ भरने के कारण वापसी रुकी हुई है|IFSC mein @ bharne se refund atak gaya|IFSC में @ भरने के कारण refund अटका है
+IFSC|The invoice and the bank disagree about IFSC @|बिल और बैंक में आईएफएससी @ का मिलान नहीं हुआ|Invoice aur bank mein IFSC @ match nahi hua|बिल पर IFSC @ बैंक से match नहीं हुआ
+IFSC|I typed @ in the IFSC box by mistake|गलती से आईएफएससी वाले खाने में @ लिख दिया|Galti se @ daal diyan IFSC wale box mein|गलती से IFSC वाले box में @ डाल दिया
+IFSC|I can read @ but the heading above it says IFSC|ऊपर आईएफएससी लिखा है और नीचे @ पढ़ा जा रहा है|Upar IFSC likha hai aur neeche @|ऊपर IFSC लिखा है और नीचे @ है
+IFSC|The last line of the message reveals the IFSC as @|संदेश की आखिरी पंक्ति में आईएफएससी के आगे @ दिखता है|Message ki last line mein IFSC ke saath @ bhi aa gaya|संदेश की आखिरी line में IFSC के साथ @ भी आ गया
+IFSC|The form is blank until I paste @ as the IFSC|जब तक आईएफएससी में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|IFSC mein @ paste karte hi form bhar gaya|IFSC में @ डालते ही बाकी form भर गया
+IFSC|I found a note that just says IFSC — @|एक पर्ची मिली जिस पर बस आईएफएससी — @ लिखा है|Ek parchi mili, sirf IFSC — @ likha tha|एक पर्ची मिली जिस पर IFSC — @ लिखा है
+IFSC|I copied @ from the IFSC field|मैंने आईएफएससी वाले खाने से @ कॉपी किया|Maine @ copy kiya than IFSC se|मैंने IFSC वाले खाने से @ copy किया
+IFSC|The scanner reads the IFSC as @|स्कैन करने पर आईएफएससी की जगह @ मिलता है|Scan kiya toh IFSC mein @ aaya|Scan करने पर IFSC में @ आया
+IFSC|Please hide the IFSC @ before sharing this screenshot|तस्वीर भेजने से पहले आईएफएससी वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle IFSC wala part @ blur karna|तस्वीर भेजने से पहले IFSC वाला हिस्सा @ blur करें
+GSTIN|The invoice lists GSTIN @|बिल पर जीएसटी पहचान संख्या @ है|Bill par GST number @ hai|बिल पर GSTIN @ है
+GSTIN|The supplier filed a return against GSTIN @|आपूर्तिकर्ता ने जीएसटी संख्या @ से विवरणी भरी|Supplier ne GSTIN @ pe return bhara|आपूर्तिकर्ता ने GSTIN @ से विवरणी भरी
+GSTIN|Does GST number @ belong to this shop?|क्या जीएसटी नंबर @ इसी दुकान का है?|GST no @ isi dukaan ka hai kya?|GST नंबर @ किस दुकान का है?
+GSTIN|Add the buyer's GSTIN @ to the invoice|बिल में खरीदार की जीएसटी संख्या @ जोड़ें|Buyer ka GSTIN @ bill pe daalna|बिल में खरीदार का GSTIN @ जोड़ें
+GSTIN|The GST registration number in my application should be corrected to @|आवेदन में जीएसटी पंजीकरण संख्या की जगह @ दर्ज करें|Application mein GST number ko @ kar do|आवेदन में GSTIN बदलकर @ करें
+GSTIN|Look up the file using @ as the GST registration number|जीएसटी पंजीकरण संख्या के आधार पर @ की फ़ाइल खोजें|GST number se search karo, value @ hai|GSTIN की मदद से @ का record खोजें
+GSTIN|My original document shows @ under GST registration number|मूल दस्तावेज़ में जीएसटी पंजीकरण संख्या के सामने @ है|Original document pe GST number ki jagah @ hai|मूल दस्तावेज़ में GSTIN के आगे @ है
+GSTIN|The clerk found an earlier entry for this GST registration number — @|कर्मचारी के मुताबिक जीएसटी पंजीकरण संख्या के रूप में @ पहले से दर्ज है|Counter pe bola GST number mein @ pehle se registered hai|कर्मचारी ने कहा कि GSTIN में @ पहले से दर्ज है
+GSTIN|Do I need proof that my GST registration number is @?|क्या जीएसटी पंजीकरण संख्या के लिए @ का प्रमाण देना होगा?|GST number ke liye @ ka proof bhi dena padega kya?|क्या GSTIN के लिए @ का प्रमाण देना पड़ेगा?
+GSTIN|My receipt lists @ as the GST registration number but the portal shows something else|रसीद पर जीएसटी पंजीकरण संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe GST number mein @ hai par portal pe kuch aur hai|रसीद पर GSTIN में @ है पर portal पर कुछ और है
+GSTIN|I quoted @ when they asked for the GST registration number during verification|सत्यापन में जीएसटी पंजीकरण संख्या पूछने पर मैंने @ बताया|Verification mein GST number poocha toh maine @ bataya|जाँच के दौरान GSTIN पूछने पर मैंने @ बताया
+GSTIN|No records were found for GST registration number @|जीएसटी पंजीकरण संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|GST number @ se koi record nahi mila|GSTIN @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+GSTIN|The wholesaler deregistered GSTIN @ last month|थोक व्यापारी ने पिछले महीने जीएसटी पंजीकरण @ रद्द कराया|Dealer ne pichhle mahine GSTIN @ cancel karaya|थोक व्यापारी ने GSTIN @ रद्द कराया
+GSTIN|The spelling on the certificate is wrong even though the GST registration number matches @|प्रमाणपत्र पर नाम गलत है लेकिन जीएसटी पंजीकरण संख्या सही है — @|Certificate pe naam galat hai par GST number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर GSTIN सही है — @
+GSTIN|Please hide the GST registration number @ before sharing this screenshot|तस्वीर भेजने से पहले जीएसटी पंजीकरण संख्या वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle GST number wala part @ blur karna|तस्वीर भेजने से पहले GSTIN वाला हिस्सा @ blur करें
+GSTIN|The chat transcript still contains @ next to the GST registration number label|बातचीत की प्रति में अब भी जीएसटी पंजीकरण संख्या के आगे @ मौजूद है|Chat history mein abhi bhi GST number ke aage @ pada hai|बातचीत की copy में अभी भी GSTIN के आगे @ है
+GSTIN|Is @ the right GST registration number?|क्या जीएसटी पंजीकरण संख्या के लिए @ सही है?|GST number ki jagah @ sahi hai kya?|क्या GSTIN के लिए @ सही है?
+GSTIN|Remove the line containing GST registration number = @ from the draft|मसौदे से जीएसटी पंजीकरण संख्या = @ वाली पंक्ति हटा दें|Draft mein se GST number = @ wali line hata do|मसौदे से GSTIN = @ वाली line हटाएँ
+GSTIN|The GST registration number disappeared when I hit save, even though I entered @|जीएसटी पंजीकरण संख्या में @ लिखा था पर सहेजते ही मिट गया|GST number mein @ tha par save karte hi gayab ho gaya|GSTIN में @ था पर save करते ही मिट गया
+GSTIN|Check whether the GST registration number matches @ exactly|जाँचें कि जीएसटी पंजीकरण संख्या वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna GST number ke saamne exactly @ hai kya|देखें कि GSTIN वाले खाने में ठीक @ लिखा है या नहीं
+ABHA|My health account ABHA number is @|मेरे आभा स्वास्थ्य खाते की संख्या @ है|Meran ABHA health account no @ hai|मेरे स्वास्थ्य खाते का ABHA number @ है
+ABHA|My lab reports are linked to ABHA @|मेरी रिपोर्ट आभा संख्या @ से जुड़ी हैं|Lab reports ABHA @ se judi hain|जाँच रिपोर्ट ABHA @ से जुड़ी हैं
+ABHA|The hospital issued health account number @|अस्पताल ने आभा खाता संख्या @ जारी की|Hospital se ABHA no @ mila|अस्पताल से ABHA नंबर @ मिला
+ABHA|Can I recover my ABHA card with number @?|क्या आभा संख्या @ से अपना कार्ड फिर पा सकता हूँ?|ABHA @ se card dobara milega kya?|क्या ABHA @ से कार्ड फिर मिल सकता है?
+ABHA|The ABHA number in my application should be corrected to @|आवेदन में आभा संख्या की जगह @ दर्ज करें|Application mein ABHA number ko @ kar do|आवेदन में ABHA number बदलकर @ करें
+ABHA|Look up the file using @ as the ABHA number|आभा संख्या के आधार पर @ की फ़ाइल खोजें|ABHA number se search karo, value @ hai|ABHA number की मदद से @ का record खोजें
+ABHA|My original document shows @ under ABHA number|मूल दस्तावेज़ में आभा संख्या के सामने @ है|Original document pe ABHA number ki jagah @ hai|मूल दस्तावेज़ में ABHA number के आगे @ है
+ABHA|The clerk found an earlier entry for this ABHA number — @|कर्मचारी के मुताबिक आभा संख्या के रूप में @ पहले से दर्ज है|Counter pe bola ABHA number mein @ pehle se registered hai|कर्मचारी ने कहा कि ABHA number में @ पहले से दर्ज है
+ABHA|Do I need proof that my ABHA number is @?|क्या आभा संख्या के लिए @ का प्रमाण देना होगा?|ABHA number ke liye @ ka proof bhi dena padega kya?|क्या ABHA number के लिए @ का प्रमाण देना पड़ेगा?
+ABHA|My receipt lists @ as the ABHA number but the portal shows something else|रसीद पर आभा संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe ABHA number mein @ hai par portal pe kuch aur hai|रसीद पर ABHA number में @ है पर portal पर कुछ और है
+ABHA|I quoted @ when they asked for the ABHA number during verification|सत्यापन में आभा संख्या पूछने पर मैंने @ बताया|Verification mein ABHA number poocha toh maine @ bataya|जाँच के दौरान ABHA number पूछने पर मैंने @ बताया
+ABHA|No records were found for ABHA number @|आभा संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|ABHA number @ se koi record nahi mila|ABHA number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+ABHA|At the health camp I used ABHA @ to retrieve old prescriptions|शिविर में आभा संख्या @ से पुराने नुस्खे मिले|Camp mein ABHA @ se purane prescriptions mile|शिविर में ABHA @ से पुराने नुस्खे मिले
+ABHA|The spelling on the certificate is wrong even though the ABHA number matches @|प्रमाणपत्र पर नाम गलत है लेकिन आभा संख्या सही है — @|Certificate pe naam galat hai par ABHA number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर ABHA number सही है — @
+ABHA|@ appears twice under ABHA number|‘आभा संख्या’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai ABHA number ke neeche|ABHA number के नीचे @ दो बार दिखता है
+ABHA|I only noticed the ABHA number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र आभा संख्या पर पड़ी — @|Print nikalne ke baad ABHA number dikha — @|पन्ना print करने पर ABHA number दिखा — @
+ABHA|I typed @ in the ABHA number box by mistake|गलती से आभा संख्या वाले खाने में @ लिख दिया|Galti se @ daal diyan ABHA number wale box mein|गलती से ABHA number वाले box में @ डाल दिया
+ABHA|I can read @ but the heading above it says ABHA number|ऊपर आभा संख्या लिखा है और नीचे @ पढ़ा जा रहा है|Upar ABHA number likha hai aur neeche @|ऊपर ABHA number लिखा है और नीचे @ है
+ABHA|The last line of the message reveals the ABHA number as @|संदेश की आखिरी पंक्ति में आभा संख्या के आगे @ दिखता है|Message ki last line mein ABHA number ke saath @ bhi aa gaya|संदेश की आखिरी line में ABHA number के साथ @ भी आ गया
+ABHA|The form is blank until I paste @ as the ABHA number|जब तक आभा संख्या में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|ABHA number mein @ paste karte hi form bhar gaya|ABHA number में @ डालते ही बाकी form भर गया
+UAN|My provident fund UAN is @|भविष्य निधि खाते का यूएएन @ है|PF wala UAN @ hai|मेरे भविष्य निधि खाते का UAN @ है
+UAN|My new employer linked my PF to UAN @|नए नियोक्ता ने मेरा भविष्य निधि खाता यूएएन @ से जोड़ा|Nayi company ne PF ko UAN @ se joda|नई कंपनी ने भविष्य निधि को UAN @ से जोड़ा
+UAN|How do I activate UAN @ on the EPFO portal?|भविष्य निधि पोर्टल पर यूएएन @ कैसे चालू करूँ?|EPFO mein UAN @ kaise activate karu?|पोर्टल पर UAN @ कैसे चालू करूँ?
+UAN|My PF passbook is missing under UAN @|यूएएन @ पर भविष्य निधि पासबुक नहीं दिख रही|UAN @ ki PF passbook nahi dikh rahi|UAN @ पर पासबुक नहीं दिखती
+UAN|The EPFO UAN in my application should be corrected to @|आवेदन में यूएएन की जगह @ दर्ज करें|Application mein PF ka UAN ko @ kar do|आवेदन में UAN बदलकर @ करें
+UAN|Look up the file using @ as the EPFO UAN|यूएएन के आधार पर @ की फ़ाइल खोजें|PF ka UAN se search karo, value @ hai|UAN की मदद से @ का record खोजें
+UAN|My original document shows @ under EPFO UAN|मूल दस्तावेज़ में यूएएन के सामने @ है|Original document pe PF ka UAN ki jagah @ hai|मूल दस्तावेज़ में UAN के आगे @ है
+UAN|The clerk found an earlier entry for this EPFO UAN — @|कर्मचारी के मुताबिक यूएएन के रूप में @ पहले से दर्ज है|Counter pe bola PF ka UAN mein @ pehle se registered hai|कर्मचारी ने कहा कि UAN में @ पहले से दर्ज है
+UAN|Do I need proof that my EPFO UAN is @?|क्या यूएएन के लिए @ का प्रमाण देना होगा?|PF ke UAN ke liye @ ka proof bhi dena padega kya?|क्या UAN के लिए @ का प्रमाण देना पड़ेगा?
+UAN|My receipt lists @ as the EPFO UAN but the portal shows something else|रसीद पर यूएएन के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe PF ka UAN mein @ hai par portal pe kuch aur hai|रसीद पर UAN में @ है पर portal पर कुछ और है
+UAN|I quoted @ when they asked for the EPFO UAN during verification|सत्यापन में यूएएन पूछने पर मैंने @ बताया|Verification mein PF ka UAN poocha toh maine @ bataya|जाँच के दौरान UAN पूछने पर मैंने @ बताया
+UAN|No records were found for EPFO UAN @|यूएएन @ से जुड़ा कोई रिकॉर्ड नहीं मिला|PF ka UAN @ se koi record nahi mila|UAN @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+UAN|I kept UAN @ after switching jobs|नौकरी बदलने पर भी मेरा यूएएन @ ही रहा|Job badli par UAN @ wahi raha|नौकरी बदलने पर भी UAN @ वही रहा
+UAN|The spelling on the certificate is wrong even though the EPFO UAN matches @|प्रमाणपत्र पर नाम गलत है लेकिन यूएएन सही है — @|Certificate pe naam galat hai par PF ka UAN sahi hai — @|प्रमाणपत्र पर नाम गलत है पर UAN सही है — @
+UAN|I copied @ from the EPFO UAN field|मैंने यूएएन वाले खाने से @ कॉपी किया|Maine @ copy kiya tha PF ka UAN se|मैंने UAN वाले खाने से @ copy किया
+UAN|The scanner reads the EPFO UAN as @|स्कैन करने पर यूएएन की जगह @ मिलता है|Scan kiya toh PF ka UAN mein @ aaya|Scan करने पर UAN में @ आया
+UAN|Please hide the EPFO UAN @ before sharing this screenshot|तस्वीर भेजने से पहले यूएएन वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle PF ka UAN wala part @ blur karna|तस्वीर भेजने से पहले UAN वाला हिस्सा @ blur करें
+UAN|The chat transcript still contains @ next to the EPFO UAN label|बातचीत की प्रति में अब भी यूएएन के आगे @ मौजूद है|Chat history mein abhi bhi PF ke UAN ke aage @ pada hai|बातचीत की copy में अभी भी UAN के आगे @ है
+UAN|Is @ the right EPFO UAN?|क्या यूएएन के लिए @ सही है?|PF ka UAN ki jagah @ sahi hai kya?|क्या UAN के लिए @ सही है?
+UAN|Remove the line containing EPFO UAN = @ from the draft|मसौदे से यूएएन = @ वाली पंक्ति हटा दें|Draft mein se PF ka UAN = @ wali line hata do|मसौदे से UAN = @ वाली line हटाएँ
+PRAN|My NPS pension number is @|मेरी स्थायी सेवानिवृत्ति खाता संख्या @ है|Pension ka PRAN @ hai|पेंशन खाते का PRAN @ है
+PRAN|My pension contribution went to PRAN @|पेंशन अंशदान प्रान @ में जमा हुआ|Pension ka paisa PRAN @ mein gaya|पेंशन की रकम PRAN @ में गई
+PRAN|I need an NPS statement for PRAN @|पेंशन खाते के प्रान @ का विवरण चाहिए|PRAN @ ka NPS statement chahiye|PRAN @ का पेंशन विवरण चाहिए
+PRAN|Can I change the nominee on pension account @?|क्या पेंशन खाता @ में नामित व्यक्ति बदल सकता हूँ?|PRAN @ ka nominee badal sakte hain kya?|पेंशन खाते PRAN @ में नामित व्यक्ति बदलना है
+PRAN|The pension account number in my application should be corrected to @|आवेदन में स्थायी सेवानिवृत्ति खाता संख्या की जगह @ दर्ज करें|Application mein pension ka PRAN ko @ kar do|आवेदन में PRAN बदलकर @ करें
+PRAN|Look up the file using @ as the pension account number|स्थायी सेवानिवृत्ति खाता संख्या के आधार पर @ की फ़ाइल खोजें|pension ka PRAN se search karo, value @ hai|PRAN की मदद से @ का record खोजें
+PRAN|My original document shows @ under pension account number|मूल दस्तावेज़ में स्थायी सेवानिवृत्ति खाता संख्या के सामने @ है|Original document pe pension ka PRAN ki jagah @ hai|मूल दस्तावेज़ में PRAN के आगे @ है
+PRAN|The clerk found an earlier entry for this pension account number — @|कर्मचारी के मुताबिक स्थायी सेवानिवृत्ति खाता संख्या के रूप में @ पहले से दर्ज है|Counter pe bola pension ka PRAN mein @ pehle se registered hai|कर्मचारी ने कहा कि PRAN में @ पहले से दर्ज है
+PRAN|Do I need proof that my pension account number is @?|क्या स्थायी सेवानिवृत्ति खाता संख्या के लिए @ का प्रमाण देना होगा?|pension ka PRAN ke liye @ ka proof bhi dena padega kya?|क्या PRAN के लिए @ का प्रमाण देना पड़ेगा?
+PRAN|My receipt lists @ as the pension account number but the portal shows something else|रसीद पर स्थायी सेवानिवृत्ति खाता संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe pension ka PRAN mein @ hai par portal pe kuch aur hai|रसीद पर PRAN में @ है पर portal पर कुछ और है
+PRAN|I quoted @ when they asked for the pension account number during verification|सत्यापन में स्थायी सेवानिवृत्ति खाता संख्या पूछने पर मैंने @ बताया|Verification mein pension ka PRAN poocha toh maine @ bataya|जाँच के दौरान PRAN पूछने पर मैंने @ बताया
+PRAN|No records were found for pension account number @|स्थायी सेवानिवृत्ति खाता संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|pension ka PRAN @ se koi record nahi mila|PRAN @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+PRAN|My monthly pension deduction is missing from PRAN @|प्रान @ में इस महीने की पेंशन कटौती नहीं दिखी|PRAN @ mein pension ki monthly entry nahi hai|PRAN @ में पेंशन की कटौती नहीं दिखी
+PRAN|The spelling on the certificate is wrong even though the pension account number matches @|प्रमाणपत्र पर नाम गलत है लेकिन स्थायी सेवानिवृत्ति खाता संख्या सही है — @|Certificate pe naam galat hai par pension ka PRAN sahi hai — @|प्रमाणपत्र पर नाम गलत है पर PRAN सही है — @
+PRAN|Check whether the pension account number matches @ exactly|जाँचें कि स्थायी सेवानिवृत्ति खाता संख्या वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna pension ka PRAN ke saamne exactly @ hai kya|देखें कि PRAN वाले खाने में ठीक @ लिखा है या नहीं
+PRAN|For the pension account number I used @ instead of leaving it empty|स्थायी सेवानिवृत्ति खाता संख्या का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|pension ka PRAN khaali chhodne ki jagah maine @ bhar diya|PRAN खाली छोड़ने की जगह मैंने @ भर दिया
+PRAN|@ appears twice under pension account number|‘स्थायी सेवानिवृत्ति खाता संख्या’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai pension ka PRAN ke neeche|PRAN के नीचे @ दो बार दिखता है
+PRAN|I only noticed the pension account number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र स्थायी सेवानिवृत्ति खाता संख्या पर पड़ी — @|Print nikalne ke baad pension ka PRAN dikha — @|पन्ना print करने पर PRAN दिखा — @
+PRAN|I typed @ in the pension account number box by mistake|गलती से स्थायी सेवानिवृत्ति खाता संख्या वाले खाने में @ लिख दिया|Galti se @ daal diya pension ka PRAN wale box mein|गलती से PRAN वाले box में @ डाल दिया
+PRAN|I can read @ but the heading above it says pension account number|ऊपर स्थायी सेवानिवृत्ति खाता संख्या लिखा है और नीचे @ पढ़ा जा रहा है|Upar pension ka PRAN likha hai aur neeche @|ऊपर PRAN लिखा है और नीचे @ है
+RATION_CARD|My ration card number is @|मेरा राशन कार्ड क्रमांक @ है|Ration card ka no @ hai|मेरे राशन कार्ड का number @ है
+RATION_CARD|Add my child to ration card @|राशन कार्ड @ में मेरे बच्चे का नाम जोड़ें|Ration card @ mein bachche ka naam jod do|Ration card @ में बच्चे का नाम जोड़ें
+RATION_CARD|The dealer couldn't find ration card @|विक्रेता को राशन कार्ड @ नहीं मिला|Dealer ko ration card @ nahi mila|दुकानदार को ration card @ नहीं मिला
+RATION_CARD|How much grain is allocated to household ration card @?|राशन कार्ड @ पर कितना अनाज मिलता है?|Ration card @ pe kitna anaaj milega?|Ration card @ पर कितना अनाज मिलेगा?
+RATION_CARD|The ration card number in my application should be corrected to @|आवेदन में राशन कार्ड नंबर की जगह @ दर्ज करें|Application mein ration card no. ko @ kar do|आवेदन में ration card number बदलकर @ करें
+RATION_CARD|Look up the file using @ as the ration card number|राशन कार्ड नंबर के आधार पर @ की फ़ाइल खोजें|ration card no. se search karo, value @ hai|ration card number की मदद से @ का record खोजें
+RATION_CARD|My original document shows @ under ration card number|मूल दस्तावेज़ में राशन कार्ड नंबर के सामने @ है|Original document pe ration card no. ki jagah @ hai|मूल दस्तावेज़ में ration card number के आगे @ है
+RATION_CARD|The clerk found an earlier entry for this ration card number — @|कर्मचारी के मुताबिक राशन कार्ड नंबर के रूप में @ पहले से दर्ज है|Counter pe bola ration card no. mein @ pehle se registered hai|कर्मचारी ने कहा कि ration card number में @ पहले से दर्ज है
+RATION_CARD|Do I need proof that my ration card number is @?|क्या राशन कार्ड नंबर के लिए @ का प्रमाण देना होगा?|ration card no. ke liye @ ka proof bhi dena padega kya?|क्या ration card number के लिए @ का प्रमाण देना पड़ेगा?
+RATION_CARD|My receipt lists @ as the ration card number but the portal shows something else|रसीद पर राशन कार्ड नंबर के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe ration card no. mein @ hai par portal pe kuch aur hai|रसीद पर ration card number में @ है पर portal पर कुछ और है
+RATION_CARD|I quoted @ when they asked for the ration card number during verification|सत्यापन में राशन कार्ड नंबर पूछने पर मैंने @ बताया|Verification mein ration card no. poocha toh maine @ bataya|जाँच के दौरान ration card number पूछने पर मैंने @ बताया
+RATION_CARD|No records were found for ration card number @|राशन कार्ड नंबर @ से जुड़ा कोई रिकॉर्ड नहीं मिला|ration card no. @ se koi record nahi mila|ration card number @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+RATION_CARD|We collected wheat using ration card @|राशन कार्ड @ दिखाकर हमने गेहूँ लिया|Ration card @ dikha ke gehun liya|हमने ration card @ पर गेहूँ लिया
+RATION_CARD|The spelling on the certificate is wrong even though the ration card number matches @|प्रमाणपत्र पर नाम गलत है लेकिन राशन कार्ड नंबर सही है — @|Certificate pe naam galat hai par ration card no. sahi hai — @|प्रमाणपत्र पर नाम गलत है पर ration card number सही है — @
+RATION_CARD|The form is blank until I paste @ as the ration card number|जब तक राशन कार्ड नंबर में @ नहीं डालता तब तक फ़ॉर्म खाली रहता है|ration card no. mein @ paste karte hi form bhar gaya|ration card number में @ डालते ही बाकी form भर गया
+RATION_CARD|I found a note that just says ration card number — @|एक पर्ची मिली जिस पर बस राशन कार्ड नंबर — @ लिखा है|Ek parchi mili, sirf ration card no. — @ likha tha|एक पर्ची मिली जिस पर ration card number — @ लिखा है
+RATION_CARD|I copied @ from the ration card number field|मैंने राशन कार्ड नंबर वाले खाने से @ कॉपी किया|Maine @ copy kiya tha ration card no. se|मैंने ration card number वाले खाने से @ copy किया
+RATION_CARD|The scanner reads the ration card number as @|स्कैन करने पर राशन कार्ड नंबर की जगह @ मिलता है|Scan kiya toh ration card no. mein @ aaya|Scan करने पर ration card number में @ आया
+RATION_CARD|Please hide the ration card number @ before sharing this screenshot|तस्वीर भेजने से पहले राशन कार्ड नंबर वाला हिस्सा @ छिपा दें|Screenshot bhejne se pehle ration card no. wala part @ blur karna|तस्वीर भेजने से पहले ration card number वाला हिस्सा @ blur करें
+RATION_CARD|The chat transcript still contains @ next to the ration card number label|बातचीत की प्रति में अब भी राशन कार्ड नंबर के आगे @ मौजूद है|Chat history mein abhi bhi ration card no. ke aage @ pada hai|बातचीत की copy में अभी भी ration card number के आगे @ है
+TAN|The employer's tax deduction number is @|नियोक्ता की कर कटौती खाता संख्या @ है|Company ka TAN @ hai|नियोक्ता का TAN @ है
+TAN|The tax deductor quoted TAN @ on my certificate|कर काटने वाले ने प्रमाणपत्र पर टैन @ लिखा|TDS certificate pe deductor ka TAN @ tha|प्रमाणपत्र पर नियोक्ता का TAN @ है
+TAN|Was the TDS return filed with TAN @?|क्या कर कटौती विवरणी टैन @ से भरी गई?|TDS return TAN @ se bhara tha kya?|क्या कर कटौती की विवरणी TAN @ से भरी गई?
+TAN|The payroll office confirmed @ as the company's TAN|वेतन विभाग ने कंपनी के टैन @ की पुष्टि की|Payroll ne company ka TAN @ confirm kiya|वेतन विभाग ने कंपनी का TAN @ बताया
+TAN|The tax deduction account number in my application should be corrected to @|आवेदन में कर कटौती खाता संख्या की जगह @ दर्ज करें|Application mein TAN number ko @ kar do|आवेदन में TAN बदलकर @ करें
+TAN|Look up the file using @ as the tax deduction account number|कर कटौती खाता संख्या के आधार पर @ की फ़ाइल खोजें|TAN number se search karo, value @ hai|TAN की मदद से @ का record खोजें
+TAN|My original document shows @ under tax deduction account number|मूल दस्तावेज़ में कर कटौती खाता संख्या के सामने @ है|Original document pe TAN number ki jagah @ hai|मूल दस्तावेज़ में TAN के आगे @ है
+TAN|The clerk found an earlier entry for this tax deduction account number — @|कर्मचारी के मुताबिक कर कटौती खाता संख्या के रूप में @ पहले से दर्ज है|Counter pe bola TAN number mein @ pehle se registered hai|कर्मचारी ने कहा कि TAN में @ पहले से दर्ज है
+TAN|Do I need proof that my tax deduction account number is @?|क्या कर कटौती खाता संख्या के लिए @ का प्रमाण देना होगा?|TAN number ke liye @ ka proof bhi dena padega kya?|क्या TAN के लिए @ का प्रमाण देना पड़ेगा?
+TAN|My receipt lists @ as the tax deduction account number but the portal shows something else|रसीद पर कर कटौती खाता संख्या के आगे @ है पर पोर्टल पर कुछ और है|Receipt pe TAN number mein @ hai par portal pe kuch aur hai|रसीद पर TAN में @ है पर portal पर कुछ और है
+TAN|I quoted @ when they asked for the tax deduction account number during verification|सत्यापन में कर कटौती खाता संख्या पूछने पर मैंने @ बताया|Verification mein TAN number poocha toh maine @ bataya|जाँच के दौरान TAN पूछने पर मैंने @ बताया
+TAN|No records were found for tax deduction account number @|कर कटौती खाता संख्या @ से जुड़ा कोई रिकॉर्ड नहीं मिला|TAN number @ se koi record nahi mila|TAN @ से जुड़ा कोई रिकॉर्ड नहीं मिला
+TAN|I see the same TAN @ on two salary certificates|दो वेतन प्रमाणपत्रों पर एक ही टैन @ है|Dono salary certificates pe TAN @ hai|दो वेतन प्रमाणपत्रों पर एक ही TAN @ है
+TAN|The spelling on the certificate is wrong even though the tax deduction account number matches @|प्रमाणपत्र पर नाम गलत है लेकिन कर कटौती खाता संख्या सही है — @|Certificate pe naam galat hai par TAN number sahi hai — @|प्रमाणपत्र पर नाम गलत है पर TAN सही है — @
+TAN|Remove the line containing tax deduction account number = @ from the draft|मसौदे से कर कटौती खाता संख्या = @ वाली पंक्ति हटा दें|Draft mein se TAN number = @ wali line hata do|मसौदे से TAN = @ वाली line हटाएँ
+TAN|The tax deduction account number disappeared when I hit save, even though I entered @|कर कटौती खाता संख्या में @ लिखा था पर सहेजते ही मिट गया|TAN number mein @ tha par save karte hi gayab ho gaya|TAN में @ था पर save करते ही मिट गया
+TAN|Check whether the tax deduction account number matches @ exactly|जाँचें कि कर कटौती खाता संख्या वाले खाने में ठीक @ लिखा है या नहीं|Zara dekhna TAN number ke saamne exactly @ hai kya|देखें कि TAN वाले खाने में ठीक @ लिखा है या नहीं
+TAN|For the tax deduction account number I used @ instead of leaving it empty|कर कटौती खाता संख्या का खाना खाली छोड़ने के बजाय मैंने @ भर दिया|TAN number khaali chhodne ki jagah maine @ bhar diya|TAN खाली छोड़ने की जगह मैंने @ भर दिया
+TAN|@ appears twice under tax deduction account number|‘कर कटौती खाता संख्या’ के नीचे @ दो बार दिखता है|@ do baar dikh raha hai TAN number ke neeche|TAN के नीचे @ दो बार दिखता है
+TAN|I only noticed the tax deduction account number after printing the page — @|पन्ना छापने के बाद ही मेरी नज़र कर कटौती खाता संख्या पर पड़ी — @|Print nikalne ke baad TAN number dikha — @|पन्ना print करने पर TAN दिखा — @

@@ -1,0 +1,21 @@
+labels|en|hi|hinglish|mixed
+PERSON DOB|Birthday reminder for @, born on @|@ के जन्मदिन की याद दिलाना, जन्मतिथि @ है|@ ka birthday yaad dilana, DOB @ hai|@ के लिए birthday reminder लगाएँ, जन्मतिथि @ है
+EMAIL PHONE|If @ bounces, ring @ instead|@ पर ईमेल न पहुँचे तो @ पर फ़ोन करें|@ pe mail na mile toh @ pe call karna|@ पर mail न पहुँचे तो @ पर फ़ोन करें
+ADDRESS POSTAL_CODE|Where is the nearest pickup point to @, postcode @?|@ के पास सामान कहाँ मिलेगा, डाक कोड @ है|@ ke paas pickup point kahan hai, PIN code @ hai|@ के पास pickup point कहाँ है, डाक कोड @ है
+USERNAME PASSWORD|Neither my login @ nor the password @ survived the migration|बदलाव के बाद उपयोगकर्ता नाम @ और पासवर्ड @ दोनों बेकार हो गए|Migration ke baad login @ aur password @ dono fail ho gaye|बदलाव के बाद login @ और पासवर्ड @ दोनों विफल रहे
+PAYMENT_CARD CARD_EXPIRY|Card on file @ is due for renewal in @|दर्ज कार्ड @ की अवधि @ में समाप्त होगी|Saved card @ ka renewal @ mein hai|दर्ज card @ का renewal @ में है
+BANK_ACCOUNT IFSC|Payroll destination changed to account @ at branch IFSC @|वेतन अब खाते @ में आएगा, शाखा का आईएफएससी @ है|Salary ab account @ mein aayegi, IFSC @ hai|वेतन अब account @ में आएगा, शाखा का IFSC @ है
+IBAN SWIFT_BIC|The remittance advice pairs IBAN @ with BIC @|भुगतान सूचना में आईबैन @ के साथ बीआईसी @ दर्ज है|Remittance slip mein IBAN @ ke saath BIC @ hai|भुगतान सूचना में IBAN @ और BIC @ दर्ज हैं
+CVV PIN|Did I confuse card verification digits @ with ATM PIN @?|क्या मैंने सुरक्षा अंक @ को एटीएम पिन @ समझ लिया?|CVV @ aur ATM PIN @ mix ho gaye kya?|क्या मैंने CVV @ और एटीएम पिन @ उलट दिए?
+API_KEY PRIVATE_KEY|Two fields leaked in the build output, API key @ and private key @|निर्माण विवरण से एपीआई कुंजी @ और निजी कुंजी @ उजागर हुईं|Build mein API key @ aur private key @ leak ho gayi|Build में API कुंजी @ और निजी कुंजी @ दिखीं
+ACCESS_TOKEN JWT|The gateway retired access token @ after receiving JWT @|जेडब्ल्यूटी मिलने पर सेवा ने एक्सेस टोकन @ हटाया, जेडब्ल्यूटी @ था|Gateway ne access token @ hataya jab JWT @ aaya|सेवा ने access token @ हटाया जब JWT @ मिला
+IP_ADDRESS MAC_ADDRESS|The lease for @ belongs to network adapter @|आईपी @ का आवंटन मैक पते @ को हुआ|IP @ wali lease MAC @ ke naam hai|IP @ का आवंटन MAC @ को हुआ
+OTP UPI_ID|One-time code @ arrived for a transfer to UPI ID @|एकबारगी कोड @ यूपीआई पते @ पर भुगतान के लिए आया|OTP @ aaya UPI ID @ ko paise bhejne ke liye|OTP @ यूपीआई पते @ पर भुगतान के लिए आया
+PASSPORT NATIONAL_ID|Border control compared passport @ with national ID @|सीमा पर पासपोर्ट @ और राष्ट्रीय पहचान संख्या @ का मिलान हुआ|Border par passport @ aur national ID @ milaye gaye|सीमा पर passport @ और राष्ट्रीय पहचान संख्या @ जाँची गई
+DRIVING_LICENSE VEHICLE_REG|The accident report lists driver licence @ against car @|दुर्घटना रिपोर्ट में चालक लाइसेंस @ और गाड़ी नंबर @ दर्ज हैं|Accident report mein licence @ aur gaadi @ likhi hai|दुर्घटना की report में licence @ और गाड़ी नंबर @ हैं
+MEDICAL_RECORD_ID ABHA|Merge patient file @ into the health history under ABHA @|मरीज की फ़ाइल @ को आभा खाते @ की जानकारी से जोड़ें|Patient file @ ko ABHA @ ke history se jodo|मरीज की file @ को ABHA @ से जोड़ें
+EMPLOYEE_ID STUDENT_ID|On graduation I received staff ID @ in place of student ID @|पढ़ाई पूरी होने पर कर्मचारी क्रमांक @ मिला, पहले छात्र क्रमांक @ था|Job lagi toh staff ID @ mili, pehle student ID @ thi|नौकरी पर staff ID @ मिली, पहले छात्र क्रमांक @ था
+AADHAAR PAN|Linking request for Aadhaar @ and PAN @ is pending|आधार @ और पैन @ जोड़ने का अनुरोध लंबित है|Aadhaar @ aur PAN @ ka linking abhi baaki hai|आधार @ और PAN @ जोड़ने का अनुरोध बाकी है
+VOTER_ID RATION_CARD|The household survey recorded voter ID @ alongside ration card @|सर्वेक्षण में मतदाता क्रमांक @ और राशन कार्ड @ दर्ज हुए|Survey mein voter ID @ aur ration card @ likhe gaye|सर्वेक्षण में voter ID @ और राशन कार्ड @ दर्ज हुए
+GSTIN TAN|Vendor onboarding requires GSTIN @ and deductor TAN @|विक्रेता पंजीकरण के लिए जीएसटी संख्या @ और टैन @ चाहिए|Vendor ke liye GSTIN @ aur TAN @ chahiye|विक्रेता के लिए GSTIN @ और TAN @ चाहिए
+UAN PRAN|Help me distinguish my PF UAN @ from pension PRAN @|भविष्य निधि यूएएन @ और पेंशन प्रान @ में क्या अंतर है?|PF ka UAN @ aur pension ka PRAN @ alag kaise hain?|भविष्य निधि UAN @ और पेंशन PRAN @ में अंतर बताओ

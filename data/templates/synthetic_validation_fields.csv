@@ -1,0 +1,41 @@
+label|en|hi|hinglish
+PERSON|Legal name|कानूनी नाम|Asli naam
+EMAIL|Reply mailbox|उत्तर का ईमेल|Jawab ka email
+PHONE|Callback number|संपर्क नंबर|Call karne ka number
+ADDRESS|Return address|वापसी का पता|Wapasi ka address
+DOB|Birth date|जन्म की तारीख|Janam ki tareekh
+POSTAL_CODE|Postal PIN|डाक सूचकांक|Ilake ka pin code
+USERNAME|Screen name|प्रयोक्ता नाम|Login ka naam
+PAYMENT_CARD|Payment card number|भुगतान कार्ड संख्या|Bhugtan ka card number
+BANK_ACCOUNT|Account no.|खाता क्रमांक|Khata number
+IBAN|IBAN|आईबैन|IBAN
+SWIFT_BIC|Bank BIC|बैंक का स्विफ्ट कोड|Bank ka BIC
+CVV|CVC|कार्ड सुरक्षा अंक|Card ke security digits
+PIN|ATM PIN|एटीएम पिन|ATM ka PIN
+CARD_EXPIRY|Card valid until|कार्ड की अंतिम वैधता|Card ki expiry
+PASSWORD|Sign-in password|प्रवेश पासवर्ड|Login ka password
+API_KEY|API credential|एपीआई कुंजी|API ki chaabi
+ACCESS_TOKEN|Bearer token|प्रवेश टोकन|Access ka token
+JWT|JSON web token|जेसन वेब टोकन|Session ka JWT
+PRIVATE_KEY|Private signing key|हस्ताक्षर की निजी कुंजी|Signing ki private key
+IP_ADDRESS|Host IP|होस्ट का आईपी|Server ka IP
+MAC_ADDRESS|Adapter MAC|एडैप्टर का मैक पता|Device ka MAC
+OTP|Verification OTP|एकबारगी कूट|Tasdeek ka OTP
+PASSPORT|Passport no.|पासपोर्ट क्रमांक|Passport ka number
+DRIVING_LICENSE|Driver licence ID|चालक लाइसेंस संख्या|Driving licence ka number
+NATIONAL_ID|National identity no.|राष्ट्रीय पहचान क्रमांक|Rashtriya ID
+MEDICAL_RECORD_ID|Hospital MRN|रोगी फ़ाइल संख्या|Mareez ka record number
+EMPLOYEE_ID|Staff code|कार्मिक कोड|Karmchari ID
+STUDENT_ID|Matriculation no.|विद्यार्थी क्रमांक|Vidyarthi ID
+VEHICLE_REG|Licence plate|गाड़ी का नंबर|Gaadi ka number
+AADHAAR|UIDAI Aadhaar|आधार क्रमांक|Aadhaar ki sankhya
+PAN|Taxpayer PAN|करदाता का पैन|Taxpayer ka PAN
+VOTER_ID|EPIC|निर्वाचक पहचान संख्या|Voter ka EPIC
+UPI_ID|Virtual payment address|यूपीआई भुगतान पता|UPI ka pata
+IFSC|Branch IFSC|शाखा आईएफएससी|Branch ka IFSC
+GSTIN|GST ID|जीएसटी क्रमांक|Vyapari ka GSTIN
+ABHA|Health account ABHA|आभा खाता क्रमांक|Swasthya khate ka ABHA
+UAN|Provident fund UAN|कर्मचारी भविष्य निधि यूएएन|PF wala UAN
+PRAN|NPS PRAN|पेंशन खाता प्रान|Pension ka PRAN
+RATION_CARD|Ration card ID|राशन कार्ड संख्या|Ration ka card number
+TAN|Deductor TAN|कटौतीकर्ता का टैन|Company ka TAN

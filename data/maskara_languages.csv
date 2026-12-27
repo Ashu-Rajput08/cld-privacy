@@ -1,0 +1,260 @@
+pattern,language,basis,rows
+,zxx,codes or values only,128
+aadhaar,zxx,codes or values only,33
+aadhaar aadhaar no,zxx,codes or values only,6
+aadhaar aadhaar no pan dob,zxx,codes or values only,10
+aadhaar aadhaar no pan dob dob,zxx,codes or values only,1
+aadhaar no,zxx,codes or values only,46
+aadhaar no aadhaar no,zxx,codes or values only,2
+aadhaar no mera aadhaar hai,hinglish,Roman Hindi or Hindi-English phrase,8
+aadhaar no uid,zxx,codes or values only,17
+aadhaar pan dob,zxx,codes or values only,41
+aadhaar pan dob dob,zxx,codes or values only,5
+aadhaar uid,zxx,codes or values only,17
+aadhaar uid pan dob,zxx,codes or values only,24
+aadhaar uid pan dob dob,zxx,codes or values only,7
+account holder aadhaar linked aadhaar no upi refund,en,English phrase,24
+account holder aadhaar linked uid upi refund,en,English phrase,50
+account holder aadhaar linked upi refund,en,English phrase,90
+address,en,English field wording,51
+address pin,en,English field wording,9
+agra,zxx,location only,4
+ahmedabad,zxx,location only,3
+aligarh,zxx,location only,6
+allahabad,zxx,location only,5
+amritsar,zxx,location only,1
+api key,zxx,configuration or log,152
+applicant dob address phone,en,English field wording,150
+applicant dob address pin phone,en,English field wording,13
+applicant dob dob address phone,en,English field wording,24
+applicant dob dob address pin phone,en,English field wording,6
+aurangabad,zxx,location only,7
+authorization bearer,zxx,configuration or log,81
+bangalore,zxx,location only,8
+bareilly,zxx,location only,4
+bhai ka number chahiye phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,20
+bhai mera naam hai phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,15
+bhopal,zxx,location only,3
+bhubaneswar,zxx,location only,5
+birth date,en,English field wording,75
+birth date dob,en,English field wording,12
+born on,en,English phrase,76
+born on dob,en,English phrase,14
+call,en,English phrase,31
+call kar ko phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,11
+can be reached at or upi,en,English phrase,38
+car number,en,English field wording,30
+car number ind,en,English field wording,10
+card,en,English field wording,62
+cardholder card aadhaar aadhaar no upi,en,English field wording,11
+cardholder card aadhaar uid upi,en,English field wording,30
+cardholder card aadhaar upi,en,English field wording,61
+chandigarh,zxx,location only,2
+chennai,zxx,location only,3
+client ip,en,English field wording,88
+coimbatore,zxx,location only,4
+contact name email phone,en,English field wording,355
+contact number,en,English field wording,42
+contact phone email upi,en,English field wording,93
+credit card,en,English field wording,64
+customer here reach me at or,en,English phrase,191
+date of birth,en,English field wording,67
+date of birth dob,en,English field wording,14
+db user db pass api key allowed hosts,zxx,configuration or log,85
+dear your aadhaar number is aadhaar no address,en,English phrase,47
+dear your aadhaar number is aadhaar no address pin,en,English phrase,3
+dear your aadhaar number is address,en,English phrase,139
+dear your aadhaar number is address pin,en,English phrase,17
+dear your aadhaar number is uid address,en,English phrase,90
+dear your aadhaar number is uid address pin,en,English phrase,18
+debit card,en,English field wording,54
+dehradun,zxx,location only,6
+delhi,zxx,location only,12
+dhanbad,zxx,location only,4
+dl dl,zxx,codes or values only,9
+dl dl no,zxx,codes or values only,20
+dl no,zxx,codes or values only,43
+dl no dl,zxx,codes or values only,1
+dl no dl no,zxx,codes or values only,14
+dob,zxx,codes or values only,109
+dob dob,zxx,codes or values only,17
+dob pin,zxx,codes or values only,3
+driving licence,en,English field wording,33
+driving licence dl,en,English field wording,3
+driving licence dl no,en,English field wording,10
+email,en,English field wording,59
+email id,en,English field wording,45
+faridabad,zxx,location only,4
+from phone address pin subject update request,en,English field wording,26
+from phone address subject update request,en,English field wording,141
+gaadi ka number hai,hinglish,Roman Hindi or Hindi-English phrase,24
+ghaziabad,zxx,location only,4
+gurgaon,zxx,location only,7
+guwahati,zxx,location only,2
+gwalior,zxx,location only,8
+howrah,zxx,location only,6
+hubli,zxx,location only,7
+hyderabad,zxx,location only,3
+i am,en,English phrase,70
+income tax pan,en,English field wording,79
+ind gaadi ka number hai,hinglish,Roman Hindi or Hindi-English phrase,9
+indore,zxx,location only,4
+ip address,en,English field wording,93
+jabalpur,zxx,location only,4
+jaipur,zxx,location only,9
+jodhpur,zxx,location only,11
+ka phone hai email upi,hinglish,Roman Hindi or Hindi-English phrase,96
+ka phone hai upi bhej,hinglish,Roman Hindi or Hindi-English phrase,84
+kalyan,zxx,location only,7
+kanpur,zxx,location only,8
+key,zxx,configuration or log,71
+ko message karo phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,16
+kochi,zxx,location only,8
+kolkata,zxx,location only,5
+kota,zxx,location only,5
+license,en,English field wording,38
+license dl,en,English field wording,3
+license dl no,en,English field wording,19
+login,zxx,configuration or log,188
+login as,en,English field wording,86
+login password,en,English field wording,85
+lucknow,zxx,location only,2
+ludhiana,zxx,location only,5
+madurai,zxx,location only,5
+mail me at,en,English phrase,47
+main bol raha hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,17
+meerut,zxx,location only,2
+mera aadhaar hai,hinglish,Roman Hindi or Hindi-English phrase,35
+mera address hai,hinglish,Roman Hindi or Hindi-English phrase,59
+mera address pin hai,hinglish,Roman Hindi or Hindi-English phrase,9
+mera naam hai,hinglish,Roman Hindi or Hindi-English phrase,80
+mera naam hai aur main allahabad se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main dehradun se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main dhanbad se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main kochi se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main mysore se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,2
+mera naam hai aur main nagpur se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main patna se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main tiruppur se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai aur main varanasi se hoon phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,1
+mera naam hai phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,15
+mobile,en,English field wording,37
+mujhe ke naam se jaante hain phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,21
+mumbai,zxx,location only,7
+my aadhaar number is,en,English phrase,22
+my aadhaar number is aadhaar no,en,English phrase,3
+my aadhaar number is uid,en,English phrase,14
+my passport number is,en,English phrase,64
+mysore,zxx,location only,4
+naam bataya ne phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,15
+naam hai ji phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,13
+nagpur,zxx,location only,4
+name,en,English field wording,65
+name aadhaar,en,English field wording,174
+name aadhaar aadhaar no,en,English field wording,36
+name aadhaar aadhaar no pan dob,en,English field wording,10
+name aadhaar aadhaar no pan dob dob,en,English field wording,2
+name aadhaar pan dob,en,English field wording,44
+name aadhaar pan dob dob,en,English field wording,9
+name aadhaar uid,en,English field wording,118
+name aadhaar uid pan dob,en,English field wording,25
+name aadhaar uid pan dob dob,en,English field wording,3
+name address mobile email,en,English field wording,136
+name address pin mobile email,en,English field wording,24
+name dob address mobile,en,English field wording,141
+name dob address pin mobile,en,English field wording,24
+name dob dob address mobile,en,English field wording,26
+name dob dob address pin mobile,en,English field wording,4
+name pan dob,en,English field wording,141
+name pan dob dob,en,English field wording,23
+nashik,zxx,location only,6
+navi mumbai,zxx,location only,4
+ne card se ko payment kiya,hinglish,Roman Hindi or Hindi-English phrase,88
+noida,zxx,location only,7
+objective seeking software role,en,English phrase,155
+pan,zxx,codes or values only,78
+pan card number,en,English field wording,64
+pan hai,hinglish,Roman Hindi or Hindi-English phrase,69
+panaji,zxx,location only,3
+par call karo,hinglish,Roman Hindi or Hindi-English phrase,46
+pass,zxx,configuration or log,72
+passport,en,English field wording,66
+passport no,en,English field wording,48
+password,en,English field wording,81
+patient aadhaar aadhaar no pan born,en,English phrase,12
+patient aadhaar aadhaar no pan born dob,en,English phrase,2
+patient aadhaar pan born,en,English phrase,15
+patient aadhaar uid pan born,en,English phrase,12
+patient aadhaar uid pan born dob,en,English phrase,2
+patna,zxx,location only,7
+pay via,en,English phrase,75
+payment bhej ko par,hinglish,Roman Hindi or Hindi-English phrase,111
+permanent account number,en,English field wording,85
+permanent account number dob,en,English field wording,138
+permanent account number dob dob,en,English field wording,22
+phone,en,English field wording,52
+pimpri,zxx,location only,5
+pin,zxx,codes or values only,36
+pin objective seeking software role,en,English phrase,23
+pp no,zxx,codes or values only,55
+pune,zxx,location only,6
+pwd,zxx,codes or values only,56
+raipur,zxx,location only,11
+raised ticket phone email addr,en,English phrase,107
+raised ticket phone email addr pin,en,English phrase,19
+rajkot,zxx,location only,6
+ranchi,zxx,location only,6
+rc number,en,English field wording,37
+rc number ind,en,English field wording,20
+rc number ind dl,en,English field wording,1
+reach me at,en,English phrase,53
+reach on or payments,en,English phrase,89
+registration,en,English field wording,34
+registration ind,en,English field wording,11
+residence,en,English field wording,64
+residence pin,en,English field wording,5
+residing at,en,English phrase,62
+residing at pin,en,English phrase,12
+se baat karo phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,15
+se payment karo,hinglish,Roman Hindi or Hindi-English phrase,83
+send money to,en,English phrase,74
+shimla,zxx,location only,7
+signed by,en,English phrase,68
+social security,en,English field wording,92
+social security number,en,English field wording,92
+solapur,zxx,location only,6
+source ip,en,English field wording,73
+srinagar,zxx,location only,3
+ssn,zxx,codes or values only,76
+surat,zxx,location only,4
+thane,zxx,location only,4
+thiruvananthapuram,zxx,location only,4
+ticket customer phone email address,en,English field wording,100
+ticket customer phone email address pin,en,English field wording,18
+tiruchirappalli,zxx,location only,6
+tiruppur,zxx,location only,6
+token,zxx,configuration or log,75
+uid,zxx,codes or values only,171
+uid aadhaar no,zxx,codes or values only,5
+uid mera aadhaar hai,hinglish,Roman Hindi or Hindi-English phrase,16
+uid uid,zxx,codes or values only,15
+uidai,zxx,codes or values only,27
+uidai aadhaar no,zxx,codes or values only,9
+uidai uid,zxx,codes or values only,20
+upi id,zxx,codes or values only,81
+use card,en,English phrase,79
+user,en,English field wording,80
+user auth action login,zxx,configuration or log,126
+user query hello i am my phone is and email is please update my profile,en,English phrase,174
+user reported issue contact address,en,English phrase,57
+user reported issue contact address pin,en,English phrase,6
+username,en,English field wording,90
+vadodara,zxx,location only,9
+varanasi,zxx,location only,6
+vasai,zxx,location only,6
+vehicle,en,English field wording,34
+vehicle ind,en,English field wording,14
+vijayawada,zxx,location only,6
+visakhapatnam,zxx,location only,10
+vpa,zxx,codes or values only,66
+yeh ka message hai phone hai aur upi,hinglish,Roman Hindi or Hindi-English phrase,23

@@ -1,0 +1,41 @@
+cld,maskara,nemotron,gretel,openpii,review
+PERSON,PERSON_NAME,first_name|last_name,name|first_name|last_name,GIVENNAME|SURNAME,Join adjacent parts only within one name
+EMAIL,EMAIL,email,email,EMAIL,Exclude surrounding punctuation
+PHONE,PHONE,phone_number,phone_number,TELEPHONENUM,Check country codes
+ADDRESS,ADDRESS,street_address,street_address,STREET|BUILDINGNUM,Assemble address components and keep postal codes separate
+DOB,DATE_OF_BIRTH,date_of_birth,date_of_birth,,Never infer from generic dates alone
+POSTAL_CODE,,postcode,,ZIPCODE,Add Indian PIN codes
+USERNAME,USERNAME,user_name,user_name,,
+PAYMENT_CARD,CREDIT_CARD,credit_debit_card,credit_card_number,CREDITCARDNUMBER,Include debit cards
+BANK_ACCOUNT,,account_number,bban,,Confirm banking context
+IBAN,,,iban,,
+SWIFT_BIC,,swift_bic,swift_bic_code,,
+CVV,,cvv,credit_card_security_code,,
+PIN,,pin,account_pin,,Confirm banking context
+CARD_EXPIRY,,,,,Generate explicit card contexts
+PASSWORD,PASSWORD,password,password,,
+API_KEY,API_KEY,,api_key,,
+ACCESS_TOKEN,,,,,Generate inert tokens
+JWT,,,,,Generate inert examples
+PRIVATE_KEY,,,,,Use fictional nonfunctional blocks
+IP_ADDRESS,IP_ADDRESS,ipv4|ipv6,ipv4|ipv6,,
+MAC_ADDRESS,,mac_address,,,
+OTP,,,,,Contrast with order numbers
+PASSPORT,PASSPORT,,passport_number,PASSPORTNUM,
+DRIVING_LICENSE,DRIVER_LICENSE,,driver_license_number,DRIVERLICENSENUM,Exclude field labels
+NATIONAL_ID,SSN,ssn,ssn,IDCARDNUM|SOCIALNUM,Review country-specific subtypes and prefer dedicated Indian labels
+MEDICAL_RECORD_ID,,medical_record_number,,,
+EMPLOYEE_ID,,employee_id,employee_id,,
+STUDENT_ID,,,,,Generate student contexts
+VEHICLE_REG,VEHICLE_REG,license_plate,,,Exclude VIN
+AADHAAR,AADHAAR,,,,Exclude field labels
+PAN,PAN_CARD,,,,Exclude field labels
+VOTER_ID,,,,,
+UPI_ID,UPI_ID,,,,Contrast with email
+IFSC,,,,,
+GSTIN,,,,,
+ABHA,,,,,
+UAN,,,,,
+PRAN,,,,,
+RATION_CARD,,,,,
+TAN,,,,,

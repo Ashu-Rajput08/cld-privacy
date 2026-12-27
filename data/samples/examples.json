@@ -1,0 +1,71 @@
+[
+  {
+    "language": "en",
+    "text": "Email mira@example.org for a copy.",
+    "entities": [
+      {
+        "start": 6,
+        "end": 22,
+        "label": "EMAIL"
+      }
+    ]
+  },
+  {
+    "language": "hi",
+    "text": "प्रवेश का ओटीपी 412653 है।",
+    "entities": [
+      {
+        "start": 16,
+        "end": 22,
+        "label": "OTP"
+      }
+    ]
+  },
+  {
+    "language": "hinglish",
+    "text": "Mera email mira@example.org hai.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 27,
+        "label": "EMAIL"
+      }
+    ]
+  },
+  {
+    "language": "mixed",
+    "text": "मेरा email mira@example.org है। OTP: 412653",
+    "entities": [
+      {
+        "start": 11,
+        "end": 27,
+        "label": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "OTP"
+      }
+    ]
+  },
+  {
+    "language": "en",
+    "text": "The recipe needs 412653 grams of flour.",
+    "entities": []
+  },
+  {
+    "language": "hi",
+    "text": "आज कक्षा में ३२ बच्चे हैं।",
+    "entities": []
+  },
+  {
+    "language": "hinglish",
+    "text": "Library mein rack 412653 dekho.",
+    "entities": []
+  },
+  {
+    "language": "mixed",
+    "text": "ऑर्डर reference 412653 है।",
+    "entities": []
+  }
+]
