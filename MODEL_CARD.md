@@ -25,34 +25,13 @@ metrics:
 
 **Checkpoint** · Phase 7.1, epoch 3 · **Maintainer** · [ashuraj08](https://huggingface.co/ashuraj08)   [Ashu-Rajput08](https://github.com/Ashu-Rajput08)
 
-CLD labels sensitive spans in English, Hindi, Romanized Hindi and Hindi-English mixed text. The checkpoint predicts 40 entity types through 81 BIO tags, including the outside tag. Categories cover contact information, Indian identifiers, health records, financial details, network addresses and credentials. The [configuration](https://huggingface.co/ashuraj08/cld-privacy/blob/main/phase71/config.json) lists each tag.
+CLD labels sensitive spans in English, Hindi, Romanized Hindi and Hindi-English mixed text. The checkpoint predicts 40 entity types through 81 BIO tags, including the outside tag. Categories cover contact information, Indian identifiers, health records, financial details, network addresses and credentials.
 
 ## Intended use
 
 Use this experimental model to suggest redactions for human review or to measure detection performance. The model runs locally after download. Applications control where the original input and results go. Do not rely on this model as the sole control for confidential data, access decisions, regulatory compliance, or preventing disclosure to an external service.
 
-## Load the checkpoint
 
-Files are inside `phase71/`. The following example uses Transformers 4.57.1, PyTorch and SentencePiece. It displays labels and offsets without printing source values. Use short, fictional inputs.
-
-```python
-import torch
-from transformers import BertForTokenClassification, XLMRobertaTokenizerFast
-
-repo = "ashuraj08/cld-privacy"
-options = dict(subfolder="phase71", revision="d7adc742fc834833db4926837eda65a6a46ae0e5")
-tokenizer = XLMRobertaTokenizerFast.from_pretrained(repo, **options)
-model = BertForTokenClassification.from_pretrained(repo, use_safetensors=True, **options).eval()
-batch = tokenizer("मेरा email mira@example.org है।", return_offsets_mapping=True, return_tensors="pt")
-offsets = batch.pop("offset_mapping")[0].tolist()
-with torch.inference_mode():
-    tags = model(**batch).logits.argmax(-1)[0].tolist()
-for (start, end), tag in zip(offsets, tags):
-    if end > start and tag:
-        print(model.config.id2label[tag], start, end)
-```
-
-These are subtoken predictions. The CLD Python library groups BIO tags into spans, trims whitespace, and processes longer texts with overlapping windows of 128 tokens and a stride of 32. The package's optional regex and checksum rules are separate from the weights.
 
 ## Training
 
