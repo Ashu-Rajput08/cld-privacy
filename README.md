@@ -7,20 +7,17 @@ Detect and redact sensitive information locally in English, Hindi, Hinglish and 
 > **Experimental · 0.1.0**  
 > Review redacted text before sharing it. The model can miss sensitive data and mistake ordinary numbers for one-time passwords. CLD processes only the text you give it. It cannot intercept network traffic, logs, or other application requests.
 
-## Try it locally
+## Installation
 
-Use Python 3.11 or later. From a checkout, run `python -m pip install .` in a virtual environment. Once version 0.1.0 is available on PyPI, the installation command is `pip install cld-privacy`.
+CLD Privacy is available on [PyPI](https://pypi.org/project/cld-privacy/).
 
-```python
-from cld import load_filter
+Requires Python 3.11 or later.
 
-detector = load_filter()
-result = detector.protect("मेरा email mira@example.org है। OTP: 412653")
-print(result.text)
-# मेरा email [EMAIL_1] है। OTP: [OTP_1]
+```bash
+pip install cld-privacy
 ```
 
-The first call downloads about 492 MB of model files from Hugging Face and checks their SHA-256 hashes. The Python dependencies, including PyTorch, install separately during pip installation. A CPU is sufficient. Reuse the detector across requests. The model processes text locally.
+
 
 ## How redaction works
 
