@@ -10,7 +10,7 @@ Detect and redact sensitive information locally in English, Hindi, Hinglish and 
 
 [Model on Hugging Face](https://huggingface.co/ashuraj08/cld-privacy) · [Model card](MODEL_CARD.md) · [Test results](benchmarks/README.md) · [Examples](examples/README.md) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
 
-> **Experimental · 0.1.0**  
+> **Experimental · 0.1.1**  
 > Review redacted text before sharing it. The model can miss sensitive data and mistake ordinary numbers for one-time passwords. CLD processes only the text you give it. It cannot intercept network traffic, logs, or other application requests.
 
 ## Installation
