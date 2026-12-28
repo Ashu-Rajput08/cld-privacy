@@ -12,6 +12,12 @@ def decode(text, predictions):
     for start, end, tag in [*predictions, (0, 0, "O")]:
         if active and tag != "I-" + active:
             a, b = first, last
+
+            # A standalone metaspace token can share the following token's
+            # first character. Assign it only to the new entity.
+            if tag != "O" and start < b:
+                b = start
+
             while a < b and text[a].isspace():
                 a += 1
             while b > a and text[b-1].isspace():
@@ -28,7 +34,7 @@ def decode(text, predictions):
 
 class MiniLM:
     def __init__(self, checkpoint, device="cpu"):
-        from transformers import BertForTokenClassification, XLMRobertaTokenizerFast
+        from transformers import BertForTokenClassification, XLMRobertaTokenizer
         self.device = device
         with TemporaryDirectory() as tmp:
             directory = Path(checkpoint)
@@ -38,7 +44,7 @@ class MiniLM:
                     for name in ("config.json","model.safetensors","tokenizer.json",
                                  "special_tokens_map.json","tokenizer_config.json","sentencepiece.bpe.model"):
                         (directory/name).write_bytes(z.read(name))
-            self.tokenizer = XLMRobertaTokenizerFast.from_pretrained(directory,local_files_only=True)
+            self.tokenizer = XLMRobertaTokenizer.from_pretrained(directory,local_files_only=True)
             self.model, info = BertForTokenClassification.from_pretrained(
                 directory, local_files_only=True, use_safetensors=True, output_loading_info=True)
         self.names = self.model.config.id2label
