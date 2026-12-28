@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cld-privacy"
-version = "0.1.0"
+version = "0.1.1"
 description = "Experimental local sensitive-text detection and redaction for English, Hindi and Hinglish"
 readme = "PACKAGE.md"
 requires-python = ">=3.11"
@@ -19,11 +19,8 @@ classifiers = [
 
 dependencies = [
     "torch>=2.6",
-    "transformers==4.57.1",
-    "tokenizers==0.22.2",
-    "sentencepiece==0.2.1",
-    "protobuf==6.33.6",
-    "huggingface-hub>=0.34,<1",
+    "transformers>=5.4,<6",
+    "huggingface-hub>=1.5,<3",
 ]
 
 [project.urls]
