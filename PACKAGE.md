@@ -8,6 +8,8 @@ Experimental local detection and redaction for English, Hindi, Hinglish and mixe
 pip install cld-privacy
 ```
 
+CLD 0.1.1 requires PyTorch `>=2.6`, Transformers `>=5.4,<6` and Hugging Face Hub `>=1.5,<3`. Let pip select a compatible pair. If another project requires Transformers 4 or Hub 0.x, install CLD in a separate environment. The Phase 7.1 model weights are unchanged.
+
 This installs the library and model dependencies, including PyTorch. The first call to `load_filter()` downloads about 492 MB from [ashuraj08/cld-privacy](https://huggingface.co/ashuraj08/cld-privacy) and verifies the six files against the tested Phase 7.1 release. Later calls reuse the Hugging Face cache. Model files are separate from the wheel.
 
 ## Try the rules
