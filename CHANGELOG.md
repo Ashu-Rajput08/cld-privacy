@@ -1,6 +1,36 @@
+
+
 # Changelog
 
-## 0.1.0 ·- 2026-12-27
+## 0.1.1
+
+### Added
+
+- Added automated compatibility tests for Transformers and Hugging Face Hub.
+- Added offline model loading, cache integrity and inference regression tests.
+- Added `cld.__version__` for runtime package version inspection.
+- Expanded the GitHub Actions test matrix to Python 3.11, 3.12 and 3.13.
+
+### Changed
+
+- Migrated inference to Transformers `>=5.4,<6`.
+- Updated Hugging Face Hub support to `>=1.5,<3`.
+- Updated tokenizer loading to use `XLMRobertaTokenizer`.
+- Removed direct dependency pins on Tokenizers, SentencePiece and Protobuf.
+- Updated installation documentation and contributor guidelines.
+
+### Fixed
+
+- Fixed duplicate entity detections caused by overlapping tokenizer character offsets.
+
+### Compatibility
+
+- Transformers 4 and Hugging Face Hub 0.x are no longer supported.
+- Projects requiring older dependency versions should use a separate environment.
+- The Phase 7.1 model weights, architecture and 40 detection categories remain unchanged.
+
+## 0.1.0 · 2026-12-27
+
 
 First experimental Python distribution.
 
