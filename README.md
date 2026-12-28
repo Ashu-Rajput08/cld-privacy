@@ -25,7 +25,7 @@ pip install cld-privacy
 
 CLD 0.1.1 requires PyTorch `>=2.6`, Transformers `>=5.4,<6` and Hugging Face Hub `>=1.5,<3`. Let pip select a compatible pair. If another project requires Transformers 4 or Hub 0.x, install CLD in a separate environment. The Phase 7.1 model weights are unchanged.
 
-## Quick start
+
 
 ## Quick start
 
