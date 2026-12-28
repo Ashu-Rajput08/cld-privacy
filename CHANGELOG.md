@@ -1,5 +1,3 @@
-
-
 # Changelog
 
 ## 0.1.1
@@ -17,7 +15,7 @@
 - Updated Hugging Face Hub support to `>=1.5,<3`.
 - Updated tokenizer loading to use `XLMRobertaTokenizer`.
 - Removed direct dependency pins on Tokenizers, SentencePiece and Protobuf.
-- Updated installation documentation and contributor guidelines.
+- Updated installation documentation and dependency compatibility information.
 
 ### Fixed
 
@@ -30,7 +28,6 @@
 - The Phase 7.1 model weights, architecture and 40 detection categories remain unchanged.
 
 ## 0.1.0 · 2026-12-27
-
 
 First experimental Python distribution.
 
